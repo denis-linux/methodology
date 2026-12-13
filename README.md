@@ -13,6 +13,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — translate technical problems into real-world analogies and transfer useful mechanisms back.
 8. [Novelty-First Research (NFR)](./novelty-first-research.md) — identify research gaps before implementation.
 9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — transfer proven mechanisms from mature technologies.
+10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — simulate life decisions before committing to them.
 
 English and Russian versions are included.
 
@@ -29,3 +30,4 @@ English and Russian versions are included.
 7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — всё и так есть в реальной жизни: перенеси задачу в физический мир и верни найденное решение обратно.
 8. [Novelty-First Research (NFR)](./novelty-first-research.md) — сначала найди границу научных знаний.
 9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — переноси оптимизации из других технологических областей.
+10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — создай тестовый контур жизни и проверяй сценарии заранее.
