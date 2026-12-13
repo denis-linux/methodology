@@ -8,6 +8,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — when repeated attempts fail, reassess the chosen path before investing more effort.
 3. [Reuse-First Research (RUR)](./reuse-first-research.md) — search for existing solutions before developing your own.
 4. [Action-First Research (AFR)](./action-first-research.md) — stop overthinking, plan a few moves ahead and act.
+5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — discover, adapt, build, optimize and automate.
 
 English and Russian versions are included.
 
@@ -19,3 +20,4 @@ English and Russian versions are included.
 2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — если ничего не получается, сначала проверить правильность выбранного пути.
 3. [Reuse-First Research (RUR)](./reuse-first-research.md) — прежде чем разрабатывать самостоятельно, найти и оценить готовые решения.
 4. [Action-First Research (AFR)](./action-first-research.md) — не думай, а делай: продумай несколько шагов, действуй и проверяй результат.
+5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — найди готовое, адаптируй, создай, оптимизируй и автоматизируй.
