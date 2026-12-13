@@ -1,15 +1,19 @@
 # Methodology
 
-A collection of practical research and engineering methodologies by Denis Konovalov.
+A collection of practical research and engineering methodologies by Denis Konovalov. These principles reflect lessons learned through a year of hands-on engineering and research.
 
 ## Research methodologies
 
-- [Result-First Research (RFR)](./result-first-research.md) — build a working solution first, then investigate how to achieve the same outcome with fewer computational resources.
+1. [Result-First Research (RFR)](./result-first-research.md) — build a working solution first, then optimize it.
+2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — when repeated attempts fail, reassess the chosen path before investing more effort.
+3. [Reuse-First Research (RUR)](./reuse-first-research.md) — search for existing solutions before developing your own.
 
 English and Russian versions are included.
 
 ## Репозиторий методологий
 
-Практические подходы к инженерным и научным исследованиям.
+Практические принципы, сформированные за год инженерной и исследовательской работы Дениса Коновалова. На первый взгляд они просты, но понимание их практической ценности потребовало времени.
 
-- [Result-First Research (RFR)](./result-first-research.md) — сначала реализовать конечный результат, затем оптимизировать способ его достижения.
+1. [Result-First Research (RFR)](./result-first-research.md) — сначала реализовать конечный результат, затем оптимизировать.
+2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — если ничего не получается, сначала проверить правильность выбранного пути.
+3. [Reuse-First Research (RUR)](./reuse-first-research.md) — прежде чем разрабатывать самостоятельно, найти и оценить готовые решения.
