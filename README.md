@@ -7,6 +7,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 1. [Result-First Research (RFR)](./result-first-research.md) — build a working solution first, then optimize it.
 2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — when repeated attempts fail, reassess the chosen path before investing more effort.
 3. [Reuse-First Research (RUR)](./reuse-first-research.md) — search for existing solutions before developing your own.
+4. [Action-First Research (AFR)](./action-first-research.md) — stop overthinking, plan a few moves ahead and act.
 
 English and Russian versions are included.
 
@@ -17,3 +18,4 @@ English and Russian versions are included.
 1. [Result-First Research (RFR)](./result-first-research.md) — сначала реализовать конечный результат, затем оптимизировать.
 2. [Path-First Diagnosis (PFD)](./path-first-diagnosis.md) — если ничего не получается, сначала проверить правильность выбранного пути.
 3. [Reuse-First Research (RUR)](./reuse-first-research.md) — прежде чем разрабатывать самостоятельно, найти и оценить готовые решения.
+4. [Action-First Research (AFR)](./action-first-research.md) — не думай, а делай: продумай несколько шагов, действуй и проверяй результат.
