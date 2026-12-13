@@ -10,6 +10,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 4. [Action-First Research (AFR)](./action-first-research.md) — stop overthinking, plan a few moves ahead and act.
 5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — discover, adapt, build, optimize and automate.
 6. [Bottleneck-Driven Optimization (BDO)](./bottleneck-driven-optimization.md) — profile bottlenecks, review code and investigate alternative algorithms.
+7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — translate technical problems into real-world analogies and transfer useful mechanisms back.
 
 English and Russian versions are included.
 
@@ -23,3 +24,4 @@ English and Russian versions are included.
 4. [Action-First Research (AFR)](./action-first-research.md) — не думай, а делай: продумай несколько шагов, действуй и проверяй результат.
 5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — найди готовое, адаптируй, создай, оптимизируй и автоматизируй.
 6. [Bottleneck-Driven Optimization (BDO)](./bottleneck-driven-optimization.md) — разбери архитектуру, найди узкие места и оптимизируй вычисления.
+7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — всё и так есть в реальной жизни: перенеси задачу в физический мир и верни найденное решение обратно.
