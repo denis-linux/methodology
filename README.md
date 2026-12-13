@@ -11,6 +11,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — discover, adapt, build, optimize and automate.
 6. [Bottleneck-Driven Optimization (BDO)](./bottleneck-driven-optimization.md) — profile bottlenecks, review code and investigate alternative algorithms.
 7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — translate technical problems into real-world analogies and transfer useful mechanisms back.
+8. [Novelty-First Research (NFR)](./novelty-first-research.md) — identify research gaps before implementation.
+9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — transfer proven mechanisms from mature technologies.
 
 English and Russian versions are included.
 
@@ -25,3 +27,5 @@ English and Russian versions are included.
 5. [Adaptive Engineering Methodology (AEM)](./adaptive-engineering-methodology.md) — найди готовое, адаптируй, создай, оптимизируй и автоматизируй.
 6. [Bottleneck-Driven Optimization (BDO)](./bottleneck-driven-optimization.md) — разбери архитектуру, найди узкие места и оптимизируй вычисления.
 7. [Real-World Analogy Method (RAM)](./real-world-analogy-method.md) — всё и так есть в реальной жизни: перенеси задачу в физический мир и верни найденное решение обратно.
+8. [Novelty-First Research (NFR)](./novelty-first-research.md) — сначала найди границу научных знаний.
+9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — переноси оптимизации из других технологических областей.
