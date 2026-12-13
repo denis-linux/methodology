@@ -1,0 +1,28 @@
+# Reuse-First Research (RUR)
+
+**Author:** Denis Konovalov  
+**Version:** 1.0
+
+A practical lesson distilled from a year of engineering and research experience.
+
+## Principle
+
+Even when the chosen path is technically correct, ask whether the work itself is necessary. Someone may already have solved the problem.
+
+1. Define the required outcome.
+2. Search GitHub for existing implementations.
+3. Review scientific papers, doctoral dissertations and related research.
+4. Evaluate existing solutions against requirements, including correctness, licensing and resource constraints.
+5. Reuse or adapt suitable solutions. Develop from scratch only when a meaningful gap remains.
+
+For research, an existing implementation can serve as a baseline rather than a reason to abandon the research question. Finding nothing in a search does not establish scientific novelty.
+
+## Русская версия — сначала найди готовое
+
+Если путь выбран правильно, задай следующий вопрос: а действительно ли необходимо делать эту работу самостоятельно?
+
+Прежде чем писать собственное решение, проверь GitHub, научные статьи, диссертации и другие исследовательские работы. Возможно, задача уже решена, а готовый код можно использовать или адаптировать.
+
+Если существующие решения не удовлетворяют требованиям, определи конкретный недостаток и работай над ним, вместо того чтобы повторять всю уже проделанную работу.
+
+**Не создавай заново то, что уже работает. Исследуй то, чего действительно не хватает.**
