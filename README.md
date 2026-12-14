@@ -21,8 +21,11 @@ A collection of practical research and engineering methodologies by Denis Konova
 15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — remove unnecessary elements before improving a system.
 16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — combine the other methodologies into a repeatable engineering and autonomous-agent workflow.
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — recover optimization techniques from resource-constrained historical software.
+18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — discover, evaluate and document reusable engineering principles automatically.
 
 ### Where to start
+
+- Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
 
 - Improving existing software: UIC coordinates CFM (cleanup), BDO (profiling), RUR (reuse), IIM (iteration) and AEM (automation).
 - Building a new system: GFM → RFR → RUR → AFR → AEM; use PFD when the path repeatedly fails.
@@ -52,8 +55,11 @@ English and Russian versions are included.
 15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — сначала убери лишнее, затем улучшай оставшееся.
 16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — объединяет остальные методологии в повторяемый цикл улучшения для инженера и автономного ИИ-агента.
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — изучай оптимизации старых программ и переноси их в современные системы.
+18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — автоматизируй поиск, оценку и создание новых инженерных методологий.
 
 ### С чего начать
+
+- Создание новых методологий: MDM ищет источники, извлекает принципы и предлагает дополнения сборника для проверки.
 
 - Улучшение готовой программы: UIC объединяет CFM (чистка), BDO (профилирование), RUR (поиск готового), IIM (итерации) и AEM (автоматизация).
 - Создание новой системы: GFM → RFR → RUR → AFR → AEM; при повторных неудачах используй PFD.
