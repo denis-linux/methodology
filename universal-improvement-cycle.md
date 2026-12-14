@@ -1,9 +1,9 @@
 # Universal Improvement Cycle (UIC)
 
 **Author:** Denis Konovalov  
-**Version:** 1.0
+**Version:** 1.1
 
-A combined workflow for engineers and autonomous improvement agents, based on the other 15 methodologies in this repository.
+A combined workflow for engineers and autonomous improvement agents, based on the other methodologies in this repository.
 
 ## English
 
@@ -12,7 +12,7 @@ A combined workflow for engineers and autonomous improvement agents, based on th
 3. **Decompose and measure (BDO):** map architecture, data flows and bottlenecks; profile representative workloads.
 4. **Identify improvements (IIM):** review performance, resource usage, simplicity, reliability, security, functionality, usability, documentation and tests; prioritize measurable benefits.
 5. **Find existing solutions (RUR, PRL):** search code, papers and dissertations; reconstruct the reasoning behind relevant solutions and check licenses and constraints.
-6. **Explore alternatives (CDO, RAM, TRM):** transfer mechanisms from mature technologies or real-world analogies; consider alternative uses of existing components.
+6. **Explore alternatives (CDO, RAM, TRM, HOM):** transfer mechanisms from mature technologies or real-world analogies; consider alternative uses of existing components and historical resource-constrained software.
 7. **Research when necessary (NFR):** if a meaningful unresolved problem remains, search prior work and formulate a testable hypothesis; do not require novelty for routine engineering.
 8. **Plan in a sandbox (LSM):** compare alternatives, risks and costs; use an isolated test environment and plan a few steps ahead.
 9. **Implement (AFR, AEM):** adapt existing solutions or make small independent changes; revisit existing work after three or four concrete development steps when building from scratch.
@@ -30,7 +30,7 @@ Require approval for destructive or out-of-scope changes. Preserve required beha
 3. **Разобрать и измерить (BDO):** выдели блоки архитектуры, потоки данных и узкие места; проведи профилирование.
 4. **Найти улучшения (IIM):** оцени скорость, ресурсы, простоту, надёжность, безопасность, функциональность, удобство, документацию и тесты; расставь приоритеты.
 5. **Найти готовое (RUR, PRL):** ищи код, статьи и диссертации; восстанови причины выбора решений, проверь лицензии и ограничения.
-6. **Найти альтернативы (CDO, RAM, TRM):** изучи механизмы других технологий и аналогии реального мира, альтернативные применения компонентов.
+6. **Найти альтернативы (CDO, RAM, TRM, HOM):** изучи механизмы других технологий и аналогии реального мира, альтернативные применения компонентов и методы оптимизации старых программ.
 7. **Исследовать при необходимости (NFR):** если осталась значимая нерешённая проблема, проверь литературу и сформулируй проверяемую гипотезу. Для обычной инженерной оптимизации научная новизна необязательна.
 8. **Спланировать в тестовом контуре (LSM):** сравни варианты, риски и затраты, используй изолированную среду и продумай несколько шагов.
 9. **Реализовать (AFR, AEM):** адаптируй готовое или вноси небольшие независимые изменения. При самостоятельной разработке после трёх-четырёх практических шагов повтори поиск готовых решений.
