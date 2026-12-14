@@ -23,6 +23,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — recover optimization techniques from resource-constrained historical software.
 18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — discover, evaluate and document reusable engineering principles automatically.
 19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — infer research directions from public hardware procurement and architecture evidence.
+20. [Tool-First Methodology (TFM)](./tool-first-methodology.md) — create reusable tools before executing large AI tasks to reduce unnecessary inference.
 
 ### Where to start
 
@@ -58,6 +59,7 @@ English and Russian versions are included.
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — изучай оптимизации старых программ и переноси их в современные системы.
 18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — автоматизируй поиск, оценку и создание новых инженерных методологий.
 19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — исследуй перспективные направления по публичным данным о закупках и архитектуре оборудования.
+20. [Tool-First Methodology (TFM)](./tool-first-methodology.md) — сначала создай инструменты для масштабной задачи, затем выполняй её с минимумом лишних вычислений ИИ.
 
 ### С чего начать
 
