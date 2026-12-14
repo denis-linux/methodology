@@ -22,6 +22,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — combine the other methodologies into a repeatable engineering and autonomous-agent workflow.
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — recover optimization techniques from resource-constrained historical software.
 18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — discover, evaluate and document reusable engineering principles automatically.
+19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — infer research directions from public hardware procurement and architecture evidence.
 
 ### Where to start
 
@@ -56,6 +57,7 @@ English and Russian versions are included.
 16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — объединяет остальные методологии в повторяемый цикл улучшения для инженера и автономного ИИ-агента.
 17. [Historical Optimization Methodology (HOM)](./historical-optimization-methodology.md) — изучай оптимизации старых программ и переноси их в современные системы.
 18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — автоматизируй поиск, оценку и создание новых инженерных методологий.
+19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — исследуй перспективные направления по публичным данным о закупках и архитектуре оборудования.
 
 ### С чего начать
 
