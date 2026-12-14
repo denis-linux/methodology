@@ -19,6 +19,14 @@ A collection of practical research and engineering methodologies by Denis Konova
 13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — reconstruct and reproduce the path behind existing work.
 14. [Technology Repurposing Methodology (TRM)](./technology-repurposing-methodology.md) — discover new applications for existing technologies.
 15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — remove unnecessary elements before improving a system.
+16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — combine the other methodologies into a repeatable engineering and autonomous-agent workflow.
+
+### Where to start
+
+- Improving existing software: UIC coordinates CFM (cleanup), BDO (profiling), RUR (reuse), IIM (iteration) and AEM (automation).
+- Building a new system: GFM → RFR → RUR → AFR → AEM; use PFD when the path repeatedly fails.
+- Research and learning: NFR identifies gaps; PRL reconstructs existing work; CDO and RAM seek alternative mechanisms; TRM finds new uses for existing technologies.
+- Planning decisions: GFM defines the outcome; LSM compares scenarios before action.
 
 English and Russian versions are included.
 
@@ -41,3 +49,11 @@ English and Russian versions are included.
 13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — восстанови причинно-следственные связи и самостоятельно пройди путь автора.
 14. [Technology Repurposing Methodology (TRM)](./technology-repurposing-methodology.md) — ищи новые задачи для готовых технологий.
 15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — сначала убери лишнее, затем улучшай оставшееся.
+16. [Universal Improvement Cycle (UIC)](./universal-improvement-cycle.md) — объединяет остальные методологии в повторяемый цикл улучшения для инженера и автономного ИИ-агента.
+
+### С чего начать
+
+- Улучшение готовой программы: UIC объединяет CFM (чистка), BDO (профилирование), RUR (поиск готового), IIM (итерации) и AEM (автоматизация).
+- Создание новой системы: GFM → RFR → RUR → AFR → AEM; при повторных неудачах используй PFD.
+- Исследования и обучение: NFR ищет научные пробелы, PRL восстанавливает путь автора, CDO и RAM ищут альтернативные механизмы, TRM — новые применения технологий.
+- Планирование решений: GFM определяет цель, LSM сравнивает сценарии до начала действий.
