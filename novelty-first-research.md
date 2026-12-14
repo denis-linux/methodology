@@ -1,7 +1,7 @@
 # Novelty-First Research (NFR)
 
 **Author:** Denis Konovalov  
-**Version:** 1.0
+**Version:** 1.1
 
 ## Principle
 Find the frontier of existing knowledge before committing to a solution. Treat novelty as a hypothesis until supported by evidence.
@@ -38,3 +38,21 @@ AI can automate extraction and screening, but each claim must be checked against
 - Wohlin et al. (2020), [Guidelines for the search strategy to update systematic literature reviews](https://doi.org/10.1016/j.infsof.2020.106366).
 
 This workflow is a practical synthesis, not an exhaustive systematic review or a guarantee of scientific novelty.
+
+## Evidence-based discovery methods / Методы из первоисточников
+
+- Robinson et al. (2011): classify missing evidence by its nature and cause; derive research questions. [Report](https://www.ncbi.nlm.nih.gov/books/NBK62478/).
+- Alvesson and Sandberg (2011): identify assumptions in existing literature and formulate questions that challenge them. [Paper](https://doi.org/10.5465/amr.2009.0188). Their related study examined 52 articles: https://doi.org/10.1177/1350508410372151.
+- Swanson and Smalheiser (1996): find complementary literatures, identify intermediate concepts linking A to B and B to C, propose and test an A–C hypothesis. [Primary paper with seven cases](https://cdn.aaai.org/KDD/1996/KDD96-051.pdf).
+
+### Operational synthesis / Практический алгоритм
+
+1. Select a field and collect relevant publications.
+2. Extract missing evidence, contradictions and limitations (Robinson).
+3. Identify and challenge assumptions (Alvesson and Sandberg).
+4. Search for complementary knowledge and intermediate mechanisms across fields (Swanson).
+5. Formulate testable hypotheses, search prior art and run controlled experiments.
+
+По методологии PRL восстанови документированный путь исследователей, а не только их итоговые выводы. Выбери область, собери публикации, извлеки пробелы и противоречия, проверь предположения, найди связующие механизмы в других областях, сформулируй гипотезы, проверь аналоги и проведи эксперимент.
+
+This is an adaptation of documented methods to engineering research, not a validated universal discovery algorithm. / Это адаптация методов к инженерным исследованиям, а не экспериментально подтверждённый универсальный алгоритм.
