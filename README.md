@@ -18,6 +18,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — repeatedly analyze, improve and validate artifacts.
 13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — reconstruct and reproduce the path behind existing work.
 14. [Technology Repurposing Methodology (TRM)](./technology-repurposing-methodology.md) — discover new applications for existing technologies.
+15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — remove unnecessary elements before improving a system.
 
 English and Russian versions are included.
 
@@ -39,3 +40,4 @@ English and Russian versions are included.
 12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — анализируй, улучшай, проверяй и повторяй.
 13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — восстанови причинно-следственные связи и самостоятельно пройди путь автора.
 14. [Technology Repurposing Methodology (TRM)](./technology-repurposing-methodology.md) — ищи новые задачи для готовых технологий.
+15. [Cleanup-First Methodology (CFM)](./cleanup-first-methodology.md) — сначала убери лишнее, затем улучшай оставшееся.
