@@ -16,6 +16,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — simulate life decisions before committing to them.
 11. [Goal-First Methodology (GFM)](./goal-first-methodology.md) — define the desired outcome before acting.
 12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — repeatedly analyze, improve and validate artifacts.
+13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — reconstruct and reproduce the path behind existing work.
 
 English and Russian versions are included.
 
@@ -35,3 +36,4 @@ English and Russian versions are included.
 10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — создай тестовый контур жизни и проверяй сценарии заранее.
 11. [Goal-First Methodology (GFM)](./goal-first-methodology.md) — сначала поставь цель, затем действуй.
 12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — анализируй, улучшай, проверяй и повторяй.
+13. [Path Reconstruction Learning (PRL)](./path-reconstruction-learning.md) — восстанови причинно-следственные связи и самостоятельно пройди путь автора.
