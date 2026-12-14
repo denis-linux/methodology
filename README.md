@@ -15,6 +15,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — transfer proven mechanisms from mature technologies.
 10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — simulate life decisions before committing to them.
 11. [Goal-First Methodology (GFM)](./goal-first-methodology.md) — define the desired outcome before acting.
+12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — repeatedly analyze, improve and validate artifacts.
 
 English and Russian versions are included.
 
@@ -33,3 +34,4 @@ English and Russian versions are included.
 9. [Cross-Domain Optimization (CDO)](./cross-domain-optimization.md) — переноси оптимизации из других технологических областей.
 10. [Life Sandbox Methodology (LSM)](./life-sandbox-methodology.md) — создай тестовый контур жизни и проверяй сценарии заранее.
 11. [Goal-First Methodology (GFM)](./goal-first-methodology.md) — сначала поставь цель, затем действуй.
+12. [Iterative Improvement Methodology (IIM)](./iterative-improvement-methodology.md) — анализируй, улучшай, проверяй и повторяй.
