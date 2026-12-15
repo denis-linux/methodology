@@ -215,3 +215,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [architecture/interface-first-design](./architecture/interface-first-design.md)
 - [architecture/architecture-substitution](./architecture/architecture-substitution.md)
 - [architecture/complexity-budget](./architecture/complexity-budget.md)
+
+
+## SDMR 2.1 — batch 4 / Пачка 4
+8 architecture and experience files provisionally refined; 32/78 total, 46 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов архитектуры и опыта; всего 32 из 78, осталось 46.
+- [architecture/component-independence](./architecture/component-independence.md)
+- [architecture/failure-first-architecture](./architecture/failure-first-architecture.md)
+- [architecture/resource-first-design](./architecture/resource-first-design.md)
+- [architecture/dynamic-architecture](./architecture/dynamic-architecture.md)
+- [architecture/self-organizing-architecture](./architecture/self-organizing-architecture.md)
+- [architecture/architecture-benchmarking](./architecture/architecture-benchmarking.md)
+- [experience/experience-validation](./experience/experience-validation.md)
+- [experience/experience-expiration](./experience/experience-expiration.md)
