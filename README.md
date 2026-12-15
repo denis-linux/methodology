@@ -26,6 +26,43 @@ When Denis requests a new methodology, or a methodology is produced within an au
 
 A collection of practical research and engineering methodologies by Denis Konovalov. These principles reflect lessons learned through a year of hands-on engineering and research.
 
+## Self-Developing Intelligence Architecture (SDIA) — Архитектура саморазвивающегося интеллекта
+
+**Главная цель:** обнаруживать недостающие способности, выбирать необходимый опыт, осваивать и проверять новые способности, сохранять их и выбирать следующее направление развития. Применяется как проектная модель для человека и ИИ. Не является реализованным AGI.
+
+[Открыть архитектуру и последовательные файлы](self-developing-intelligence-architecture/README.md)
+
+```mermaid
+flowchart TD
+ A[01 Цель] --> B[02 Диагностика способностей]
+ B --> C[03 Обнаружение дефицитов]
+ C --> D[04 Выбор опыта]
+ D --> E[05 Планирование пути]
+ E --> F[06 Получение опыта]
+ F --> G[07 Извлечение концепции]
+ G --> H{08 Освоение подтверждено?}
+ H -->|Нет| C
+ H -->|Да| I[09 Сохранение и автоматизация]
+ I --> J[10 Следующая цель]
+ J -->|Продолжить| A
+ J -->|Цель достигнута или бюджет исчерпан| K[Остановка и checkpoint]
+```
+
+| № | Этап | Статус |
+|---|---|---|
+| 01 | [Определение цели](self-developing-intelligence-architecture/01-goal-definition.md) | GFM — существующий метод |
+| 02 | [Диагностика собственных способностей](self-developing-intelligence-architecture/02-capability-diagnostics.md) | Заготовка для исследований |
+| 03 | [Обнаружение недостающих способностей](self-developing-intelligence-architecture/03-capability-gap-detection.md) | Заготовка для исследований |
+| 04 | [Выбор необходимого опыта](self-developing-intelligence-architecture/04-experience-selection.md) | Заготовка для исследований |
+| 05 | [Построение пути](self-developing-intelligence-architecture/05-path-planning.md) | BGP — существующий метод |
+| 06 | [Получение опыта](self-developing-intelligence-architecture/06-experience-acquisition.md) | LDL — существующий метод |
+| 07 | [Извлечение концепции](self-developing-intelligence-architecture/07-concept-extraction.md) | EDM — существующий метод |
+| 08 | [Проверка освоения способности](self-developing-intelligence-architecture/08-learning-completion.md) | Заготовка для исследований |
+| 09 | [Сохранение и автоматизация](self-developing-intelligence-architecture/09-experience-storage-and-automation.md) | EFI + RASI — существующий метод |
+| 10 | [Выбор следующей цели развития](self-developing-intelligence-architecture/10-next-development-direction.md) | Заготовка для исследований |
+
+Пять недостающих этапов содержат исследовательские задания, предварительные алгоритмы и критерии проверки. Пять существующих этапов содержат копии соответствующих методологий (этап 09 объединяет EFI и RASI). Исследования и сквозной эксперимент ещё не выполнены.
+
 ## Главные концепции всех методологий
 
 Смысловая карта методологий: единая система мышления человека и искусственного интеллекта. Это авторские инженерные принципы и исследовательские гипотезы, а не утверждение об их универсальной научной доказанности.
