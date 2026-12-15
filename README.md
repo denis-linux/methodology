@@ -228,7 +228,7 @@ flowchart TD
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — infer, generalize and automate a demonstrated human workflow.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward.
-39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — search for a complete equivalent architecture before implementation, then reuse modules and investigate remaining gaps.
+39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — draft the functional architecture first, then search research and complete equivalents, reuse modules and implement only justified gaps.
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — choose the least effort that delivers an equivalent required outcome and stop when requirements are met.
 41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — reconstruct the mechanisms behind scientific contributions and test transferable discovery techniques. Includes frontier continuation through sequential chat history (FCC).
 
@@ -335,7 +335,7 @@ English and Russian versions are included.
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — извлекай намерение и автоматизируй действия по зерну человеческого опыта.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении.
-39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — прежде чем писать большой проект, найди полный аналог архитектуры, затем готовые модули и исследуй оставшиеся пробелы.
+39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — сначала распиши архитектуру и пошаговую работу, затем найди исследования, полный аналог и готовые блоки; реализуй только недостающее.
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — делай абсолютный минимум: получай эквивалентный результат с минимальными усилиями и останавливайся при выполнении требований.
 41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — распутывай научную новизну до техники её получения и проверяй перенос на новые задачи. Продолжение исследования через последовательную историю чата (FCC).
 
@@ -546,3 +546,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Public Feedback Discovery (PFD-2)
 
 [Public Feedback Discovery — поиск пробелов через публичную обратную связь](./public-feedback-discovery.md): articulate a hypothesis, invite constructive criticism, verify claims and extract new research directions. Proposed methodology.
+
+
+**AFR-A 2.0 — [Architecture First, Research Second](./architecture-first-reuse.md):** idea → functional architecture V0 → research and reuse → architecture V1 → minimal implementation → tests. / Сначала архитектура, потом исследования, потом разработка. Экспериментальная проверка ожидается.
