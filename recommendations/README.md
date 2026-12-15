@@ -187,3 +187,7 @@ Use [SDMR](../source-driven-methodology-refinement.md): primary sources → nuan
 - [projects/experience-engine.md](./projects/experience-engine.md) — preliminary / предварительно дополнен
 - [projects/research-engine.md](./projects/research-engine.md) — preliminary / предварительно дополнен
 - [projects/experiment-engine.md](./projects/experiment-engine.md) — preliminary / предварительно дополнен
+
+
+## SDMR 2.1 checkpoint
+Eight P1 files revised with explicit inputs, outputs, rules and synthetic examples; prior versions preserved in Git. Independent tests and specialized source review pending. Remaining 70 unchanged. / Восемь P1 файлов переработаны; независимые тесты и проверка специализированных источников предстоят. Остальные 70 без изменений.
