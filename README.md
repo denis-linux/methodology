@@ -583,3 +583,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Bidirectional Goal Planning (BGP)
 
 [BGP — двунаправленное планирование достижения цели](./bidirectional-goal-planning.md): current state A + desired result B → forward and backward planning → compatible intermediate states → alternative routes → validated execution plan → replan after actual results. / Известны начало и конец: построить проверяемый путь между ними, найти готовые переходы и выполнить только необходимое. Прикладная инструкция на основе BER-D и AFR-A; экспериментальная проверка ожидается.
+
+
+## Life-Driven Learning Methodology (LDL)
+
+[LDL — обучение через жизненные этапы](./life-driven-learning-methodology.md): compare capabilities before and after a life stage, extract a transferable principle, test it, preserve experience and evaluate further learning opportunities. / Сравни способности до и после жизненного этапа, извлеки и проверь принцип, сохрани опыт и осознанно выбери следующий шаг. Личный пример: освоение процедурного мышления в банке. Философская интерпретация не является доказательством внешнего управления событиями. Научные аналоги и экспериментальная проверка ожидаются.
