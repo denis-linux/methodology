@@ -86,6 +86,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 42. [New Product Creation (NPC)](./new-product-creation.md) — reuse open-source projects and recursively improve complete product archives with AI.
 
+43. [Recursive Instruction Improvement (RII)](./recursive-instruction-improvement.md) — find mature reference instructions and recursively improve one instruction against measurable criteria.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -147,6 +149,8 @@ English and Russian versions are included.
 41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — распутывай научную новизну до техники её получения и проверяй перенос на новые задачи. Продолжение исследования через последовательную историю чата (FCC).
 
 42. [Создание нового продукта (NPC)](./new-product-creation.md) — найди готовые открытые решения, передай их ИИ и рекурсивно улучшай архивы полученных продуктов.
+
+43. [Инструкция улучшения одной инструкции (RII)](./recursive-instruction-improvement.md) — найди похожие инструкции и наиболее зрелый эталон, затем рекурсивно улучшай одну инструкцию по заданным критериям.
 
 ### С чего начать
 
