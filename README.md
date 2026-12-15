@@ -531,3 +531,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Life Experience Pattern Discovery (LEPD)
 
 [LEPD — поиск закономерностей и научных аналогов из жизненного опыта](./life-experience-pattern-discovery.md): свободный рассказ → извлечение механизмов → поиск исследований → альтернативные объяснения → проверяемая инструкция. Includes a reusable AI prompt and worked examples. Proposed methodology; validation pending.
+
+
+## Recursive Method and Algorithm Engine (RMAE)
+
+[RMAE — бесконечная рекурсивная генерация методов и алгоритмов](./recursive-method-and-algorithm-engine.md): unified EDC 80/20, Methodology Generator, RAC, IRI and RASI cycle with gap selection, independent validation, checkpoint and resume. Includes executable-agent prompt and controller specification; implementation pending.
