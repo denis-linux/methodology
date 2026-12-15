@@ -84,6 +84,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — choose the least effort that delivers an equivalent required outcome and stop when requirements are met.
 41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — reconstruct the mechanisms behind scientific contributions and test transferable discovery techniques. Includes frontier continuation through sequential chat history (FCC).
 
+42. [New Product Creation (NPC)](./new-product-creation.md) — reuse open-source projects and recursively improve complete product archives with AI.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -143,6 +145,8 @@ English and Russian versions are included.
 39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — прежде чем писать большой проект, найди полный аналог архитектуры, затем готовые модули и исследуй оставшиеся пробелы.
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — делай абсолютный минимум: получай эквивалентный результат с минимальными усилиями и останавливайся при выполнении требований.
 41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — распутывай научную новизну до техники её получения и проверяй перенос на новые задачи. Продолжение исследования через последовательную историю чата (FCC).
+
+42. [Создание нового продукта (NPC)](./new-product-creation.md) — найди готовые открытые решения, передай их ИИ и рекурсивно улучшай архивы полученных продуктов.
 
 ### С чего начать
 
