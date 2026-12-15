@@ -267,6 +267,8 @@ flowchart TD
 
 63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — philosophical thought experiment about experience, dreams and constructive activity; distinguish speculation from evidence.
 
+64. [Research Continuation Through Constraint Removal (RCCR)](./research-continuation-constraint-removal.md) — identify unresolved research blocked by documented constraints and resume it using available modern resources.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -361,6 +363,8 @@ English and Russian versions are included.
 62. [Neural Computation Offloading (NCO)](./neural-computation-offloading.md) — делегирование повторяемых нейронных вычислений обычным алгоритмам и инструментам.
 
 63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — философский мысленный эксперимент об опыте, сновидениях и созидании с разделением гипотез и научных данных.
+
+64. [Продолжение исследований через устранение ограничений (RCCR)](./research-continuation-constraint-removal.md) — находи незавершённые научные работы, выявляй причину остановки и проверяй возможность её устранения современными инструментами.
 
 ### С чего начать
 
