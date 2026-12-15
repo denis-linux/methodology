@@ -26,11 +26,7 @@ Before purposeful action, articulate the intention and describe the desired fina
 
 Specify the event, circumstances, participants, relevant details and observable success criteria. Distinguish a desired outcome from a prediction of what will actually happen.
 
-### Personal observation: meeting a future spouse
-
-The author reports that for approximately six years before meeting his future wife, he described how they would meet, under what circumstances, what field she would come from, and even a specific phrase she would say. According to his account, the eventual meeting matched those descriptions, including the exact phrase.
-
-This is a personal retrospective observation, not independently verified evidence that describing an event causes it to occur. Possible explanations include attention, choices, coincidence and retrospective interpretation; the mechanism remains undetermined.
+For recognition of events by predefined markers and the author's personal observation, see [Synchronization Methodology (SM)](./synchronization-methodology.md).
 
 ### Prospective test
 
@@ -62,11 +58,7 @@ Record dated descriptions before events occur, define exact and partial matches 
 
 Опиши событие, условия, участников, конкретные детали и наблюдаемые признаки достижения цели. Отличай желаемый результат от прогноза того, что действительно произойдёт.
 
-### Личное наблюдение: встреча с будущей женой
-
-По словам автора, примерно шесть лет до встречи с будущей женой он описывал, как именно её встретит, при каких обстоятельствах, из какой области она будет и какую конкретную фразу произнесёт. Автор сообщает, что в итоге встреча произошла в соответствии с описанием, включая дословное совпадение фразы.
-
-Это личное ретроспективное наблюдение. Оно не является независимо подтверждённым доказательством того, что описание события вызывает его наступление. Возможные объяснения включают направленность внимания, собственные решения, случайное совпадение и ретроспективную интерпретацию. Причинный механизм не установлен.
+Распознавание событий по заранее заданным признакам и личное наблюдение автора вынесены в [методологию синхронизации (SM)](./synchronization-methodology.md).
 
 ### Как исследовать
 
