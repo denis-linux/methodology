@@ -112,6 +112,8 @@ flowchart TD
 
 ### 7. Методология жизни
 
+- **Свобода прежде максимизации заработка.** Выбирай достаточный стабильный доход, сохраняющий время, спокойствие и безопасность капитала; учитывай положительный и отрицательный личный опыт Дениса ([FFIM](./freedom-first-income-methodology.md)).
+
 - **Жизнь как тестовый контур.** Моделируй последствия решений перед их реализацией.
 - **Сначала подробно определи желаемое будущее**, затем ищи способы его достижения.
 - **Не привязывайся к единственному пути достижения цели.**
@@ -247,6 +249,8 @@ flowchart TD
 50. [Abstraction Removal Methodology (ARM)](./abstraction-removal-methodology.md) — study a working reference, reveal its architecture and mechanisms, reproduce and adapt.
 51. [Experience-First Intelligence (EFI)](./experience-first-intelligence.md) — turn verified experience into reusable intelligence.
 
+52. [Freedom-First Income Methodology (FFIM)](./freedom-first-income-methodology.md) — Denis's personal experience: optimize income for freedom, stability and quality of life.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -323,6 +327,8 @@ English and Russian versions are included.
 
 50. [Методология снятия абстракций (ARM)](./abstraction-removal-methodology.md) — изучи готовый объект, раскрой архитектуру и механизмы, воспроизведи и адаптируй.
 51. [Интеллект через опыт (EFI)](./experience-first-intelligence.md) — преобразуй проверенный опыт в повторно используемые способности.
+
+52. [Методология заработка денег — личный опыт Дениса (FFIM)](./freedom-first-income-methodology.md) — стабильный доход, свобода, минимальный стресс и финансовый риск.
 
 ### С чего начать
 
