@@ -4,7 +4,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 ## Главные концепции всех методологий
 
-Смысловая карта 54 методологий: единая система мышления человека и искусственного интеллекта. Это авторские инженерные принципы и исследовательские гипотезы, а не утверждение об их универсальной научной доказанности.
+Смысловая карта методологий: единая система мышления человека и искусственного интеллекта. Это авторские инженерные принципы и исследовательские гипотезы, а не утверждение об их универсальной научной доказанности.
 
 ### 1. Фундаментальные принципы мышления
 
@@ -269,6 +269,7 @@ flowchart TD
 
 64. [Research Continuation Through Constraint Removal (RCCR)](./research-continuation-constraint-removal.md) — identify unresolved research blocked by documented constraints and resume it using available modern resources.
 65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — compose architectures from functional real-world analogies.
+66. [Research-First Development (RFD)](./research-first-development.md) — overarching research and development workflow with method selection and transition criteria.
 
 ### Where to start
 
@@ -367,6 +368,7 @@ English and Russian versions are included.
 
 64. [Продолжение исследований через устранение ограничений (RCCR)](./research-continuation-constraint-removal.md) — находи незавершённые научные работы, выявляй причину остановки и проверяй возможность её устранения современными инструментами.
 65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — проектирование архитектур через функциональные аналогии реального мира.
+66. [Research-First Development (RFD)](./research-first-development.md) — главная методология: исследование → разработка, выбор методов и критерии перехода.
 
 ### С чего начать
 
