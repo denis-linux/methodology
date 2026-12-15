@@ -239,3 +239,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [knowledge-activation](./experience/knowledge-activation.md)
 - [intelligence-measurement](./experience/intelligence-measurement.md)
 - [uncertainty-awareness](./experience/uncertainty-awareness.md)
+
+
+## SDMR 2.1 — batch 6 / Пачка 6
+8 experience and development files provisionally refined; 48/78 total, 30 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов опыта и разработки; всего 48 из 78, осталось 30.
+- [experience/autonomous-questioning](./experience/autonomous-questioning.md)
+- [experience/experience-dependency-mapping](./experience/experience-dependency-mapping.md)
+- [development/test-first-validation](./development/test-first-validation.md)
+- [development/reversible-development](./development/reversible-development.md)
+- [development/dependency-minimization](./development/dependency-minimization.md)
+- [development/failure-injection](./development/failure-injection.md)
+- [development/automatic-recovery](./development/automatic-recovery.md)
+- [development/technical-debt-management](./development/technical-debt-management.md)
