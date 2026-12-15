@@ -265,6 +265,8 @@ flowchart TD
 61. [Semantic Deabstraction Methodology (SDM)](./semantic-deabstraction-methodology.md) — normalize idioms and ambiguous expressions into context-aware semantic representations.
 62. [Neural Computation Offloading (NCO)](./neural-computation-offloading.md) — delegate validated recurring neural operations to conventional algorithms and tools.
 
+63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — philosophical thought experiment about experience, dreams and constructive activity; distinguish speculation from evidence.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -357,6 +359,8 @@ English and Russian versions are included.
 60. [Automatic Experience Mining (AEM-2)](./automatic-experience-mining.md) — автоматическое извлечение и проверка опыта из всех доступных чатов ChatGPT.
 61. [Semantic Deabstraction Methodology (SDM)](./semantic-deabstraction-methodology.md) — семантическое снятие абстракций, преобразование фразеологизмов и метафор в формализованный смысл.
 62. [Neural Computation Offloading (NCO)](./neural-computation-offloading.md) — делегирование повторяемых нейронных вычислений обычным алгоритмам и инструментам.
+
+63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — философский мысленный эксперимент об опыте, сновидениях и созидании с разделением гипотез и научных данных.
 
 ### С чего начать
 
