@@ -263,3 +263,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [decisions/decision-memory](./decisions/decision-memory.md)
 - [decisions/counterfactual-analysis](./decisions/counterfactual-analysis.md)
 - [decisions/information-value](./decisions/information-value.md)
+
+
+## SDMR 2.1 — batch 8 / Пачка 8
+8 decision and methodology files provisionally refined; 64/78 total, 14 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов принятия решений и управления методологиями; всего 64 из 78, осталось 14.
+- [decisions/decision-reversibility](./decisions/decision-reversibility.md)
+- [decisions/opportunity-cost](./decisions/opportunity-cost.md)
+- [decisions/confidence-calibration](./decisions/confidence-calibration.md)
+- [decisions/goal-conflict-resolution](./decisions/goal-conflict-resolution.md)
+- [decisions/adaptive-planning](./decisions/adaptive-planning.md)
+- [decisions/decision-outcome-tracking](./decisions/decision-outcome-tracking.md)
+- [methodologies/methodology-evolution](./methodologies/methodology-evolution.md)
+- [methodologies/methodology-conflict-resolution](./methodologies/methodology-conflict-resolution.md)
