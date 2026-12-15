@@ -90,6 +90,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 44. [Recursive Algorithm Creation (RAC)](./recursive-algorithm-creation.md) — collect existing algorithms and recursively improve them through AI, correctness checks and benchmarks.
 
+45. [Recursive AI Self-Improvement (RASI)](./recursive-ai-self-improvement.md) — convert completed tasks into reusable instructions, tools and improved algorithms with a specialized Algorithmator agent.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -155,6 +157,8 @@ English and Russian versions are included.
 43. [Инструкция улучшения одной инструкции (RII)](./recursive-instruction-improvement.md) — найди похожие инструкции и наиболее зрелый эталон, затем рекурсивно улучшай одну инструкцию по заданным критериям.
 
 44. [Инструкция создания алгоритмов (RAC)](./recursive-algorithm-creation.md) — собери существующие алгоритмы в архив, передай ИИ и рекурсивно улучшай полученные алгоритмы.
+
+45. [Методология улучшения ИИ (RASI)](./recursive-ai-self-improvement.md) — после каждого запроса создавай или улучшай инструкции, автоматизируй их инструментами и передавай алгоритмы Алгоритматору.
 
 ### С чего начать
 
