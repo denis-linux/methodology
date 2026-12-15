@@ -1,6 +1,6 @@
 # Source-Driven Methodology Refinement (SDMR) / Доработка методологий на основе первоисточников
 Author / Автор: Denis Konovalov
-Version: 1.0
+Version: 2.0
 
 ## Purpose / Цель
 Turn each short recommendation into a concise, actionable, evidence-grounded methodology. Preserve the original purpose and file path. / Превратить каждую короткую рекомендацию в тезисную, применимую методологию с опорой на первоисточники. Сохранить исходную цель и путь файла.
@@ -55,3 +55,47 @@ Apply SDMR to the next priority file in recommendations/. Find primary sources f
 7. Review, publish in original file and update index only after sources are checked. / Проверяем, публикуем в исходном файле и обновляем индекс после проверки источников. This is a demonstration plan, not a completed source review. / Это план демонстрации, не выполненное исследование.
 
 Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.
+
+
+## Evidence-based refinement protocol v2 / Протокол доказательной доработки v2
+
+### Scientific foundations / Научные основания
+- Peffers et al., Design Science Research Methodology (2007), https://design-science-research.de/en/publication/peffers-2007/ — problem, objectives, design, demonstration, evaluation, communication. / Проблема, цели, проектирование, демонстрация, оценка, публикация.
+- Page et al., PRISMA 2020 (2021), https://doi.org/10.1136/bmj.n71 — transparent search and selection reporting; not itself a quality appraisal tool. / Прозрачный отчёт о поиске и отборе, не самостоятельная оценка качества.
+- Hoffmann et al., TIDieR (2014), https://doi.org/10.1136/bmj.g1687 — reproducible descriptions of materials, procedures, context, adaptation and fidelity. / Воспроизводимое описание материалов, действий, условий, адаптации и соблюдения процедуры.
+- Skivington et al., MRC framework (2021), https://doi.org/10.1136/bmj.n2061 — context, mechanism, uncertainty, feasibility, evaluation and iterative refinement. / Контекст, механизм, неопределённость, осуществимость, оценка и итерации.
+- Sweller & Cooper (1985), https://doi.org/10.1207/s1532690xci0201_3 — worked examples improved learning of structurally similar algebra tasks in the reported experiments; transfer to AI is a hypothesis. / Разобранные примеры помогали обучению структурно сходным задачам алгебры; перенос на ИИ — гипотеза.
+- Kitchenham et al. (2007), Guidelines for performing systematic literature reviews in software engineering, https://www.uofsa.edu/cc/wp-content/uploads/2023/03/guidelines-for-se-literature-reviews-summary.pdf — comparison conditions and training confounds; accessible summary consulted, original report to be retrieved for detailed claims. / Условия сравнения и влияние обучения; просмотрено доступное резюме, оригинал требуется для детальных выводов.
+
+These sources are adapted across domains, not proof of SDMR effectiveness. This is a targeted initial search, not an exhaustive systematic review. / Источники адаптируются между областями, а не доказывают эффективность SDMR. Поиск целевой, не исчерпывающий систематический обзор.
+
+### Execution contract / Исполнимый контракт
+1. Inventory the entire authorized library, pin commit, read files in bounded batches; log actual coverage, unavailable files and overlapping concepts. / Инвентаризируй библиотеку, зафиксируй коммит, прочитай файлы пачками, запиши реальный охват и пересечения.
+2. Select one recommendation, preserve its original text and purpose; define acceptance criteria, budget and intended audience. / Выбери один файл, сохрани исходную концепцию, определи критерии, бюджет и аудиторию.
+3. Search primary research, dissertations, standards, official documentation and mature code using synonyms, citation chains and relevant databases (OpenAlex, Crossref, Scholar, arXiv, domain indexes). Record queries, dates, selection criteria, excluded items and access limits. / Ищи первоисточники, диссертации, стандарты, документацию и код по синонимам и цепочкам цитирования; фиксируй запросы, даты, критерии, исключения и доступность.
+4. Extract a source-to-claim matrix: source ID, section, finding, mechanism, context, limitations, counterevidence, applicability. Assess evidence quality separately from relevance. / Создай матрицу источник—утверждение: раздел, результат, механизм, условия, ограничения, контрдоказательства, применимость. Раздельно оцени качество и релевантность.
+5. Derive questions from gaps: why, when, how, with what tools, what can fail, how to verify? Search answers specifically and record unresolved questions. / Выведи вопросы из пробелов: почему, когда, как, чем, что может сломаться, как проверить? Найди ответы и отметь нерешённое.
+6. Compile the procedure. Every step has input, action/tool, observable output, decision condition, failure branch and next step. Include prerequisites, permissions, stop condition and recovery. / Собери алгоритм: вход, действие/инструмент, наблюдаемый выход, условие решения, ветка ошибки и следующий шаг. Добавь предпосылки, права, остановку и восстановление.
+7. Provide at least one complete worked example and one contrasting failure or boundary example when meaningful. Show concrete inputs, intermediate artifacts, evidence, decisions and reasons; distinguish actual results from illustrative ones. / Добавь полный учебный пример и контрпример при необходимости. Покажи конкретные входы, промежуточные артефакты, доказательства, решения и причины; отличай реальные результаты от условных.
+8. Independent reviewer checks source entailment, duplicate concepts, original intent, safety and completeness. A separate executor attempts an unseen task using only the instruction and declared tools; record ambiguities, interventions and failures. / Независимый проверяющий сверяет источники, дубли, исходный смысл, безопасность и полноту. Отдельный исполнитель решает незнакомую задачу только по инструкции и заявленным инструментам; фиксируй неясности, вмешательства и ошибки.
+9. Compare old/new and direct-rewrite baseline at equal task/resource budget: correctness, completion, human time, cost, source errors, reproducibility. Repeat only while improvement is useful and budget remains. / Сравни старый/новый метод и прямое переписывание при равном бюджете: корректность, завершение, время человека, стоимость, ошибки источников, воспроизводимость. Повторяй при пользе и наличии бюджета.
+10. Publish concise bilingual instructions, evidence and examples in original path; update index, verify exact contents from main, record commit and checkpoint. If evidence or test is unavailable, label status accordingly. / Опубликуй тезисные двуязычные инструкции, источники и примеры в исходном пути; обнови индекс, перечитай main, сохрани коммит и контрольную точку. Отмечай отсутствие доказательств или теста.
+
+### Worked self-application / Пошаговый пример применения к самой SDMR
+Actual actions in this iteration / Реальные действия этой итерации:
+1. Input: existing SDMR v1 and user request to refine the method before touching recommendations. / Вход: SDMR v1 и требование сначала улучшить сам метод.
+2. Read SDMR v1; identify gaps in evidence appraisal, executable step contracts and independent transfer testing. / Прочитали v1, выделили пробелы в оценке доказательств, контрактах шагов и независимой проверке переноса.
+3. Search for established approaches to method design, literature reporting, replicable procedures and worked examples. / Поиск подходов к проектированию методов, обзорам, воспроизводимости и учебным примерам.
+4. Extract mechanisms from DSRM, PRISMA, TIDieR, MRC and Sweller/Cooper. / Извлекли механизмы из перечисленных источников.
+5. Ask: how to ensure a different agent can execute the method? Answer proposed: explicit inputs/outputs and independent unseen-task trial. This is a design decision, not a measured result. / Вопрос: как обеспечить выполнение другим агентом? Предложение: явные входы/выходы и независимый тест на новой задаче. Это проектное решение, не измерение.
+6. Add execution contract and acceptance gates to SDMR v2. / Добавили контракт и критерии приёмки.
+7. Publication verification is performed by rereading the committed file; actual independent execution and comparison are deferred to the next authorized iteration. / Публикация проверяется перечитыванием файла; независимое исполнение и сравнение отложены до следующей разрешённой итерации.
+
+### Acceptance gates / Критерии приёмки
+- Original intent preserved; every essential claim sourced or labeled hypothesis. / Исходный смысл сохранён, утверждения имеют источник или пометку гипотезы.
+- Every step has executable action and observable output; example includes intermediate decisions. / Каждый шаг исполним, выход наблюдаем, пример содержит промежуточные решения.
+- Status distinguishes documented, illustrative, pilot-tested and independently replicated. / Статусы различают описанное, иллюстративное, пилотно проверенное и независимо воспроизведённое.
+- If intent is ambiguous, ask the smallest necessary question and continue other independent files. / При неоднозначности задай минимальный вопрос и продолжай независимые файлы.
+- For recommendations batch use README priorities, bounded batches and checkpoint; do not silently promote recommendations into approved core methods. / Для рекомендаций используй приоритеты README, ограниченные пачки и контрольные точки; не переноси автоматически в утверждённые методы.
+
+Scope of this iteration: SDMR and root README only; recommendations unchanged. Full library reread and independent pilot not completed in this iteration. / Область текущей итерации: только SDMR и основной README; рекомендации не изменены. Полное повторное чтение библиотеки и независимый пилот в этой итерации не завершены.
