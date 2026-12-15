@@ -549,3 +549,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 **AFR-A 2.0 — [Architecture First, Research Second](./architecture-first-reuse.md):** idea → functional architecture V0 → research and reuse → architecture V1 → minimal implementation → tests. / Сначала архитектура, потом исследования, потом разработка. Экспериментальная проверка ожидается.
+
+
+## Recursive Elimination Methodology (REM)
+
+[REM — рекурсивное исключение компонентов](./recursive-elimination-methodology.md): architecture → baseline → ablation of blocks and groups → validation → rollback or acceptance → recursive refinement. / Экспериментально ищи минимально достаточную архитектуру, проверяя отключение блоков и их комбинаций. Дополняет CFM и BDO; экспериментальная проверка ожидается.
