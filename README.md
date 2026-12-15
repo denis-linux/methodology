@@ -578,3 +578,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Recursive Elimination Methodology (REM)
 
 [REM — рекурсивное исключение компонентов](./recursive-elimination-methodology.md): architecture → baseline → ablation of blocks and groups → validation → rollback or acceptance → recursive refinement. / Экспериментально ищи минимально достаточную архитектуру, проверяя отключение блоков и их комбинаций. Дополняет CFM и BDO; экспериментальная проверка ожидается.
+
+
+## Bidirectional Goal Planning (BGP)
+
+[BGP — двунаправленное планирование достижения цели](./bidirectional-goal-planning.md): current state A + desired result B → forward and backward planning → compatible intermediate states → alternative routes → validated execution plan → replan after actual results. / Известны начало и конец: построить проверяемый путь между ними, найти готовые переходы и выполнить только необходимое. Прикладная инструкция на основе BER-D и AFR-A; экспериментальная проверка ожидается.
