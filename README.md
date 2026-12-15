@@ -43,6 +43,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — compare alternative improvements using a vector of benefits and trade-offs.
 36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — draft v0.1: assess cumulative incidental benefits and costs of activity.
 
+37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — infer, generalize and automate a demonstrated human workflow.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -96,6 +98,8 @@ English and Russian versions are included.
 34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — сопоставляй цели улучшения с готовыми исследованиями и реализациями.
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — сравнивай альтернативы по вектору улучшений и потерь.
 36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — черновик v0.1: оценивай накопительную пассивную пользу и потери деятельности.
+
+37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — извлекай намерение и автоматизируй действия по зерну человеческого опыта.
 
 ### С чего начать
 
