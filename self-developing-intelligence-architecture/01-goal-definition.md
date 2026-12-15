@@ -34,7 +34,7 @@ Before purposeful action, articulate the intention and describe the desired fina
 
 Specify the event, circumstances, participants, relevant details and observable success criteria. Distinguish a desired outcome from a prediction of what will actually happen.
 
-For recognition of events by predefined markers and the author's personal observation, see [Synchronization Methodology (SM)](./synchronization-methodology.md).
+For recognition of events by predefined markers and the author's personal observation, see [Synchronization Methodology (SM)](../synchronization-methodology.md).
 
 ### Prospective test
 
@@ -66,10 +66,32 @@ Record dated descriptions before events occur, define exact and partial matches 
 
 Опиши событие, условия, участников, конкретные детали и наблюдаемые признаки достижения цели. Отличай желаемый результат от прогноза того, что действительно произойдёт.
 
-Распознавание событий по заранее заданным признакам и личное наблюдение автора вынесены в [методологию синхронизации (SM)](./synchronization-methodology.md).
+Распознавание событий по заранее заданным признакам и личное наблюдение автора вынесены в [методологию синхронизации (SM)](../synchronization-methodology.md).
 
 ### Как исследовать
 
 Заранее фиксировать датированные описания, определять критерии точного и частичного совпадения, учитывать как совпадения, так и несовпадения, сравнивать с ожидаемой частотой случайных совпадений. Не менять критерии после события и уважать самостоятельность других людей.
 
 **Сначала опиши намерение и конечный результат. Путь может оставаться открытым.**
+
+## SDIA v1.0 — исполнимый контракт этапа 01
+
+Вход: Пользовательская цель, ограничения, бюджет, предыдущий checkpoint.
+
+Действие: Раздели цель на обязательные и желательные свойства; зафиксируй исходную метрику, пороги, условия проверки и разрешённые действия. Не меняй цель ради метрики.
+
+Выход: `goal.json` по [общему контракту](execution-protocol.md). Сохрани наблюдаемые данные, ссылки на доказательства, статус, остаток бюджета и версию входов.
+
+Критерий перехода / ветка ошибки: Цель проверяема и критерии согласованы; иначе уточнить существенные неизвестные или зафиксировать допущения.
+
+Следующий этап: 02.
+
+Учебный пример (условный, не измерение): Цель: корректно отвечать на запросы о RAM; тесты обычных формулировок, отрицаний и ошибок.
+
+Проверка: независимый исполнитель должен воспроизвести шаг по указанным входам и получить артефакт с проверяемыми доказательствами. Сравнить с прежним способом при одинаковом бюджете; отсутствие данных означает unknown/blocked. Не присваивать done без фактического результата.
+
+### Готовая команда для ИИ
+> Выполни этап 01 по данному контракту. Прочитай входные артефакты и проверь их версии. Раздели цель на обязательные и желательные свойства; зафиксируй исходную метрику, пороги, условия проверки и разрешённые действия. Не меняй цель ради метрики. Запиши goal.json, доказательства и статус. Цель проверяема и критерии согласованы; иначе уточнить существенные неизвестные или зафиксировать допущения. Не выдумывай действия или метрики; соблюдай права и бюджет.
+
+### English execution summary
+Input: previous validated artifacts and authorized constraints. Output: goal.json. Execute the stated stage, record evidence, apply the transition gate, and proceed to 02 only when justified. Experimental validation pending.

@@ -51,17 +51,17 @@ flowchart TD
 | № | Этап | Статус |
 |---|---|---|
 | 01 | [Определение цели](self-developing-intelligence-architecture/01-goal-definition.md) | GFM — существующий метод |
-| 02 | [Диагностика собственных способностей](self-developing-intelligence-architecture/02-capability-diagnostics.md) | Заготовка для исследований |
-| 03 | [Обнаружение недостающих способностей](self-developing-intelligence-architecture/03-capability-gap-detection.md) | Заготовка для исследований |
-| 04 | [Выбор необходимого опыта](self-developing-intelligence-architecture/04-experience-selection.md) | Заготовка для исследований |
+| 02 | [Диагностика собственных способностей](self-developing-intelligence-architecture/02-capability-diagnostics.md) | Методология v1.0 — проверка ожидается |
+| 03 | [Обнаружение недостающих способностей](self-developing-intelligence-architecture/03-capability-gap-detection.md) | Методология v1.0 — проверка ожидается |
+| 04 | [Выбор необходимого опыта](self-developing-intelligence-architecture/04-experience-selection.md) | Методология v1.0 — проверка ожидается |
 | 05 | [Построение пути](self-developing-intelligence-architecture/05-path-planning.md) | BGP — существующий метод |
 | 06 | [Получение опыта](self-developing-intelligence-architecture/06-experience-acquisition.md) | LDL — существующий метод |
 | 07 | [Извлечение концепции](self-developing-intelligence-architecture/07-concept-extraction.md) | EDM — существующий метод |
-| 08 | [Проверка освоения способности](self-developing-intelligence-architecture/08-learning-completion.md) | Заготовка для исследований |
+| 08 | [Проверка освоения способности](self-developing-intelligence-architecture/08-learning-completion.md) | Методология v1.0 — проверка ожидается |
 | 09 | [Сохранение и автоматизация](self-developing-intelligence-architecture/09-experience-storage-and-automation.md) | EFI + RASI — существующий метод |
-| 10 | [Выбор следующей цели развития](self-developing-intelligence-architecture/10-next-development-direction.md) | Заготовка для исследований |
+| 10 | [Выбор следующей цели развития](self-developing-intelligence-architecture/10-next-development-direction.md) | Методология v1.0 — проверка ожидается |
 
-Пять недостающих этапов содержат исследовательские задания, предварительные алгоритмы и критерии проверки. Пять существующих этапов содержат копии соответствующих методологий (этап 09 объединяет EFI и RASI). Исследования и сквозной эксперимент ещё не выполнены.
+Все десять этапов содержат исполнимые контракты v1.0. Пять бывших заготовок дополнены научными основаниями по доступным аннотациям. [Единый протокол выполнения](self-developing-intelligence-architecture/execution-protocol.md) задаёт передачу данных, контроль переходов, бюджет, восстановление и проверку. Реализация контроллера и экспериментальная валидация ещё не выполнены.
 
 ## Главные концепции всех методологий
 

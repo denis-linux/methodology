@@ -64,3 +64,25 @@ Experiential learning, reflective practice, transformative learning, situated le
 
 ## English
 Life-Driven Learning treats life stages as opportunities to acquire missing capabilities. Compare abilities before and after a stage, extract a concrete mechanism, test transfer to another task, preserve reusable experience, and evaluate the remaining value of the environment before choosing a next step. The author's bank example illustrates procedural thinking. This is a reflective learning framework, not evidence that life events are externally arranged as lessons or that mastering a skill requires leaving a job. Possible AI analogue: capability-gap detection, task experience, validation, procedural memory and subsequent task selection. Scientific literature review and independent evaluation remain pending.
+
+## SDIA v1.0 — исполнимый контракт этапа 06
+
+Вход: plan.json, разрешённая среда исполнения.
+
+Действие: Выполняй шаги в песочнице, фиксируй действие, вход, фактический выход, ошибки, обратную связь и затраты. Отделяй наблюдение от интерпретации. Не сохраняй секреты; при ошибке откатить или перепланировать.
+
+Выход: `experience.jsonl` по [общему контракту](execution-protocol.md). Сохрани наблюдаемые данные, ссылки на доказательства, статус, остаток бюджета и версию входов.
+
+Критерий перехода / ветка ошибки: Существует воспроизводимый журнал и доказательства; если маршрут не работает, 05.
+
+Следующий этап: 07.
+
+Учебный пример (условный, не измерение): Записать реальные ответы инструмента и ошибки выбора; не придумывать успешные запуски.
+
+Проверка: независимый исполнитель должен воспроизвести шаг по указанным входам и получить артефакт с проверяемыми доказательствами. Сравнить с прежним способом при одинаковом бюджете; отсутствие данных означает unknown/blocked. Не присваивать done без фактического результата.
+
+### Готовая команда для ИИ
+> Выполни этап 06 по данному контракту. Прочитай входные артефакты и проверь их версии. Выполняй шаги в песочнице, фиксируй действие, вход, фактический выход, ошибки, обратную связь и затраты. Отделяй наблюдение от интерпретации. Не сохраняй секреты; при ошибке откатить или перепланировать. Запиши experience.jsonl, доказательства и статус. Существует воспроизводимый журнал и доказательства; если маршрут не работает, 05. Не выдумывай действия или метрики; соблюдай права и бюджет.
+
+### English execution summary
+Input: previous validated artifacts and authorized constraints. Output: experience.jsonl. Execute the stated stage, record evidence, apply the transition gate, and proceed to 07 only when justified. Experimental validation pending.

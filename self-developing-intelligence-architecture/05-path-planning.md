@@ -67,3 +67,25 @@ A: Linux, Python и локальная модель (предполагаютс�
 
 ## English
 Given observed initial state A and desired, testable goal B, construct the missing development path by forward planning from available resources and backward planning from goal prerequisites. Specify target architecture, search existing solutions, join compatible intermediate states, compare alternative dependency graphs, validate every transition and select a minimal feasible plan. Execute with checkpoints and replan after actual results. Distinct from historical reconstruction: B is a requirement rather than an observed fact. No path or global optimum is guaranteed. Status: proposed, independent evaluation pending.
+
+## SDIA v1.0 — исполнимый контракт этапа 05
+
+Вход: curriculum.json, текущее состояние, цель.
+
+Действие: Опиши конечную архитектуру, иди назад от результатов к предпосылкам и вперёд от имеющихся средств. Найди готовые решения, проверь интерфейсы, выстрой граф зависимостей. Для каждого шага задай действие, тест, стоимость, откат. Исключи лишнее.
+
+Выход: `plan.json` по [общему контракту](execution-protocol.md). Сохрани наблюдаемые данные, ссылки на доказательства, статус, остаток бюджета и версию входов.
+
+Критерий перехода / ветка ошибки: Все обязательные переходы осуществимы либо помечены blocked; при невозможности вернуться в 04.
+
+Следующий этап: 06.
+
+Учебный пример (условный, не измерение): Проверить free, выбрать формат ответа, подключить разрешённый вызов, выполнить учебные задачи.
+
+Проверка: независимый исполнитель должен воспроизвести шаг по указанным входам и получить артефакт с проверяемыми доказательствами. Сравнить с прежним способом при одинаковом бюджете; отсутствие данных означает unknown/blocked. Не присваивать done без фактического результата.
+
+### Готовая команда для ИИ
+> Выполни этап 05 по данному контракту. Прочитай входные артефакты и проверь их версии. Опиши конечную архитектуру, иди назад от результатов к предпосылкам и вперёд от имеющихся средств. Найди готовые решения, проверь интерфейсы, выстрой граф зависимостей. Для каждого шага задай действие, тест, стоимость, откат. Исключи лишнее. Запиши plan.json, доказательства и статус. Все обязательные переходы осуществимы либо помечены blocked; при невозможности вернуться в 04. Не выдумывай действия или метрики; соблюдай права и бюджет.
+
+### English execution summary
+Input: previous validated artifacts and authorized constraints. Output: plan.json. Execute the stated stage, record evidence, apply the transition gate, and proceed to 06 only when justified. Experimental validation pending.
