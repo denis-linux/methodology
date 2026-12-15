@@ -160,3 +160,47 @@ flowchart TD
 
 ### Источники и пределы текущей ревизии
 В v0.2 уточнён исполнительный алгоритм на базе ранее собранных источников и методов; новые внешние исследования в этой ревизии не проводились. Пошаговая спецификация является проектом для последующего эксперимента, не доказательством глобальной оптимальности.
+
+## Расширение v0.3 — от исследования к инструкции для абсолютного новичка
+16.12.2026. Сохраняет базовый GEM v0.2. Новый профиль применяется, когда результат должен быть воспроизводим человеком, умеющим только пользоваться ИИ, и передаваем следующему агенту.
+
+### Алгоритм
+1. Прочитать актуальные материалы проекта и применимые методологии, определить уже достигнутые результаты.
+2. Начать с конца: простыми словами описать готовый продукт, показать 2–3 примера взаимодействия с ним; отличать целевой сценарий от реально работающего.
+3. Снять абстракцию: функция → вход → механизм → выход → проверка. Построить граф предпосылок от конечной цели до доступных ресурсов.
+4. Найти готовую архитектуру, затем компоненты, исследования, код, данные и официальную документацию. Проверить требования, лицензии, совместимость. Разработать только отсутствующие элементы.
+5. Составить таблицу: компонент | зачем нужен | откуда получить | зависимости | вход/выход | проверка | статус.
+6. Выбрать минимальный полезный результат, упорядочить шаги по зависимостям. Не скачивать всё заранее.
+7. Для каждого необходимого действия описать цель, предпосылки, куда нажать или какую команду выполнить, ожидаемый результат, проверку, восстановление после ошибки, риски и необходимые разрешения. Проверить окружение до установки.
+8. Проверить компоненты отдельно на небольших разрешённых данных, затем интеграцию. Записывать версии, команды, вывод, метрики, контрольный метод и ограничения. Не выдавать план за результат.
+9. Провести аудит глазами абсолютного новичка: что ему непонятно? Что делать первым? Где взять файл, куда вставить команду, какие данные нужны, как отличить успех от ошибки? Все пробелы превратить в конкретные дополнения. При возможности провести независимое воспроизведение инструкции.
+10. В начале документа разместить человеческую точку входа, в конце — инструкции для следующего ИИ на английском для согласованности технического описания (язык не гарантирует лучшего рассуждения).
+11. Зафиксировать дату, версию, артефакты, доказательства, блокеры и один следующий незавершённый шаг. Сохранить и проверить запись на GitHub, если доступно.
+12. Повторять только до достижения заданной цели; если доступ или данные отсутствуют, честно зафиксировать блокер.
+
+### Два уровня документации
+Человеку: начни здесь, простой пример результата, словарь по необходимости, пошаговые действия, проверка и диагностика.
+ИИ: полная цель, контекст, ссылки на методологии, зависимости, правила поиска и исполнения, тесты, ограничения, формат сохранения опыта и точка продолжения.
+
+Статусы компонентов: researched / candidate / installed / tested / integrated / blocked. Не пропускать уровни без доказательств.
+
+### Пример из практики: Medium Extra Sense
+[Исходный проект](https://github.com/denis-linux/practical-knowledge/blob/main/medium-extra-sense.md). Цель — локальный помощник с научными аналогами необычных способностей. RSD дала каталог функций, далее найдены кандидаты llama.cpp, StatsForecast, DoWhy и PySR. Аудит обнаружил, что новичок не знает, как начать, проверить окружение и продолжить с другим ИИ. В документ добавлены диагностические команды, примеры входов и выходов, словарь, английские инструкции и resume point. Это реальный пример улучшения документации, а не завершённое приложение: установка и интеграция не подтверждены. Научные аналоги не доказывают паранормальные явления.
+
+### AI continuation instructions (English)
+Your mission is to turn a desired outcome into a reproducible solution usable by a non-expert with AI assistance.
+- Read current project materials and applicable methodologies. Reuse completed work.
+- Define observable outcomes, examples, acceptance criteria, inputs and constraints. Work backward through dependencies.
+- Search for complete existing architectures, then components, primary research, official documentation and permitted data. Verify candidates before installation.
+- Select the smallest useful implementation. Execute safe authorized tests or provide exact commands. Never fabricate results or claim access you do not have.
+- Explain every human action in the user's language: purpose, location, exact action, expected output, verification, recovery and risks. Ask only necessary questions.
+- Record actual versions, environment, commands, outputs, baseline metrics and limitations. Distinguish research, installation, testing and integration.
+- Review your instructions as a novice. Fix missing prerequisites, ambiguous references and unexplained actions. Seek independent reproduction when feasible.
+- Respect privacy, permissions, safety and cost constraints. Do not equate simulation with reality or hypotheses with established facts.
+- Save artifacts, verify saved content, and report completed work, evidence, blockers and exactly one next unfinished milestone.
+- Stop at the requested acceptance criteria. Report incomplete work honestly.
+
+### Проверка расширения
+Сравнить исходную техническую документацию и улучшенную версию на одинаковых задачах с независимыми пользователями или агентами. Метрики: доля успешно воспроизведённых шагов, число уточнений, ошибок, необъяснённых предпосылок и человеческих действий, время до первого работающего результата. Сравнительный эксперимент пока не проведён.
+
+Связанные методы: [RSD](reverse-science-discovery.md), [ARM](abstraction-removal-methodology.md), [RII](recursive-instruction-improvement.md), [IIM](iterative-improvement-methodology.md).
