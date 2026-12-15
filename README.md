@@ -92,6 +92,10 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 45. [Recursive AI Self-Improvement (RASI)](./recursive-ai-self-improvement.md) — convert completed tasks into reusable instructions, tools and improved algorithms with a specialized Algorithmator agent.
 
+46. [Scientific Novelty Search (IRDNS)](./scientific-novelty-methodology.md) — iterative resource-driven discovery, 30 novelty operators and a complete automated R&D pipeline for Embedded AI and Efficient Vision.
+47. [Novelty Algorithm](./novelty-algorithm.md) — create new possibilities by transforming, improving and combining existing resources.
+48. [Methodology Generator](./methodology-generator.md) — recursively generate methodologies from existing methodologies; see the [agent prompt](./methodology-generator-prompt.md).
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -159,6 +163,10 @@ English and Russian versions are included.
 44. [Инструкция создания алгоритмов (RAC)](./recursive-algorithm-creation.md) — собери существующие алгоритмы в архив, передай ИИ и рекурсивно улучшай полученные алгоритмы.
 
 45. [Методология улучшения ИИ (RASI)](./recursive-ai-self-improvement.md) — после каждого запроса создавай или улучшай инструкции, автоматизируй их инструментами и передавай алгоритмы Алгоритматору.
+
+46. [Поиск научной новизны (IRDNS)](./scientific-novelty-methodology.md) — рекурсивно исследуй возможности ресурсов, применяй 30 операторов новизны и автоматизируй исследования Embedded AI и Efficient Vision.
+47. [Алгоритм новизны](./novelty-algorithm.md) — создавай новое из старого посредством преобразования, улучшения, соединения и синергии.
+48. [Генератор методологий](./methodology-generator.md) — рекурсивно создавай методологии из методологий; [готовый промпт](./methodology-generator-prompt.md).
 
 ### С чего начать
 
