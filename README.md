@@ -44,7 +44,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — draft v0.1: assess cumulative incidental benefits and costs of activity.
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — infer, generalize and automate a demonstrated human workflow.
-38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core methodology: infer plausible antecedents from the final outcome back to the original need, then validate forward.
+38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward.
 
 ### Where to start
 
@@ -101,7 +101,7 @@ English and Russian versions are included.
 36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — черновик v0.1: оценивай накопительную пассивную пользу и потери деятельности.
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — извлекай намерение и автоматизируй действия по зерну человеческого опыта.
-38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — главная методика: распутывай конечный результат до первоначальной потребности обратным прогнозированием ИИ, затем проверяй в прямом направлении.
+38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении.
 
 ### С чего начать
 
