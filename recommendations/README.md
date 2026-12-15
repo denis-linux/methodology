@@ -275,3 +275,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [decisions/decision-outcome-tracking](./decisions/decision-outcome-tracking.md)
 - [methodologies/methodology-evolution](./methodologies/methodology-evolution.md)
 - [methodologies/methodology-conflict-resolution](./methodologies/methodology-conflict-resolution.md)
+
+
+## SDMR 2.1 — batch 9 / Пачка 9
+8 methodology and project files provisionally refined; 72/78 total, 6 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов методологий и проектов; всего 72 из 78, осталось 6.
+- [methodologies/methodology-dependency-graph](./methodologies/methodology-dependency-graph.md)
+- [methodologies/methodology-compression](./methodologies/methodology-compression.md)
+- [methodologies/methodology-coverage](./methodologies/methodology-coverage.md)
+- [methodologies/methodology-retirement](./methodologies/methodology-retirement.md)
+- [projects/architecture-generator](./projects/architecture-generator.md)
+- [projects/hypothesis-engine](./projects/hypothesis-engine.md)
+- [projects/scientific-novelty-finder](./projects/scientific-novelty-finder.md)
+- [projects/knowledge-graph-engine](./projects/knowledge-graph-engine.md)
