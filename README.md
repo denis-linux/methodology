@@ -392,3 +392,8 @@ English and Russian versions are included.
 - [Новая методология EDD](./emotion-driven-discovery.md) — эмоции как возможная внутренняя телеметрия значимости информации, инструкция человеку, научные источники, журнал наблюдений, экспериментальный протокол и вычислительный аналог для AGI.
 - Связь с [жизненными сигналами (LSI)](./life-signal-interpretation-methodology.md), [направленным вниманием (ADD)](./attention-driven-discovery.md) и [синхронизацией (SM)](./synchronization-methodology.md).
 - **Эмоция определяет, что исследовать; эксперимент — чему верить.** Эффективность и научная новизна требуют проверки.
+
+
+## Recommendations / Рекомендации
+
+[Каталог предложенных методологий и проектов / Proposed methodologies and projects](./recommendations/README.md) — candidates for review, not approved methods.
