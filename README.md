@@ -37,6 +37,10 @@ A collection of practical research and engineering methodologies by Denis Konova
 29. [Contemplative Reflection (CR)](./contemplative-reflection.md) — Study documented contemplative traditions, formulate a question, use a brief ordinary quiet reflection if comfortable, treat arising ideas as personal thoughts, independently verify factual claims. Stop if distressing or disruptive.
 30. [Experience Decoding Methodology (EDM)](./experience-decoding-methodology.md) — Define a question, retrieve relevant experiences, express each as an analogy, abstract causal relationships, formulate a transferable principle, test on a new problem. AI may help extract candidates from notes with permission.
 31. [Existing Answer Methodology (EAM)](./existing-answer-methodology.md) — search for functionally equivalent mechanisms in technology, nature and life before invention.
+32. [Attention-Driven Discovery (ADD)](./attention-driven-discovery.md) — direct attention toward a question and test relevant observations.
+33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — separate executor and critic and measure the useful iteration count.
+34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — match explicit improvement goals to existing research and implementations.
+35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — compare alternative improvements using a vector of benefits and trade-offs.
 
 ### Where to start
 
@@ -86,6 +90,10 @@ English and Russian versions are included.
 29. [Contemplative Reflection (CR)](./contemplative-reflection.md) — Созерцательное размышление.
 30. [Experience Decoding Methodology (EDM)](./experience-decoding-methodology.md) — Извлечение принципов из жизненного опыта.
 31. [Existing Answer Methodology (EAM)](./existing-answer-methodology.md) — ищи существующие функциональные аналоги в технологиях, природе и жизни до изобретения.
+32. [Attention-Driven Discovery (ADD)](./attention-driven-discovery.md) — направляй внимание на вопрос и проверяй полезные наблюдения.
+33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — разделяй исполнителя и критика, измеряй полезное число итераций.
+34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — сопоставляй цели улучшения с готовыми исследованиями и реализациями.
+35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — сравнивай альтернативы по вектору улучшений и потерь.
 
 ### С чего начать
 
