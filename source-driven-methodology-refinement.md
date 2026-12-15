@@ -1,6 +1,6 @@
 # Source-Driven Methodology Refinement (SDMR) / Доработка методологий на основе первоисточников
 Author / Автор: Denis Konovalov
-Version: 2.0
+Version: 2.1
 
 ## Purpose / Цель
 Turn each short recommendation into a concise, actionable, evidence-grounded methodology. Preserve the original purpose and file path. / Превратить каждую короткую рекомендацию в тезисную, применимую методологию с опорой на первоисточники. Сохранить исходную цель и путь файла.
@@ -99,3 +99,49 @@ Actual actions in this iteration / Реальные действия этой и
 - For recommendations batch use README priorities, bounded batches and checkpoint; do not silently promote recommendations into approved core methods. / Для рекомендаций используй приоритеты README, ограниченные пачки и контрольные точки; не переноси автоматически в утверждённые методы.
 
 Scope of this iteration: SDMR and root README only; recommendations unchanged. Full library reread and independent pilot not completed in this iteration. / Область текущей итерации: только SDMR и основной README; рекомендации не изменены. Полное повторное чтение библиотеки и независимый пилот в этой итерации не завершены.
+
+
+## SDMR 2.1 — Human-first clarity and low-compute execution / Понятность человеку и экономное исполнение
+
+### Audit of iteration 1 / Аудит первой итерации
+All eight preliminary recommendation files were reread. Findings: repeated generic sources and human instructions, mixed languages, missing explicit data contracts, insufficient worked intermediate outputs, and no independent execution. / Перечитаны восемь файлов. Обнаружены повторяющиеся общие источники и инструкции, смешение языков, отсутствие явных контрактов данных и промежуточных результатов, отсутствие независимого исполнения.
+- Selection: missing concrete selection rules.
+- Composition: missing artifact schemas and compatibility conditions.
+- Benchmarking: missing metric formulas, run configuration and decision rule.
+- Router: missing request-to-method mapping and abstention example.
+- Compiler: missing formal input/output and tool binding example.
+- Experience Engine: missing record schema and sample retrieval.
+- Research Engine: missing concrete queries, evidence records and stopping rule.
+- Experiment Engine: missing runnable configuration, expected outputs and correctness threshold.
+
+### Mandatory document structure / Обязательная структура
+1. Human summary in plain Russian: what problem, when to use, what result; define acronyms on first use. Separate English summary rather than mixing languages sentence by sentence.
+2. General procedure independent of the example: explicit inputs, actions, outputs, conditions, failure and stop.
+3. Worked example with concrete sample inputs and intermediate artifacts; show why each decision follows from observable evidence. Mark synthetic values.
+4. Compact AI execution contract: stable step IDs, required fields, tool or operation, output schema, next condition, error status, budget. Prefer a simple table or structured YAML/JSON only where it reduces ambiguity; no mandatory duplicate machine representation for trivial procedures.
+5. Evidence appendix: specific claim → source → relevant section → applicability and limits. Shared sources may be linked once; do not copy unrelated citations. Record actual access level.
+6. Acceptance tests, unresolved questions and status. / Сначала понятное человеку описание, затем общий алгоритм, конкретный пример, компактный контракт ИИ, доказательства и тесты. Русский и английский разделы разделять; не дублировать машинное представление без пользы.
+
+### Low-compute rules / Правила экономии вычислений
+- Resolve metaphors and ambiguous concepts during authoring; preserve metaphors only as optional teaching illustrations, never as executable conditions. / Расшифровывать метафоры при создании метода, а не при каждом запуске.
+- Use deterministic lookup, schema validation, parsing, arithmetic and branching when possible; use LLM only for unresolved semantic decisions. / Поиск по реестру, проверку схем, разбор, арифметику и ветвления выполнять обычными алгоритмами.
+- Build a reusable methodology index once; retrieve only relevant methods and changed source sections, cache by commit/hash and invalidate on changes. / Индексировать один раз, извлекать нужное, кешировать по версии и обновлять при изменениях.
+- Separate expensive research at authoring time from cheap runtime execution; do not repeat literature search unless evidence is missing, stale or task conditions differ. / Разделить исследование при разработке и дешёвое исполнение.
+- Set explicit task-specific limits on tokens, searches, retries and time; return blocked/partial when exhausted. Escalate to a stronger model only when a specific unresolved decision warrants it. / Ограничить токены, поиск, повторы и время; эскалация только при конкретной необходимости.
+- Do not require an entire repository reread for every task; initial inventory plus incremental updates. / Не перечитывать весь репозиторий при каждом запросе.
+- Use concrete verbs and named artifacts; replace “find best”, “understand”, “improve” with selection criteria and observable outputs. / Заменить абстрактные глаголы проверяемыми действиями.
+
+### Worked example / Учебный пример (synthetic / условный)
+Before: “Find a suitable methodology.” / До: «Найди подходящую методологию».
+1. Input: goal=accelerate OCR, profile_available=false, quality_must_not_decrease=true.
+2. Lookup registry by goal=optimization; candidate BDO (bottleneck-driven optimization).
+3. Check prerequisite: profile missing. Return next_action=measure_baseline, not an arbitrary optimization.
+4. Synthetic measurement: load=20 ms, recognition=180 ms, total=200 ms. Recognition is 90% of measured total.
+5. Select RUR (reuse-first research) to investigate compatible recognition engines; preserve quality constraint.
+6. Output: selected method IDs, measured bottleneck, next action, acceptance test (same documents, no quality loss, lower total latency).
+7. Failure example: if no timing data can be collected, return blocked: missing measurement; do not invent values.
+This example is illustrative, not an actual OCR benchmark. / Пример условный, не реальный бенчмарк.
+
+### Acceptance gates / Приёмка
+Human test: a reader unfamiliar with the library can identify purpose, next action and result without decoding acronyms or metaphors. AI test: independent executor receives only method, declared tools and unseen task; count ambiguous steps, clarification requests, tool errors, success, tokens, latency and peak memory where measurable. Compare v2.0 and v2.1 on identical tasks/model/tools and budget; retain quality as a hard constraint. No numerical improvement claimed before measurement. / Проверить понимание человеком и независимое исполнение ИИ; сравнить версии по корректности, вопросам, токенам, задержке и памяти при одинаковых условиях. Экономия не измерена.
+Scope: update SDMR and README only; eight audited files unchanged until next iteration. / В этой итерации изменяются только SDMR и README; восемь файлов пока не переписываются.
