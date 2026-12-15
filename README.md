@@ -625,3 +625,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Life-Driven Learning Methodology (LDL)
 
 [LDL — обучение через жизненные этапы](./life-driven-learning-methodology.md): compare capabilities before and after a life stage, extract a transferable principle, test it, preserve experience and evaluate further learning opportunities. / Сравни способности до и после жизненного этапа, извлеки и проверь принцип, сохрани опыт и осознанно выбери следующий шаг. Личный пример: освоение процедурного мышления в банке. Философская интерпретация не является доказательством внешнего управления событиями. Научные аналоги и экспериментальная проверка ожидаются.
+
+
+## SDIA pilot v0.1 — 16.12.2026
+[Рабочий детерминированный прототип, тесты, результаты и дальнейшие задачи](self-developing-intelligence-architecture/prototype/README.md). Локально пройдены 5/5 тестов; синтетическая маршрутизация 2/4 → 4/4. Это ограниченный демонстратор, а не реализация всего протокола или эксперимент с LLM. Полный контроллер, реальный агент и независимая валидация остаются открытыми задачами.
