@@ -29,6 +29,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — recognize events using predefined observable criteria without prescribing the path.
 21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — alternate focused research with disengagement to generate and test ideas.
+22. [Sleep-Onset Insight (SOI)](./sleep-onset-insight.md) — natural sleep onset and independent verification of spontaneous ideas.
 
 ### Where to start
 
@@ -70,6 +71,7 @@ English and Russian versions are included.
 
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — распознавай события по заранее определённым признакам, не задавая путь их наступления.
 21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — чередуй активное исследование с отдыхом для генерации и проверки идей.
+22. [Sleep-Onset Insight (SOI)](./sleep-onset-insight.md) — естественное засыпание и проверка спонтанных идей.
 
 ### С чего начать
 
