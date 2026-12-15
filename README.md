@@ -25,6 +25,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — infer research directions from public hardware procurement and architecture evidence.
 20. [Tool-First Methodology (TFM)](./tool-first-methodology.md) — create reusable tools before executing large AI tasks to reduce unnecessary inference.
 
+21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — discover new applications and combinations of fundamental mechanisms.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -60,6 +62,8 @@ English and Russian versions are included.
 18. [Methodology Discovery Methodology (MDM)](./methodology-discovery-methodology.md) — автоматизируй поиск, оценку и создание новых инженерных методологий.
 19. [Hardware-Driven Research Intelligence (HDRI)](./hardware-driven-research-intelligence.md) — исследуй перспективные направления по публичным данным о закупках и архитектуре оборудования.
 20. [Tool-First Methodology (TFM)](./tool-first-methodology.md) — сначала создай инструменты для масштабной задачи, затем выполняй её с минимумом лишних вычислений ИИ.
+
+21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — исследуй фундаментальные механизмы, их комбинации и новые практические применения.
 
 ### С чего начать
 
