@@ -1,0 +1,11 @@
+# Attention-Driven Discovery (ADD)
+
+**Author:** Denis Konovalov
+**Version:** 1.0
+
+## English
+Hypothesis: maintaining a research question in mind may help notice relevant information in ordinary experience without continuous deliberate problem solving. Define the question and relevant evidence; continue ordinary activities; record useful observations and counterexamples; abstract mechanisms; verify against the original problem. Compare with ordinary search using verified ideas per hour. Selective attention, priming, prospective memory and incubation are related concepts, not proof of external communication. The Transformer paper [Attention Is All You Need](https://arxiv.org/abs/1706.03762) inspires the name but does not establish a human cognitive mechanism.
+## Русский
+Гипотеза: направленное внимание помогает замечать уже доступную информацию. 1. Задай вопрос. 2. Определи признаки полезного ответа. 3. Продолжай обычную жизнь без непрерывного поиска. 4. Отмечай наблюдения и несовпадения. 5. Выделяй универсальные принципы. 6. Проверяй их экспериментально. Сравни число проверенных идей за единицу времени с обычным поиском. Внимание, прайминг, проспективная память и инкубация — близкие механизмы; название статьи о Transformer не доказывает аналогичный механизм у человека. Внешний источник информации не установлен.
+
+Proposed methodology; effectiveness requires validation. / Предлагаемая методология; эффективность требует проверки.
