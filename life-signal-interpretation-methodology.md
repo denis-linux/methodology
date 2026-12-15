@@ -15,3 +15,6 @@
 ## Основы
 C. G. Jung, Synchronicity (1952); John Dewey, How We Think (1910); James Redfield, The Celestine Prophecy (1993, художественно-духовное произведение, не доказательство механизма).
 Связи: [Experience Decoding](experience-decoding-methodology.md), [Synchronization](synchronization-methodology.md), [Real World Analogy](real-world-analogy-method.md), [RAC](recursive-algorithm-creation.md).
+
+## Дополнение: эмоциональный отклик (EDD)
+В качестве дополнительного внутреннего сигнала значимости события фиксируй естественно возникшую эмоцию, её интенсивность и возможные причины. Не считай её доказательством внешнего знака. Отделяй факт от интерпретации, проверяй альтернативные объяснения и перенос механизма экспериментом; учитывай нейтральные события и ошибки. Полная инструкция: [Emotion-Driven Discovery (EDD)](emotion-driven-discovery.md).
