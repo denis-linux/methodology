@@ -41,6 +41,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — separate executor and critic and measure the useful iteration count.
 34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — match explicit improvement goals to existing research and implementations.
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — compare alternative improvements using a vector of benefits and trade-offs.
+36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — draft v0.1: assess cumulative incidental benefits and costs of activity.
 
 ### Where to start
 
@@ -94,6 +95,7 @@ English and Russian versions are included.
 33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — разделяй исполнителя и критика, измеряй полезное число итераций.
 34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — сопоставляй цели улучшения с готовыми исследованиями и реализациями.
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — сравнивай альтернативы по вектору улучшений и потерь.
+36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — черновик v0.1: оценивай накопительную пассивную пользу и потери деятельности.
 
 ### С чего начать
 
