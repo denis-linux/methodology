@@ -251,6 +251,8 @@ flowchart TD
 
 52. [Freedom-First Income Methodology (FFIM)](./freedom-first-income-methodology.md) — Denis's personal experience: optimize income for freedom, stability and quality of life.
 
+53. [Recursive Experience-Driven Intelligence (REDI)](./recursive-experience-driven-intelligence.md) — structure experience, retrieve knowledge, detect and correct errors, and improve the learning mechanism itself.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -329,6 +331,8 @@ English and Russian versions are included.
 51. [Интеллект через опыт (EFI)](./experience-first-intelligence.md) — преобразуй проверенный опыт в повторно используемые способности.
 
 52. [Методология заработка денег — личный опыт Дениса (FFIM)](./freedom-first-income-methodology.md) — стабильный доход, свобода, минимальный стресс и финансовый риск.
+
+53. [Recursive Experience-Driven Intelligence (REDI)](./recursive-experience-driven-intelligence.md) — грамотно накапливай опыт, формулируй и находи знания, обнаруживай и исправляй ошибки, улучшай сам механизм обучения.
 
 ### С чего начать
 
