@@ -287,3 +287,13 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [projects/hypothesis-engine](./projects/hypothesis-engine.md)
 - [projects/scientific-novelty-finder](./projects/scientific-novelty-finder.md)
 - [projects/knowledge-graph-engine](./projects/knowledge-graph-engine.md)
+
+
+## SDMR 2.1 — batch 10 / Пачка 10
+6 project files provisionally refined; 78/78 total (63 methodologies and 15 projects). Preliminary drafting complete; specialized source review, implementation and independent tests pending. / Предварительная доработка всех 78 файлов завершена (63 методологии и 15 проектов). Научная проверка, реализация проектов и независимые тесты предстоят.
+- [development-engine](./projects/development-engine.md)
+- [failure-analyzer](./projects/failure-analyzer.md)
+- [universal-forecaster](./projects/universal-forecaster.md)
+- [intelligence-benchmark](./projects/intelligence-benchmark.md)
+- [decision-engine](./projects/decision-engine.md)
+- [distributed-intelligence](./projects/distributed-intelligence.md)
