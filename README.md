@@ -526,3 +526,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 | [universal-architecture-explanation.md](./universal-architecture-explanation.md) | Architecture explanation / Объяснение архитектуры | P1 — validate on a real CPU manual and AGI diagram / проверить на документации CPU и схеме AGI |
+
+
+## Life Experience Pattern Discovery (LEPD)
+
+[LEPD — поиск закономерностей и научных аналогов из жизненного опыта](./life-experience-pattern-discovery.md): свободный рассказ → извлечение механизмов → поиск исследований → альтернативные объяснения → проверяемая инструкция. Includes a reusable AI prompt and worked examples. Proposed methodology; validation pending.
