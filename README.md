@@ -515,3 +515,6 @@ For new and revised methodologies include a step-by-step worked example: input �
 ## Teaching-example audit / Аудит учебных примеров
 
 36 core files received additional illustrative numbered examples in this pass. Existing examples were not removed. Recommendations require a separate source-driven refinement pass (SDMR); examples are not experimental evidence. / В этом проходе 36 основных файлов дополнены иллюстративными нумерованными примерами. Старые примеры сохранены. Рекомендации требуют отдельной доработки по SDMR; примеры не являются экспериментальными доказательствами.
+
+
+SDMR v2: [Evidence-based refinement protocol / Доказательная доработка рекомендаций](./source-driven-methodology-refinement.md). Apply in bounded batches only after authorization; independent pilot pending. / Применять пачками после разрешения; независимый пилот предстоит.
