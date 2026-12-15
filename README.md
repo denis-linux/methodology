@@ -274,6 +274,7 @@ flowchart TD
 68. [Experience-Driven Continuation (EDC 80/20)](./experience-driven-continuation.md) — continue a human-created corpus with separate human and AI instructions.
 69. [Source-Driven Methodology Refinement (SDMR)](./source-driven-methodology-refinement.md) — refine recommendations using primary sources, questions, evidence and concise publication.
 70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — unlock existing capabilities before upgrading models or resources.
+71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — infer plausible design needs and discover new applications from technology announcements.
 
 ### Where to start
 
@@ -377,6 +378,7 @@ English and Russian versions are included.
 68. [Experience-Driven Continuation (EDC 80/20)](./experience-driven-continuation.md) — продолжение базы человеческого опыта с отдельными инструкциями человеку и ИИ.
 69. [Source-Driven Methodology Refinement (SDMR)](./source-driven-methodology-refinement.md) — доработка рекомендаций через первоисточники, вопросы, ответы и тезисную публикацию.
 70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — раскрытие имеющихся возможностей до увеличения ресурсов.
+71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — обратное прогнозирование целей разработки и поиск новых применений по технологическим новостям.
 
 ### С чего начать
 
@@ -486,6 +488,8 @@ All files are published and accessible. P1 = proposed first priority; P2 = targe
 | [methodology-generator-prompt.md](./methodology-generator-prompt.md) | Executable prompt for recursive methodology generation / готовый промпт генератора | P1 — test prompt on held-out tasks / проверить промпт на новых задачах |
 
 | [capability-first-methodology.md](./capability-first-methodology.md) | Unlock existing capabilities / Раскрытие возможностей | P1 — benchmark local model / провести бенчмарк локальной модели |
+
+| [reverse-technology-intelligence.md](./reverse-technology-intelligence.md) | Technology news analysis / Анализ технологических новостей | P1 — pilot on M5 or NVIDIA chip / проверить на M5 или чипе NVIDIA |
 
 [Recommendations: individual file responsibilities and next steps / Рекомендации: назначение каждого файла и доработка](./recommendations/README.md)
 
