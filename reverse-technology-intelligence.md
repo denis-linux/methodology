@@ -1,6 +1,6 @@
 # Reverse Technology Intelligence (RTI) / Обратное технологическое прогнозирование
 Author / Автор: Denis Konovalov
-Version: 1.0
+Version: 1.1
 
 ## Principle / Принцип
 Treat a technology announcement as an input to two complementary investigations: infer plausible original needs from architectural changes, then discover new applications enabled by those changes. / Используй новость о технологии для двух исследований: восстанови возможные исходные потребности по изменениям архитектуры, затем найди новые применения этих изменений.
@@ -32,3 +32,23 @@ News and date; primary sources; old vs new feature; mechanism; removed constrain
 
 ## Validation / Проверка
 Compare with ordinary news summarization and unconstrained brainstorming at equal budget: verified feature accuracy, useful feasible applications, false intent claims, prior-art coverage and successful prototypes. Method not yet experimentally validated. / Сравни с обычным пересказом новостей и свободным мозговым штурмом при равном бюджете: точность характеристик, полезные реализуемые применения, ложные выводы о намерениях, покрытие аналогов и успешные прототипы. Метод пока экспериментально не проверен.
+
+
+## Worked example: M5 — one question, one decision / Учебный пример: M5 — один вопрос, одно решение
+
+| Step / Шаг | Question / Вопрос | Answer and next action / Ответ и следующее действие |
+|---|---|---|
+| 1 | Что появилось? / What appeared? | Apple M5, announced 15 October 2025. / Apple M5, представлен 15 октября 2025. |
+| 2 | Где первоисточник? / Primary source? | [Apple announcement](https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/). Read architecture and comparison with M4. / Читаем архитектуру и сравнение с M4. |
+| 3 | Что именно новое? / What changed? | Dedicated neural accelerator in each GPU core; Apple reports over 4x peak GPU AI compute vs M4 and 153 GB/s unified memory bandwidth. / Нейроускоритель в каждом ядре GPU; по данным Apple, более чем четырёхкратный рост пиковой производительности GPU для ИИ и пропускная способность памяти 153 ГБ/с. |
+| 4 | Что является ноу-хау? / Key architectural change? | GPU neural acceleration, not vision itself. Vision is a candidate workload. Global uniqueness is not established; compare competing accelerators separately. / Нейроускорение GPU, а не само компьютерное зрение. Vision — перспективная нагрузка. Мировая уникальность не установлена. |
+| 5 | Какую операцию ускоряет? / Which operation benefits? | Supported neural tensor computations; investigate vision encoder and multimodal inference with compatible Metal/Core ML implementations. / Поддерживаемые тензорные вычисления; исследуем визуальный энкодер и мультимодальный инференс с совместимым Metal/Core ML. |
+| 6 | Зачем нужна быстрая обработка изображений? / Why fast image processing? | Candidate: repeated interpretation of computer screenshots. Other explanations: generation, video, local LLMs. / Кандидат: многократное распознавание скриншотов. Альтернативы: генерация изображений, видео, локальные LLM. |
+| 7 | Какая задача требует этого? / Which task requires it? | A local agent observing the UI and choosing actions. / Локальный агент наблюдает интерфейс и выбирает действия. |
+| 8 | Какая исходная потребность? / Original need? | Automate repetitive computer work locally. This is Denis's hypothesis, not documented Apple intent. / Автоматизировать повторяющуюся работу за компьютером локально. Это гипотеза Дениса, не установленная цель Apple. |
+| 9 | Как использовать самим? / How can we use it? | Screenshot → vision model → action planner → authorized UI tool → screenshot → verification. / Скриншот → vision-модель → планировщик → разрешённый инструмент управления → скриншот → проверка. |
+| 10 | Как проверить? / How to test? | Same model, resolution, precision and tasks on M4/M5; measure vision latency, end-to-end success, energy and memory; verify backend actually uses accelerators. Use sandbox and synthetic data. / Одинаковая модель, разрешение, точность и задачи на M4/M5; измерить задержку vision, успешность, энергию и память; проверить использование ускорителей. Изолированная среда и синтетические данные. |
+| 11 | Итог? / Outcome? | Candidate project: local visual computer-use agent. No prototype or comparative benchmark yet. / Кандидат проекта: локальный визуальный ИИ-сотрудник. Прототип и сравнительный бенчмарк пока не выполнены. |
+
+### Mandatory teaching format / Обязательный формат обучающих примеров
+For each new technology preserve every intermediate question, evidence, answer, inference and reason for the next step. Do not jump from a product name to a project idea. Separate architectural novelty relative to a predecessor from worldwide novelty and from a new application. / Для каждой технологии сохраняй каждый промежуточный вопрос, доказательство, ответ, вывод и причину перехода к следующему шагу. Не перескакивай от названия продукта к идее проекта. Различай новшество относительно предшественника, мировую новизну и новое применение.
