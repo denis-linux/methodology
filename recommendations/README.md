@@ -1,95 +1,173 @@
 # Recommendations / Рекомендации
 
-Кандидаты для обсуждения, не утверждённые методологии и не реализованные проекты. Возможны пересечения с основной библиотекой; проверка новизны и эффективности предстоит.
+Все материалы — опубликованные доступные файлы для дальнейшего развития. P1 — предлагаемый первый приоритет, P2 — последующая детализация. Проекты пока описаны концептуально, не реализованы. Возможны пересечения с основной библиотекой; проверка новизны и эффективности предстоит.
 
 ## research
 - [Question Engineering](./research/question-engineering.md) — Формулировать вопросы, ведущие к открытиям.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Research Budget](./research/research-budget.md) — Ограничивать затраты на исследование.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Evidence Ranking](./research/evidence-ranking.md) — Ранжировать доказательства.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Contradiction Discovery](./research/contradiction-discovery.md) — Искать противоречия работ.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Negative Experience Mining](./research/negative-experience-mining.md) — Изучать неудачные эксперименты.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Assumption Testing](./research/assumption-testing.md) — Проверять скрытые предположения.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Knowledge Gap Mapping](./research/knowledge-gap-mapping.md) — Картировать пробелы знаний.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Independent Discovery](./research/independent-discovery.md) — Искать независимые подтверждения.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Research Compression](./research/research-compression.md) — Сжимать исследования до механизмов.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Hypothesis Elimination](./research/hypothesis-elimination.md) — Исключать неверные гипотезы.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Discovery Probability](./research/discovery-probability.md) — Оценивать перспективность направлений.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 - [Research Saturation](./research/research-saturation.md) — Определять насыщение поиска.
+  - **P2 — Доработка / Next:** Specify sources, search protocol, evidence criteria and controlled comparison / Уточнить источники, протокол поиска, критерии доказательств и сравнение.
 
 ## architecture
 - [Architecture Evolution](./architecture/architecture-evolution.md) — Восстанавливать эволюцию архитектур.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Interface-First Design](./architecture/interface-first-design.md) — Сначала определять интерфейсы.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Architecture Substitution](./architecture/architecture-substitution.md) — Заменять архитектурные блоки.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Complexity Budget](./architecture/complexity-budget.md) — Ограничивать сложность.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Component Independence](./architecture/component-independence.md) — Уменьшать связанность.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Failure-First Architecture](./architecture/failure-first-architecture.md) — Проектировать с учётом отказов.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Resource-First Design](./architecture/resource-first-design.md) — Проектировать под ресурсы.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Dynamic Architecture](./architecture/dynamic-architecture.md) — Перестраивать систему под задачу.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Self-Organizing Architecture](./architecture/self-organizing-architecture.md) — Распределять обязанности автоматически.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 - [Architecture Benchmarking](./architecture/architecture-benchmarking.md) — Сравнивать целые архитектуры.
+  - **P2 — Доработка / Next:** Specify interfaces, constraints, alternatives and benchmark / Описать интерфейсы, ограничения, альтернативы и бенчмарк.
 
 ## experience
 - [Experience Validation](./experience/experience-validation.md) — Проверять опыт перед сохранением.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Expiration](./experience/experience-expiration.md) — Определять устаревание опыта.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Conflict Resolution](./experience/experience-conflict-resolution.md) — Разрешать противоречия знаний.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Generalization](./experience/experience-generalization.md) — Обобщать частный опыт.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Transfer](./experience/experience-transfer.md) — Передавать опыт между агентами.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Selective Forgetting](./experience/selective-forgetting.md) — Убирать ошибочные и бесполезные знания.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Prioritization](./experience/experience-prioritization.md) — Ранжировать опыт под задачу.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Knowledge Activation](./experience/knowledge-activation.md) — Активировать нужные знания.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Intelligence Measurement](./experience/intelligence-measurement.md) — Измерять способность решать новые задачи.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Uncertainty Awareness](./experience/uncertainty-awareness.md) — Определять границы знаний.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Autonomous Questioning](./experience/autonomous-questioning.md) — Самостоятельно формулировать вопросы.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 - [Experience Dependency Mapping](./experience/experience-dependency-mapping.md) — Картировать зависимости знаний.
+  - **P2 — Доработка / Next:** Specify data schema, provenance, update rules and held-out evaluation / Описать формат данных, источники, обновление и независимую проверку.
 
 ## development
 - [Test-First Validation](./development/test-first-validation.md) — Определять проверки до реализации.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Reversible Development](./development/reversible-development.md) — Делать изменения обратимыми.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Dependency Minimization](./development/dependency-minimization.md) — Минимизировать зависимости.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Failure Injection](./development/failure-injection.md) — Проверять надёжность контролируемыми сбоями.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Automatic Recovery](./development/automatic-recovery.md) — Восстанавливаться после ошибок.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Technical Debt Management](./development/technical-debt-management.md) — Управлять техническим долгом.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Development Cost Forecasting](./development/development-cost-forecasting.md) — Прогнозировать стоимость разработки.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Reproducibility-First](./development/reproducibility-first.md) — Обеспечивать воспроизводимость.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Automatic Regression Prevention](./development/automatic-regression-prevention.md) — Предотвращать повторение ошибок.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 - [Security-by-Design](./development/security-by-design.md) — Учитывать безопасность в архитектуре.
+  - **P2 — Доработка / Next:** Specify steps, failure cases, tests and acceptance criteria / Описать шаги, сбои, тесты и критерии приёмки.
 
 ## decisions
 - [Decision Automation](./decisions/decision-automation.md) — Автоматизировать повторяющиеся решения.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Decision Memory](./decisions/decision-memory.md) — Сохранять причины решений.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Counterfactual Analysis](./decisions/counterfactual-analysis.md) — Исследовать альтернативные решения.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Information Value](./decisions/information-value.md) — Оценивать ценность следующей информации.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Decision Reversibility](./decisions/decision-reversibility.md) — Предпочитать обратимые решения.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Opportunity Cost](./decisions/opportunity-cost.md) — Оценивать упущенные возможности.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Confidence Calibration](./decisions/confidence-calibration.md) — Калибровать уверенность.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Goal Conflict Resolution](./decisions/goal-conflict-resolution.md) — Разрешать конфликт целей.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Adaptive Planning](./decisions/adaptive-planning.md) — Перестраивать план по данным.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 - [Decision Outcome Tracking](./decisions/decision-outcome-tracking.md) — Отслеживать последствия решений.
+  - **P2 — Доработка / Next:** Specify decision inputs, rules, uncertainty and outcome tracking / Описать входы, правила, неопределённость и проверку последствий.
 
 ## methodologies
 - [Methodology Selection](./methodologies/methodology-selection.md) — Выбирать методологию под задачу.
+  - **P1 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Composition](./methodologies/methodology-composition.md) — Комбинировать методологии.
+  - **P1 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Benchmarking](./methodologies/methodology-benchmarking.md) — Сравнивать эффективность методологий.
+  - **P1 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Evolution](./methodologies/methodology-evolution.md) — Развивать методологии по результатам.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Conflict Resolution](./methodologies/methodology-conflict-resolution.md) — Разрешать противоречия методов.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Dependency Graph](./methodologies/methodology-dependency-graph.md) — Строить граф зависимостей методов.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Compression](./methodologies/methodology-compression.md) — Объединять похожие методы.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Coverage](./methodologies/methodology-coverage.md) — Искать непокрытые задачи.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 - [Methodology Retirement](./methodologies/methodology-retirement.md) — Выводить неэффективные методы.
+  - **P2 — Доработка / Next:** Specify inputs, outputs, selection rules and comparative evaluation / Описать входы, выходы, правила выбора и сравнение.
 
 ## projects
 - [Research Engine](./projects/research-engine.md) — Автономное исследование.
+  - **P1 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Development Engine](./projects/development-engine.md) — Автономная разработка.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Experience Engine](./projects/experience-engine.md) — Управление опытом.
+  - **P1 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Architecture Generator](./projects/architecture-generator.md) — Генерация архитектур.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Hypothesis Engine](./projects/hypothesis-engine.md) — Генерация и проверка гипотез.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Scientific Novelty Finder](./projects/scientific-novelty-finder.md) — Поиск научной новизны.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Methodology Router](./projects/methodology-router.md) — Выбор методологии.
+  - **P1 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Methodology Compiler](./projects/methodology-compiler.md) — Преобразование методологий в алгоритмы.
+  - **P1 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Knowledge Graph Engine](./projects/knowledge-graph-engine.md) — Граф знаний.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Failure Analyzer](./projects/failure-analyzer.md) — Извлечение опыта из ошибок.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Universal Forecaster](./projects/universal-forecaster.md) — Прогнозирование событий.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Experiment Engine](./projects/experiment-engine.md) — Автоматизация экспериментов.
+  - **P1 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Intelligence Benchmark](./projects/intelligence-benchmark.md) — Измерение функционального интеллекта.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Decision Engine](./projects/decision-engine.md) — Автоматизация решений.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Distributed Intelligence](./projects/distributed-intelligence.md) — Коллектив специализированных моделей.
+  - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
