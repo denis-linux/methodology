@@ -270,6 +270,7 @@ flowchart TD
 64. [Research Continuation Through Constraint Removal (RCCR)](./research-continuation-constraint-removal.md) — identify unresolved research blocked by documented constraints and resume it using available modern resources.
 65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — compose architectures from functional real-world analogies.
 66. [Research-First Development (RFD)](./research-first-development.md) — overarching research and development workflow with method selection and transition criteria.
+67. [Knowledge Frontier Methodology (KFM)](./knowledge-frontier-methodology.md) — reconstruct collective experience and test hypotheses at the unresolved frontier.
 
 ### Where to start
 
@@ -369,6 +370,7 @@ English and Russian versions are included.
 64. [Продолжение исследований через устранение ограничений (RCCR)](./research-continuation-constraint-removal.md) — находи незавершённые научные работы, выявляй причину остановки и проверяй возможность её устранения современными инструментами.
 65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — проектирование архитектур через функциональные аналогии реального мира.
 66. [Research-First Development (RFD)](./research-first-development.md) — главная методология: исследование → разработка, выбор методов и критерии перехода.
+67. [Knowledge Frontier Methodology (KFM)](./knowledge-frontier-methodology.md) — восстанови коллективный опыт и исследуй точку остановки научных знаний.
 
 ### С чего начать
 
