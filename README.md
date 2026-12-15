@@ -253,6 +253,10 @@ flowchart TD
 
 53. [Recursive Experience-Driven Intelligence (REDI)](./recursive-experience-driven-intelligence.md) — structure experience, retrieve knowledge, detect and correct errors, and improve the learning mechanism itself.
 
+54. [Experience Extraction and Automation (EEA)](./experience-extraction-and-automation.md) — extract structured experience, errors, instructions and automation from conversations.
+55. [Infinite Recursive Improvement (IRI)](./infinite-recursive-improvement.md) — escape plateaus, evolve alternative branches and improve the optimizer itself.
+56. [Recursive System Engineering (RSE)](./recursive-system-engineering.md) — decompose, optimize, delegate and automate work recursively.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -333,6 +337,10 @@ English and Russian versions are included.
 52. [Методология заработка денег — личный опыт Дениса (FFIM)](./freedom-first-income-methodology.md) — стабильный доход, свобода, минимальный стресс и финансовый риск.
 
 53. [Recursive Experience-Driven Intelligence (REDI)](./recursive-experience-driven-intelligence.md) — грамотно накапливай опыт, формулируй и находи знания, обнаруживай и исправляй ошибки, улучшай сам механизм обучения.
+
+54. [Experience Extraction and Automation (EEA)](./experience-extraction-and-automation.md) — извлечение опыта из переписок, ошибок, инструкций и автоматизации.
+55. [Infinite Recursive Improvement (IRI)](./infinite-recursive-improvement.md) — бесконечное рекурсивное улучшение, выход из плато и улучшение улучшателя.
+56. [Recursive System Engineering (RSE)](./recursive-system-engineering.md) — системное проектирование, декомпозиция, оптимизация и автоматизация.
 
 ### С чего начать
 
