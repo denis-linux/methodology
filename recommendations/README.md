@@ -191,3 +191,15 @@ Use [SDMR](../source-driven-methodology-refinement.md): primary sources → nuan
 
 ## SDMR 2.1 checkpoint
 Eight P1 files revised with explicit inputs, outputs, rules and synthetic examples; prior versions preserved in Git. Independent tests and specialized source review pending. Remaining 70 unchanged. / Восемь P1 файлов переработаны; независимые тесты и проверка специализированных источников предстоят. Остальные 70 без изменений.
+
+
+## SDMR 2.1 — batch 2 / Пачка 2
+8 research files provisionally refined; 16/78 total, 62 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь исследовательских методов; всего 16 из 78, осталось 62. Проверка специализированных источников и независимые тесты предстоят.
+- [research/question-engineering](./research/question-engineering.md)
+- [research/research-budget](./research/research-budget.md)
+- [research/evidence-ranking](./research/evidence-ranking.md)
+- [research/contradiction-discovery](./research/contradiction-discovery.md)
+- [research/negative-experience-mining](./research/negative-experience-mining.md)
+- [research/assumption-testing](./research/assumption-testing.md)
+- [research/knowledge-gap-mapping](./research/knowledge-gap-mapping.md)
+- [research/independent-discovery](./research/independent-discovery.md)
