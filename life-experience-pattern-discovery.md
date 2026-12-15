@@ -45,3 +45,7 @@ Mitchell, Levin & Krumboltz (1999), Planned Happenstance, https://doi.org/10.100
 
 ## English summary
 LEPD converts freely narrated personal or engineering experiences into structured observations, competing explanatory mechanisms, literature queries, verified analogues and testable practical instructions. It preserves uncertainty, avoids personalized-message interpretations, and updates a versioned evidence corpus with counterexamples.
+
+
+## Исторический опыт
+[HEM](historical-experience-mining.md) расширяет LEPD на поступки исторических личностей, извлечение механизмов из биографий и проверяемый перенос. Различать исторический источник, легенду и современную интерпретацию.

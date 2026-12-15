@@ -75,3 +75,7 @@ C: поиск альтернативных комбинаций (лучевой,
 
 ## English
 Recursive Elimination Methodology: before accelerating a computation, test whether it is necessary. Specify requirements and resource targets, map architecture and dependencies, research prior work, save and benchmark a baseline. Temporarily disable individual blocks or groups in isolation; test correctness, rare cases and end-to-end resource use. Accept only measured improvements within constraints, otherwise roll back and split groups or test alternatives. Recursively descend from subsystems to modules, functions, algorithms and operations. Explore conditional execution, merging and replacement when removal stalls. Test interactions, preserve checkpoints and stop at the goal or budget limit. No global optimum is guaranteed. Distinct from CFM: discover removable components experimentally rather than only remove known redundancy. The transformer example above is illustrative. Compare REM against ordinary optimization and CFM on equal workloads and budgets; independent validation pending.
+
+
+## Историческая аналогия: Диоген и чашка
+[HEM](historical-experience-mining.md) разбирает поздний античный анекдот о Диогене Синопском (Диоген Лаэртский, VI.37) как современную инженерную аналогию: сохранять функцию, искать более простое средство и исключать лишнее только после проверки. Предел оптимизации определяется обязательными требованиями, а не уничтожением цели. Это иллюстрация, не доказательство исторического алгоритма или эффективности метода.
