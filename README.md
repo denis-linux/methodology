@@ -518,3 +518,6 @@ For new and revised methodologies include a step-by-step worked example: input �
 
 
 SDMR v2: [Evidence-based refinement protocol / Доказательная доработка рекомендаций](./source-driven-methodology-refinement.md). Apply in bounded batches only after authorization; independent pilot pending. / Применять пачками после разрешения; независимый пилот предстоит.
+
+
+[SDMR 2.1](./source-driven-methodology-refinement.md) — human-first clarity, explicit execution contracts and low-compute rules / понятность человеку, формальные инструкции и экономия вычислений; аудит восьми рекомендаций, повторная доработка предстоит.
