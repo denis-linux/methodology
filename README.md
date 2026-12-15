@@ -536,3 +536,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Recursive Method and Algorithm Engine (RMAE)
 
 [RMAE — бесконечная рекурсивная генерация методов и алгоритмов](./recursive-method-and-algorithm-engine.md): unified EDC 80/20, Methodology Generator, RAC, IRI and RASI cycle with gap selection, independent validation, checkpoint and resume. Includes executable-agent prompt and controller specification; implementation pending.
+
+
+## Infinite Iteration Design Methodology (IIDM)
+
+[IIDM — метаметодология проектирования бесконечных итераций](./infinite-iteration-design-methodology.md): design and compare alternative iteration architectures before execution; inner improvement, strategy switching and meta-improvement loops, independent tests and resumable controller. Proposed; implementation and validation pending.
