@@ -260,6 +260,11 @@ flowchart TD
 57. [Scientific Experience Extractor (SEE)](./scientific-experience-extractor.md) — extract and verify reusable research experience from scientific publications.
 58. [Bidirectional Evolution Reconstruction (BER)](./bidirectional-evolution-reconstruction.md) — reconstruct past and intermediate steps and forecast alternative futures from any known point.
 
+59. [Experience Definition Methodology (EDM-2)](./experience-definition-methodology.md) — define experience, its dimensions, evidence and successful and failed paths.
+60. [Automatic Experience Mining (AEM-2)](./automatic-experience-mining.md) — extract, verify and index reusable experience from all available authorized ChatGPT conversations.
+61. [Semantic Deabstraction Methodology (SDM)](./semantic-deabstraction-methodology.md) — normalize idioms and ambiguous expressions into context-aware semantic representations.
+62. [Neural Computation Offloading (NCO)](./neural-computation-offloading.md) — delegate validated recurring neural operations to conventional algorithms and tools.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -347,6 +352,11 @@ English and Russian versions are included.
 
 57. [Scientific Experience Extractor (SEE)](./scientific-experience-extractor.md) — извлечение и проверка чужого научного опыта из статей ВАК и диссертаций.
 58. [Bidirectional Evolution Reconstruction (BER)](./bidirectional-evolution-reconstruction.md) — двунаправленная реконструкция развития, восстановление промежуточных шагов и прогнозирование будущего.
+
+59. [Experience Definition Methodology (EDM-2)](./experience-definition-methodology.md) — определение опыта, его составляющих, доказательств, успешных и неудачных путей.
+60. [Automatic Experience Mining (AEM-2)](./automatic-experience-mining.md) — автоматическое извлечение и проверка опыта из всех доступных чатов ChatGPT.
+61. [Semantic Deabstraction Methodology (SDM)](./semantic-deabstraction-methodology.md) — семантическое снятие абстракций, преобразование фразеологизмов и метафор в формализованный смысл.
+62. [Neural Computation Offloading (NCO)](./neural-computation-offloading.md) — делегирование повторяемых нейронных вычислений обычным алгоритмам и инструментам.
 
 ### С чего начать
 
