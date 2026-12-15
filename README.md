@@ -30,6 +30,12 @@ A collection of practical research and engineering methodologies by Denis Konova
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — recognize events using predefined observable criteria without prescribing the path.
 21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — alternate focused research with disengagement to generate and test ideas.
 22. [Sleep-Onset Insight (SOI)](./sleep-onset-insight.md) — natural sleep onset and independent verification of spontaneous ideas.
+23. [Non-Verbal Thinking (NVT)](./non-verbal-thinking.md) — Represent the problem visually, simulate the path of a data item, identify transformations, translate the insight into a formal model and test it.
+24. [Mental Laboratory (ML)](./mental-laboratory.md) — Define a mechanism, mentally simulate normal operation and changes, record predicted outcomes, build a minimal prototype and compare.
+25. [Free Association Research (FAR)](./free-association-research.md) — Define a question, allow ordinary spontaneous associations during a break, identify structural analogies, formulate hypotheses and test them.
+26. [Perspective Shift (PS)](./perspective-shift.md) — Describe the same system as a graph, flow, physical mechanism or resource allocation problem; preserve constraints, derive alternatives and benchmark.
+27. [Contemplative Reflection (CR)](./contemplative-reflection.md) — Study documented contemplative traditions, formulate a question, use a brief ordinary quiet reflection if comfortable, treat arising ideas as personal thoughts, independently verify factual claims. Stop if distressing or disruptive.
+28. [Experience Decoding Methodology (EDM)](./experience-decoding-methodology.md) — Define a question, retrieve relevant experiences, express each as an analogy, abstract causal relationships, formulate a transferable principle, test on a new problem. AI may help extract candidates from notes with permission.
 
 ### Where to start
 
@@ -72,6 +78,12 @@ English and Russian versions are included.
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — распознавай события по заранее определённым признакам, не задавая путь их наступления.
 21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — чередуй активное исследование с отдыхом для генерации и проверки идей.
 22. [Sleep-Onset Insight (SOI)](./sleep-onset-insight.md) — естественное засыпание и проверка спонтанных идей.
+23. [Non-Verbal Thinking (NVT)](./non-verbal-thinking.md) — Мышление без слов.
+24. [Mental Laboratory (ML)](./mental-laboratory.md) — Мысленная лаборатория.
+25. [Free Association Research (FAR)](./free-association-research.md) — Свободные ассоциации.
+26. [Perspective Shift (PS)](./perspective-shift.md) — Смена представления задачи.
+27. [Contemplative Reflection (CR)](./contemplative-reflection.md) — Созерцательное размышление.
+28. [Experience Decoding Methodology (EDM)](./experience-decoding-methodology.md) — Извлечение принципов из жизненного опыта.
 
 ### С чего начать
 
