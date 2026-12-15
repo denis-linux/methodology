@@ -186,3 +186,9 @@ English and Russian versions are included.
 - Создание новой системы: GFM → RFR → RUR → AFR → AEM; при повторных неудачах используй PFD.
 - Исследования и обучение: NFR ищет научные пробелы, PRL восстанавливает путь автора, CDO и RAM ищут альтернативные механизмы, TRM — новые применения технологий, HOM — исторические способы оптимизации.
 - Планирование решений: GFM определяет цель, LSM сравнивает сценарии до начала действий.
+
+## Autonomous task resolution and automation / Автономное решение задач и автоматизация
+
+- [Life Signal Interpretation (LSI) / Интерпретация жизненного опыта](./life-signal-interpretation-methodology.md) — extract useful mechanisms from everyday observations and test their transfer to current tasks.
+- [Maximum Automation Methodology (MAM) / Максимальная автоматизация](./maximum-automation-methodology.md) — eliminate unnecessary work, delegate, reuse tools, automate execution and verification, and reduce human effort iteratively.
+- [Autonomous Task Resolution (ATR) / Автономное решение задач](./autonomous-task-resolution.md) — analyze conversation, recover context, select or synthesize tools, delegate to agents, execute, verify, and improve the process with minimal necessary interlocutor involvement.
