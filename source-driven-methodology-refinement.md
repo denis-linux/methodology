@@ -40,3 +40,18 @@ Compare with direct rewriting without research: source accuracy, coverage, actio
 
 ## Ready prompt / Готовый промпт
 Apply SDMR to the next priority file in recommendations/. Find primary sources first, extract important nuances, formulate questions, search answers, synthesize and verify a concise methodology, update the original file and README, report sources and actual publication. / Примени SDMR к следующему приоритетному файлу recommendations/. Сначала найди первоисточники, выпиши нюансы, сформулируй вопросы, найди ответы, составь и проверь тезисную методологию, обнови исходный файл и README, сообщи источники и факт публикации.
+
+
+## Worked example / Пошаговый учебный пример
+
+**Methodology Benchmarking — illustrative refinement / иллюстративная доработка Methodology Benchmarking**
+
+1. Input: recommendations/methodologies/methodology-benchmarking.md says compare methods on comparable tasks. / Вход: файл предлагает сравнивать методы на сопоставимых задачах.
+2. Find primary sources on experimental design and reproducible benchmarking; search original papers and standards, read accessible sections. / Ищем первоисточники по планированию экспериментов и воспроизводимости, читаем доступные разделы.
+3. Extract candidate nuances: same tasks, same budget, baseline, repetitions, uncertainty. Verify each against sources. / Извлекаем нюансы: одинаковые задачи, бюджет, эталон, повторы, неопределённость; сверяем с источниками.
+4. Questions: how to avoid biased tasks? How to measure human time? How to handle failed runs? / Как исключить смещение задач? Как измерять время человека? Как учитывать неудачные прогоны?
+5. Search answers and record citations; mark unresolved questions. / Ищем ответы, фиксируем ссылки и открытые вопросы.
+6. Synthesize protocol: freeze tasks and criteria, run both methods, record quality and cost, report differences. / Составляем протокол: фиксируем задачи и критерии, запускаем оба метода, записываем качество и затраты, сообщаем различия.
+7. Review, publish in original file and update index only after sources are checked. / Проверяем, публикуем в исходном файле и обновляем индекс после проверки источников. This is a demonstration plan, not a completed source review. / Это план демонстрации, не выполненное исследование.
+
+Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.

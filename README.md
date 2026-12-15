@@ -494,3 +494,15 @@ All files are published and accessible. P1 = proposed first priority; P2 = targe
 [Recommendations: individual file responsibilities and next steps / Рекомендации: назначение каждого файла и доработка](./recommendations/README.md)
 
 | [source-driven-methodology-refinement.md](./source-driven-methodology-refinement.md) | Refine recommendations / Доработка рекомендаций | P1 — pilot on one recommendation / проверить на одной рекомендации |
+
+
+## Teaching examples / Учебные примеры
+
+For new and revised methodologies include a step-by-step worked example: input → question → evidence → decision → next step → outcome; distinguish actual experience from illustrative scenarios. / Для новых и доработанных методологий добавляй пошаговый пример: вход → вопрос → доказательство → решение → следующий шаг → результат. Отличай реальный опыт от иллюстративного сценария.
+
+- [research-first-development.md](./research-first-development.md) — worked example / пошаговый пример
+- [knowledge-frontier-methodology.md](./knowledge-frontier-methodology.md) — worked example / пошаговый пример
+- [experience-driven-continuation.md](./experience-driven-continuation.md) — worked example / пошаговый пример
+- [source-driven-methodology-refinement.md](./source-driven-methodology-refinement.md) — worked example / пошаговый пример
+- [capability-first-methodology.md](./capability-first-methodology.md) — worked example / пошаговый пример
+- [reverse-technology-intelligence.md](./reverse-technology-intelligence.md) — worked example / пошаговый пример

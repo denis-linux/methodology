@@ -35,3 +35,18 @@ Proposal: research-methodology and development-methodology as two future special
 
 ## Validation / Проверка
 Compare with direct development on comparable tasks: total research + development time, rework, quality, cost, reuse rate, reproducibility. Research overhead may outweigh benefits on simple tasks. / Сравни с прямой разработкой на сопоставимых задачах: суммарное время исследования и разработки, переделки, качество, стоимость, доля переиспользования, воспроизводимость. Для простых задач исследование может быть избыточным. Method not yet validated / Метод пока не проверен.
+
+
+## Worked example / Пошаговый учебный пример
+
+**Linux Agent — illustrative workflow / иллюстративный сценарий Linux Agent**
+
+1. Need: automate Linux diagnostics. / Потребность: автоматизировать диагностику Linux.
+2. Question: is a complete agent already available? Search repositories and documentation; compare permissions and tool support. / Есть ли готовый агент? Ищем репозитории и документацию, сравниваем права и инструменты.
+3. If no complete fit, identify reusable components: local LLM, memory and disk commands, tool registry. / Если целого решения нет, выделяем готовые компоненты: локальная модель, команды памяти и диска, реестр инструментов.
+4. Design architecture: request → instruction lookup → tool execution → verification. / Архитектура: запрос → поиск инструкции → инструмент → проверка.
+5. Research gate: define one test, e.g. report available RAM against /proc/meminfo. / Критерий перехода: тест доступной RAM по /proc/meminfo.
+6. Build only missing adapter; run test, record failure or success. / Реализуем только недостающий адаптер, запускаем тест, фиксируем результат.
+7. If wrong, return to research; if correct, save reusable instruction and extend to disk. / При ошибке возвращаемся к исследованию; при успехе сохраняем инструкцию и расширяем на диск.
+
+Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.

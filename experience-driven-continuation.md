@@ -33,3 +33,19 @@ Compare human-only work with assisted continuation at equal quality. Measure hum
 
 ## Ready prompt / Готовый промпт
 Read my files, infer my goals and reasoning from evidence, identify gaps, propose useful continuations, check duplicates, save each separately, preserve originals and report what you actually verified. / Прочитай мои файлы, восстанови цели и логику по данным, найди пробелы, предложи полезные продолжения, проверь дубли, сохрани каждое отдельно, не меняй оригиналы и сообщи, что реально проверено.
+
+
+## Worked example / Пошаговый учебный пример
+
+**Actual repository example / Реальный пример репозитория**
+
+1. Denis supplied principles and examples; the shared repository accumulated individual methodology files. / Денис передал принципы и примеры; накопились отдельные файлы методологий.
+2. Question: what is missing? Assistant read the index and a subset of files; full content audit was not completed at that stage. / Чего не хватает? ИИ прочитал индекс и часть файлов; полный аудит тогда не завершён.
+3. Infer categories: research, architecture, experience, development, decisions and methodology management. / Выделяем направления: исследование, архитектура, опыт, разработка, решения и управление методологиями.
+4. Propose 63 methods and 15 projects as candidates, not proven discoveries. / Предлагаем 63 метода и 15 проектов как кандидатов.
+5. Denis requests one file per idea in recommendations/. / Денис просит отдельный файл на каждую идею в recommendations/.
+6. Publish 78 files and a catalog, update main README. / Публикуем 78 файлов и каталог, обновляем README.
+7. Later verify each indexed file exists and is nonempty; use feedback to improve next iteration. / Позднее проверяем наличие и непустое содержимое каждого файла; используем обратную связь.
+8. Human time was not measured, so 80/20 remains a target. / Время человека не измерялось, 80/20 остаётся целью.
+
+Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.

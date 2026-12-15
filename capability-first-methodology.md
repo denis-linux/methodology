@@ -31,3 +31,19 @@ Compare the same local model A: direct prompt, B: architecture and examples, C: 
 
 ## Ready prompt / Готовый промпт
 Use what is already available. Read the architecture and examples, identify the next useful step, execute it with authorized tools, verify results and report the smallest actual blocker. / Используй то, что уже есть. Прочитай архитектуру и примеры, определи следующий полезный шаг, выполни его разрешёнными инструментами, проверь результат и сообщи минимальное реальное ограничение.
+
+
+## Worked example / Пошаговый учебный пример
+
+**Local model and Linux tools — illustrative experiment / иллюстративный эксперимент с локальной моделью**
+
+1. Goal: local model reports available RAM accurately. / Цель: локальная модель правильно сообщает доступную RAM.
+2. Ask without tools; model cannot know live RAM from weights. / Спрашиваем без инструментов: модель не знает текущую RAM из весов.
+3. Question: is intelligence missing or access to data? / Чего не хватает: интеллекта или доступа к данным?
+4. Provide architecture and one example instruction: read /proc/meminfo, use MemAvailable, convert units. / Передаём архитектуру и пример инструкции: прочитать /proc/meminfo, использовать MemAvailable, преобразовать единицы.
+5. Give authorized read-only tool; model calls it and interprets output. / Даём разрешённый инструмент чтения; модель вызывает его и интерпретирует вывод.
+6. Check against direct command; if parsing fails, use deterministic parser instead of larger model. / Сверяем с прямой командой; при ошибке разбора используем детерминированный парсер вместо большей модели.
+7. Save working instruction, ask model to extend pattern to disk and uptime, test separately. / Сохраняем рабочую инструкцию, просим продолжить на диск и uptime, тестируем отдельно.
+8. Measure human effort and success before claiming benefit. / Измеряем труд человека и успешность до заявления об улучшении.
+
+Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.
