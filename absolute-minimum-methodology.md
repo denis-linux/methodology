@@ -1,0 +1,34 @@
+# Absolute Minimum Methodology (AMM)
+
+**Author:** Denis Konovalov  
+**Version:** 1.0
+
+## English — Do the absolute minimum
+
+If two approaches produce equivalent required outcomes, choose the one requiring the least effort, time and resources. Additional effort has no intrinsic value when it does not improve the outcome.
+
+1. Define the required outcome and acceptance criteria.
+2. Search for a complete ready-made solution.
+3. If unavailable, choose the simplest sufficient implementation.
+4. Verify equivalence against all requirements, including safety, reliability, quality, licensing and maintenance.
+5. Stop once requirements are satisfied. Add complexity only when it provides measurable necessary value.
+
+Compare total lifecycle effort, not merely initial implementation time. For example, ten hours of development versus thirty minutes adapting an existing solution saves 95% of initial time if the outcomes are equivalent (illustrative, not measured). Learning or scientific novelty may themselves be required outcomes.
+
+Related methodologies: RFR defines the result, AFR-A searches complete architectures, RUR reuses solutions, CFM removes excess, AMM minimizes unnecessary effort and defines when to stop.
+
+## Русский — Делай абсолютный минимум
+
+Если результат абсолютно тот же, какая разница, сколько усилий ты потратил? Возьми сразу готовое или сделай максимально просто и получи результат. Не выполняй дополнительную работу, если она не приносит дополнительной ценности.
+
+1. Определи конечный результат и критерии приёмки.
+2. Найди полностью готовое решение.
+3. Если его нет, выбери максимально простую достаточную реализацию.
+4. Проверь эквивалентность результата по всем требованиям, включая качество, безопасность, надёжность, лицензии и сопровождение.
+5. Если требования выполнены, остановись. Усложняй только ради необходимого измеримого преимущества.
+
+Учитывай полные затраты жизненного цикла, а не только время написания. Пример: 10 часов самостоятельной разработки против 30 минут адаптации готового решения — экономия 95% первоначального времени при одинаковом результате (условный пример, не эксперимент). Если целью является обучение или научная новизна, учитывай их как часть результата.
+
+Связь: RFR определяет результат, AFR-A ищет готовую архитектуру, RUR переиспользует решения, CFM удаляет лишнее, AMM минимизирует ненужные усилия и задаёт критерий остановки.
+
+**Не делай больше, если большее не даёт лучшего результата.**
