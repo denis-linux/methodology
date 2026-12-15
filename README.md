@@ -376,3 +376,9 @@ English and Russian versions are included.
 - [Life Signal Interpretation (LSI) / Интерпретация жизненного опыта](./life-signal-interpretation-methodology.md) — extract useful mechanisms from everyday observations and test their transfer to current tasks.
 - [Maximum Automation Methodology (MAM) / Максимальная автоматизация](./maximum-automation-methodology.md) — eliminate unnecessary work, delegate, reuse tools, automate execution and verification, and reduce human effort iteratively.
 - [Autonomous Task Resolution (ATR) / Автономное решение задач](./autonomous-task-resolution.md) — analyze conversation, recover context, select or synthesize tools, delegate to agents, execute, verify, and improve the process with minimal necessary interlocutor involvement.
+
+## Emotion-Driven Discovery (EDD) / Открытия через эмоциональный отклик
+
+- [Новая методология EDD](./emotion-driven-discovery.md) — эмоции как возможная внутренняя телеметрия значимости информации, инструкция человеку, научные источники, журнал наблюдений, экспериментальный протокол и вычислительный аналог для AGI.
+- Связь с [жизненными сигналами (LSI)](./life-signal-interpretation-methodology.md), [направленным вниманием (ADD)](./attention-driven-discovery.md) и [синхронизацией (SM)](./synchronization-methodology.md).
+- **Эмоция определяет, что исследовать; эксперимент — чему верить.** Эффективность и научная новизна требуют проверки.
