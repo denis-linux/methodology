@@ -328,3 +328,8 @@ while budget_remaining() and not stop_requested():
 **Главный принцип: не просто решай задачи — превращай каждый проверенный опыт в инструмент для решения следующих задач.**
 
 Английское резюме: Experience-Driven Intelligence is a proposed two-agent task-solving and skill-compilation loop: solve, verify, extract procedural knowledge, optimize instructions, reuse or develop non-AI tools, benchmark, persist validated experience, and repeat on new tasks. No weight updates are required for this form of functional improvement. The architecture is conceptual and has not been implemented or experimentally validated.
+
+
+## Фундаментальные принципы: опыт и снятие абстракций
+
+[EFI — интеллект через опыт](experience-first-intelligence.md) задаёт рабочую гипотезу: проверенный и переносимый опыт повышает функциональные возможности системы. [ARM — снятие абстракций](abstraction-removal-methodology.md) добавляет способ приобретения опыта до решения новой задачи: найти рабочий аналог, раскрыть архитектуру и взаимодействия до необходимого уровня, воспроизвести механизм, проверить перенос, сохранить инструкцию. Применять перед шагами 1–2 при отсутствии подходящего проверенного механизма; после решения использовать существующий цикл RASI. Не путать накопление документов с приобретением проверенного навыка.
