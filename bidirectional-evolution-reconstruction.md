@@ -65,3 +65,43 @@ flowchart LR
 
 ## English
 Reconstruct technological evolution from any known point: forward forecasting, backward retrodiction, bidirectional reconstruction or filling intermediate links. Model transitions as needs, actions, constraints, causes, prerequisites, tools, results and emerging constraints. Preserve alternative causal graphs and evidence, distinguish documented history from inferred hypotheses and forecasts, test feasibility and use independent prospective evaluation. The method is a proposed synthesis, not a proven universal forecasting algorithm.
+
+## Расширение v0.2 — Anchor-Constrained Historical Reconstruction (ACHR)
+16.12.2026. Специализированный режим BER-D: реконструкция неизвестных интервалов между документированными состояниями. Не создавать дубликат общей методологии BER.
+
+### Принцип и происхождение идеи
+Представим архив, содержащий только снимки состояния мира в разные годы. Между снимками данные отсутствуют. Можно построить множество возможных историй, согласующихся с наблюдениями и моделью динамики. Это не обычный прогноз за последней известной точкой: более поздние наблюдения ограничивают оценки более ранних промежуточных состояний. Философский мысленный эксперимент о мире как реконструкции внешней вычислительной системой не является доказанным описанием реальности. Совпадение результата с известной конечной точкой не доказывает предопределённость, существование сценария, внешнего наблюдателя или целенаправленность истории.
+
+### Научная основа
+- Rauch, Tung, Striebel (1965), Maximum Likelihood Estimates of Linear Dynamic Systems, https://doi.org/10.2514/3.3166 — сглаживание линейных динамических систем при гауссовском шуме; оценки прошлых состояний с использованием более поздних измерений.
+- Christian Léonard (2014), A survey of the Schrödinger problem and some of its connections with optimal transport, https://doi.org/10.3934/dcds.2014.34.1533 — распределение траекторий между заданными граничными распределениями, минимизация относительной энтропии относительно опорной динамики.
+- ECMWF, [Climate reanalysis](https://www.ecmwf.int/en/research/climate-reanalysis), [ERA5 datasets](https://www.ecmwf.int/en/forecasts/datasets/browse-reanalysis-datasets) — реконструкция погоды с 1940 года на основе архивных наблюдений и физических моделей. Результат является оценкой, а не полным наблюдением прошлого.
+- Tashiro et al. (2021), [CSDI: Conditional Score-based Diffusion Models for Probabilistic Time Series Imputation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/cfe8504bda37b575c70ee1a8276f3486-Abstract.html), [code](https://github.com/ermongroup/CSDI) — вероятностное заполнение пропусков. Авторы сообщили об улучшении CRPS на 40–65% и снижении MAE на 5–20% относительно сравниваемых методов на изученных медицинских и экологических данных; не универсальная гарантия.
+- Tachella, Chen, Davies (2023), [Sensing Theorems for Unsupervised Learning in Linear Inverse Problems](https://www.jmlr.org/beta/papers/v24/22-0315.html) — пределы восстановления и обучения при неполных измерениях.
+- [Estimating initial conditions for dynamical systems with incomplete information](https://doi.org/10.1007/s11071-022-07365-y) (2022) — оценивание скрытых начальных состояний по разреженным, шумным и агрегированным наблюдениям.
+
+### Формальная постановка
+Наблюдения y_i получены в моменты t_i, модель измерений y_i = H_i(x_i) + e_i, переходы x_(t+1) ~ p(x_(t+1)|x_t). Требуется оценить совместное апостериорное распределение скрытой траектории p(x_0:T | y_1:n), а не придумывать одну историю. При точных снимках допустимые траектории обязаны согласоваться с ними; при шуме использовать правдоподобие измерений. Для дискретных событий использовать граф причинных предпосылок, временные ограничения и поиск альтернатив. Если модель неидентифицируема, вернуть несколько вариантов или недостаточно данных. Вероятности условны относительно модели; без калибровки не присваивать выдуманные проценты. Отдельно проверять чувствительность к предпосылкам.
+
+### Пошаговый алгоритм
+1. Определить систему, масштаб, период и требуемую детализацию реконструкции.
+2. Собрать реальные опорные наблюдения: даты, значения, документы, происхождение, надёжность. Не путать отсутствие записи с отсутствием события.
+3. Разметить неизвестные интервалы; отделить точные ограничения от шумных наблюдений.
+4. Найти известную динамику, допустимые переходы, ресурсы, физические и исторические ограничения. Если динамика неизвестна — предложить несколько моделей.
+5. Построить кандидаты вперёд от ранних точек и наложить ограничения более поздних точек. При неприменимости обратной динамики использовать сглаживание или поиск, а не буквально обращать время.
+6. Выбрать минимальный метод: линейная интерполяция как baseline; RTS для линейной динамики; HMM forward-backward для дискретных скрытых состояний; particle smoothing для нелинейных задач; Schrödinger bridge для граничных распределений; CSDI при наличии подходящих обучающих данных.
+7. Сгенерировать несколько допустимых историй и оценить их по наблюдениям, динамике и независимым свидетельствам. Сохранять альтернативы, а не только красивую историю.
+8. Проверить каждую траекторию прямой симуляцией или хронологической проверкой предпосылок. Отбросить противоречия и обозначить неидентифицируемые участки.
+9. Проверить на скрытых известных данных, которые не использовались для построения модели. Измерить MAE/RMSE для чисел, точность подтверждённых событий для истории, CRPS и покрытие интервалов для вероятностных оценок.
+10. Добавить новые независимые наблюдения, обновить реконструкцию, сохранить изменения, ограничения и следующий шаг.
+
+### Первый компьютерный эксперимент
+Создать синтетический временной ряд движения тела с известной динамикой и шумом, скрыть 80% значений (включая длинные непрерывные интервалы). Сравнить линейную интерполяцию, прогноз только из прошлого и RTS-сглаживание с использованием обеих границ. Сохранить фиксированный seed, параметры, MAE/RMSE на скрытых точках и покрытие интервалов. Затем повторить с ошибочной моделью динамики для оценки устойчивости. Для исторических данных использовать отдельно закрытые документы или синтетические события, чтобы исключить утечку из предобучения LLM. Тест пока не проведён.
+
+### Практические применения
+Восстановление пропущенных показаний датчиков, траекторий движения, логов программы, истории технических разработок, хронологии по архивам и параметров физических моделей. Для [Medium Extra Sense](https://github.com/denis-linux/practical-knowledge/blob/main/medium-extra-sense.md) это кандидат на модуль реконструкции прошлого, а не достоверное ясновидение.
+
+### AI instructions (English)
+Read BER and current GEM/RSD. Define the observed anchors, time scale, missing intervals, measurement noise and transition model. Search established methods before implementing. Select a simple baseline, reconstruct multiple admissible trajectories using all available anchors, and validate on independent hidden observations. Separate documented facts, inferred states, speculative scenarios and unknowns. Never infer a unique past, an external simulator, or intentional historical goals from endpoint agreement alone. Report model dependence and uncertainty. Provide exact novice-ready commands and expected outputs, record actual tests and preserve a resume point. Do not claim experiments were run without evidence.
+
+Статус: обзор научных аналогов и рабочая методология. Собственные эксперименты не выполнены; научная новизна комбинации не установлена.
