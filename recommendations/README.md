@@ -251,3 +251,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [development/failure-injection](./development/failure-injection.md)
 - [development/automatic-recovery](./development/automatic-recovery.md)
 - [development/technical-debt-management](./development/technical-debt-management.md)
+
+
+## SDMR 2.1 — batch 7 / Пачка 7
+8 development and decision files provisionally refined; 56/78 total, 22 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов разработки и принятия решений; всего 56 из 78, осталось 22.
+- [development/development-cost-forecasting](./development/development-cost-forecasting.md)
+- [development/reproducibility-first](./development/reproducibility-first.md)
+- [development/automatic-regression-prevention](./development/automatic-regression-prevention.md)
+- [development/security-by-design](./development/security-by-design.md)
+- [decisions/decision-automation](./decisions/decision-automation.md)
+- [decisions/decision-memory](./decisions/decision-memory.md)
+- [decisions/counterfactual-analysis](./decisions/counterfactual-analysis.md)
+- [decisions/information-value](./decisions/information-value.md)
