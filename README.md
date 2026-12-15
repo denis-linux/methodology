@@ -273,6 +273,7 @@ flowchart TD
 67. [Knowledge Frontier Methodology (KFM)](./knowledge-frontier-methodology.md) — reconstruct collective experience and test hypotheses at the unresolved frontier.
 68. [Experience-Driven Continuation (EDC 80/20)](./experience-driven-continuation.md) — continue a human-created corpus with separate human and AI instructions.
 69. [Source-Driven Methodology Refinement (SDMR)](./source-driven-methodology-refinement.md) — refine recommendations using primary sources, questions, evidence and concise publication.
+70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — unlock existing capabilities before upgrading models or resources.
 
 ### Where to start
 
@@ -375,6 +376,7 @@ English and Russian versions are included.
 67. [Knowledge Frontier Methodology (KFM)](./knowledge-frontier-methodology.md) — восстанови коллективный опыт и исследуй точку остановки научных знаний.
 68. [Experience-Driven Continuation (EDC 80/20)](./experience-driven-continuation.md) — продолжение базы человеческого опыта с отдельными инструкциями человеку и ИИ.
 69. [Source-Driven Methodology Refinement (SDMR)](./source-driven-methodology-refinement.md) — доработка рекомендаций через первоисточники, вопросы, ответы и тезисную публикацию.
+70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — раскрытие имеющихся возможностей до увеличения ресурсов.
 
 ### С чего начать
 
@@ -482,6 +484,8 @@ All files are published and accessible. P1 = proposed first priority; P2 = targe
 | [autonomous-task-resolution.md](./autonomous-task-resolution.md) | analyze conversation, recover context, select or synthesize tools, delegate to agents, execute, verify, and improve the process with minimal necessary interlocutor involvement. | P1 — specify tool permissions and end-to-end tests / описать права инструментов и сквозные тесты |
 | [emotion-driven-discovery.md](./emotion-driven-discovery.md) | эмоции как возможная внутренняя телеметрия значимости информации, инструкция человеку, научные источники, журнал наблюдений, экспериментальный протокол и вычислительный аналог для AGI. | P2 — controlled study; separate hypothesis from evidence / контролируемый эксперимент, отделить гипотезу от данных |
 | [methodology-generator-prompt.md](./methodology-generator-prompt.md) | Executable prompt for recursive methodology generation / готовый промпт генератора | P1 — test prompt on held-out tasks / проверить промпт на новых задачах |
+
+| [capability-first-methodology.md](./capability-first-methodology.md) | Unlock existing capabilities / Раскрытие возможностей | P1 — benchmark local model / провести бенчмарк локальной модели |
 
 [Recommendations: individual file responsibilities and next steps / Рекомендации: назначение каждого файла и доработка](./recommendations/README.md)
 
