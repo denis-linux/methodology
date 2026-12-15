@@ -276,6 +276,8 @@ flowchart TD
 70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — unlock existing capabilities before upgrading models or resources.
 71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — infer plausible design needs and discover new applications from technology announcements.
 
+72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — derive a minimal feasible execution plan from current state and desired outcome, select applicable methodologies and verify results.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -379,6 +381,8 @@ English and Russian versions are included.
 69. [Source-Driven Methodology Refinement (SDMR)](./source-driven-methodology-refinement.md) — доработка рекомендаций через первоисточники, вопросы, ответы и тезисную публикацию.
 70. [Capability-First Methodology (CAP)](./capability-first-methodology.md) — раскрытие имеющихся возможностей до увеличения ресурсов.
 71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — обратное прогнозирование целей разработки и поиск новых применений по технологическим новостям.
+
+72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — построй минимально достаточный путь от текущего состояния к цели, выбери применимые методологии и проверь результат.
 
 ### С чего начать
 
