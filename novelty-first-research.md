@@ -1,7 +1,7 @@
 # Novelty-First Research (NFR)
 
 **Author:** Denis Konovalov  
-**Version:** 1.1
+**Version:** 1.2
 
 ## Principle
 Find the frontier of existing knowledge before committing to a solution. Treat novelty as a hypothesis until supported by evidence.
@@ -56,3 +56,9 @@ This workflow is a practical synthesis, not an exhaustive systematic review or a
 По методологии PRL восстанови документированный путь исследователей, а не только их итоговые выводы. Выбери область, собери публикации, извлеки пробелы и противоречия, проверь предположения, найди связующие механизмы в других областях, сформулируй гипотезы, проверь аналоги и проведи эксперимент.
 
 This is an adaptation of documented methods to engineering research, not a validated universal discovery algorithm. / Это адаптация методов к инженерным исследованиям, а не экспериментально подтверждённый универсальный алгоритм.
+
+## Frontier Context Continuation / Продолжение научного контекста
+
+After locating the frontier, reconstruct the research as one decision per chat message and continue with real experimental feedback. See the full bilingual algorithm, prompt and benchmark in [RND — FCC](./reverse-novelty-discovery.md#frontier-context-continuation-fcc--продолжение-научного-контекста).
+
+После нахождения границы знаний восстанови исследование в виде чата: одно решение — одно сообщение. Продолжай с нерешённой проблемы, добавляя реальные результаты экспериментов. Полный алгоритм, промпт и бенчмарк — в RND по ссылке выше.
