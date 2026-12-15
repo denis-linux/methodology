@@ -48,3 +48,15 @@ v0.1 один PDF; v0.2 директория; v0.3 автоматическое 
 
 ## English
 Continuously discover authorized scientific publications, parse and deduplicate them, extract evidence-linked research experience rather than summaries, reconstruct documented methods, identify lessons, failures, fixes and limitations, and generate candidate instructions, algorithms and automation. Verify against original pages, compare related studies without erasing contradictory findings, index structured records and checkpoint. Evaluate against annotated independent papers. No guarantee of complete VAK coverage or automatic reproducibility.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Получена статья об оптимизации.
+2. Записать DOI и доступность текста.
+3. Извлечь исходный метод и изменение.
+4. Связать результат с таблицей статьи.
+5. Отметить ограничения и неизвестные причины.
+6. Сформировать запись опыта и план воспроизведения.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

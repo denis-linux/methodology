@@ -32,3 +32,15 @@ Store goal, conditions, source, architecture, actions, observations, failures, o
 
 ## Evaluation
 Compare fixed-model systems with no procedural memory, raw logs, and validated reusable experience on held-out tasks over repeated iterations. Measure success, transfer, regressions, retrieval accuracy, tokens, latency and maintenance cost. Improvement in system performance is not proof of increased intrinsic model intelligence. Related: [ARM](abstraction-removal-methodology.md), [PRL](path-reconstruction-learning.md), [EDM](experience-decoding-methodology.md), [RASI](recursive-ai-self-improvement.md).
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Агент впервые проверяет RAM.
+2. Найти документированную команду.
+3. Выполнить и сверить результат.
+4. Записать условия и инструкцию.
+5. Применить принцип к другой машине.
+6. Сохранить подтверждённый навык.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

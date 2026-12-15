@@ -19,3 +19,15 @@
 ## Источники и связи
 Parasuraman, Sheridan, Wickens (2000), A Model for Types and Levels of Human Interaction with Automation; ILO Introduction to Work Study (ECRS); Google SRE Eliminating Toil; van der Aalst Process Mining; Anthropic Building Effective Agents.
 [Tool First](tool-first-methodology.md), [RAC](recursive-algorithm-creation.md), [Universal Improvement](universal-improvement-cycle.md), [ATR](autonomous-task-resolution.md).
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Ежедневно проверять сервер.
+2. Перечислить ручные команды и отчёт.
+3. Убрать дубли.
+4. Объединить проверки в скрипт.
+5. Добавить проверку ошибок и разрешённый запуск.
+6. Измерить сэкономленное время.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

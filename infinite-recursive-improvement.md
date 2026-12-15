@@ -51,3 +51,15 @@ Related work: [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954), [AlphaE
 
 ## English
 Preserve an evolutionary archive rather than only the current winner. Detect plateaus, investigate their causes, change search operators or architecture, and improve the optimizer itself. Benchmark independently, retain Pareto-efficient variants, checkpoint and suspend exhausted branches. Resume when new methods or resources are available. Open-ended search is possible, but unbounded improvement is not guaranteed. Compare the proposed architecture with a fixed optimizer at equal budgets.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Оптимизация достигла плато.
+2. Сохранить лучший результат.
+3. Проверить параметры и профиль.
+4. Если узкое место осталось, изменить алгоритм.
+5. Если исчерпан подход, исследовать архитектуру.
+6. Остановить цикл при бюджете и сохранить checkpoint.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

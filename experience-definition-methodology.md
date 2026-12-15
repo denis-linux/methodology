@@ -45,3 +45,15 @@ Experience is actionable learning derived from observations, actions, experiment
 
 ## Related
 [EDM](experience-decoding-methodology.md), [REDI](recursive-experience-driven-intelligence.md), [EEA](experience-extraction-and-automation.md), [AEM-2](automatic-experience-mining.md).
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Скрипт не обработал имя с пробелом.
+2. Записать цель и исходную команду.
+3. Зафиксировать ошибку и вход.
+4. Проверить гипотезу о разбиении аргументов.
+5. Исправить передачу аргументов и повторить тест.
+6. Сохранить проверенный урок и условия.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.
