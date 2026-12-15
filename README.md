@@ -47,7 +47,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward.
 39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — search for a complete equivalent architecture before implementation, then reuse modules and investigate remaining gaps.
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — choose the least effort that delivers an equivalent required outcome and stop when requirements are met.
-41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — reconstruct the mechanisms behind scientific contributions and test transferable discovery techniques.
+41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — reconstruct the mechanisms behind scientific contributions and test transferable discovery techniques. Includes frontier continuation through sequential chat history (FCC).
 
 ### Where to start
 
@@ -107,7 +107,7 @@ English and Russian versions are included.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении.
 39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — прежде чем писать большой проект, найди полный аналог архитектуры, затем готовые модули и исследуй оставшиеся пробелы.
 40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — делай абсолютный минимум: получай эквивалентный результат с минимальными усилиями и останавливайся при выполнении требований.
-41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — распутывай научную новизну до техники её получения и проверяй перенос на новые задачи.
+41. [Reverse Novelty Discovery (RND)](./reverse-novelty-discovery.md) — распутывай научную новизну до техники её получения и проверяй перенос на новые задачи. Продолжение исследования через последовательную историю чата (FCC).
 
 ### С чего начать
 
