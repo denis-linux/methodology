@@ -257,6 +257,9 @@ flowchart TD
 55. [Infinite Recursive Improvement (IRI)](./infinite-recursive-improvement.md) — escape plateaus, evolve alternative branches and improve the optimizer itself.
 56. [Recursive System Engineering (RSE)](./recursive-system-engineering.md) — decompose, optimize, delegate and automate work recursively.
 
+57. [Scientific Experience Extractor (SEE)](./scientific-experience-extractor.md) — extract and verify reusable research experience from scientific publications.
+58. [Bidirectional Evolution Reconstruction (BER)](./bidirectional-evolution-reconstruction.md) — reconstruct past and intermediate steps and forecast alternative futures from any known point.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -341,6 +344,9 @@ English and Russian versions are included.
 54. [Experience Extraction and Automation (EEA)](./experience-extraction-and-automation.md) — извлечение опыта из переписок, ошибок, инструкций и автоматизации.
 55. [Infinite Recursive Improvement (IRI)](./infinite-recursive-improvement.md) — бесконечное рекурсивное улучшение, выход из плато и улучшение улучшателя.
 56. [Recursive System Engineering (RSE)](./recursive-system-engineering.md) — системное проектирование, декомпозиция, оптимизация и автоматизация.
+
+57. [Scientific Experience Extractor (SEE)](./scientific-experience-extractor.md) — извлечение и проверка чужого научного опыта из статей ВАК и диссертаций.
+58. [Bidirectional Evolution Reconstruction (BER)](./bidirectional-evolution-reconstruction.md) — двунаправленная реконструкция развития, восстановление промежуточных шагов и прогнозирование будущего.
 
 ### С чего начать
 
