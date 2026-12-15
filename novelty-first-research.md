@@ -62,3 +62,15 @@ This is an adaptation of documented methods to engineering research, not a valid
 After locating the frontier, reconstruct the research as one decision per chat message and continue with real experimental feedback. See the full bilingual algorithm, prompt and benchmark in [RND — FCC](./reverse-novelty-discovery.md#frontier-context-continuation-fcc--продолжение-научного-контекста).
 
 После нахождения границы знаний восстанови исследование в виде чата: одно решение — одно сообщение. Продолжай с нерешённой проблемы, добавляя реальные результаты экспериментов. Полный алгоритм, промпт и бенчмарк — в RND по ссылке выше.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Ускорить INT8-инференс.
+2. Найти обзоры и ограничения реализаций.
+3. Выделить предполагаемый пробел в конкретном операторе.
+4. Проверить более новые статьи и код.
+5. Сформулировать гипотезу и контрольный эксперимент.
+6. Не заявлять новизну до проверки.
+
+Результат считается подтверждённым только после выполнения проверок; пример не является отчётом о проведённом эксперименте.

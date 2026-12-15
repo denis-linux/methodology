@@ -128,3 +128,14 @@ Prioritize Denis's stated preferences rather than maximizing income alone. Treat
 **Core principle:** maximize quality of life subject to sufficient, stable income; do not maximize income at the expense of life.
 
 Related methodologies: [Experience-First Intelligence](./experience-first-intelligence.md), [Multi-Criteria Improvement](./multi-criteria-improvement-methodology.md), [Passive Outcome](./passive-outcome-methodology.md), [Life Sandbox](./life-sandbox-methodology.md).
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Сравнить работу и бизнес.
+2. Зафиксировать доход, часы и риски текущей работы.
+3. Для бизнеса посчитать расходы и неоплачиваемое время.
+4. Сравнить чистый доход за час и свободу.
+5. Выбрать обратимый вариант, не рискуя необходимыми средствами.
+
+Результат считается подтверждённым только после выполнения проверок; пример не является отчётом о проведённом эксперименте.
