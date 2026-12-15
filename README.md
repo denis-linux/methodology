@@ -28,6 +28,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — discover new applications and combinations of fundamental mechanisms.
 
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — recognize events using predefined observable criteria without prescribing the path.
+21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — alternate focused research with disengagement to generate and test ideas.
 
 ### Where to start
 
@@ -68,6 +69,7 @@ English and Russian versions are included.
 21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — исследуй фундаментальные механизмы, их комбинации и новые практические применения.
 
 22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — распознавай события по заранее определённым признакам, не задавая путь их наступления.
+21. [Incubation-Driven Research (IDR)](./incubation-driven-research.md) — чередуй активное исследование с отдыхом для генерации и проверки идей.
 
 ### С чего начать
 
