@@ -96,6 +96,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 47. [Novelty Algorithm](./novelty-algorithm.md) — create new possibilities by transforming, improving and combining existing resources.
 48. [Methodology Generator](./methodology-generator.md) — recursively generate methodologies from existing methodologies; see the [agent prompt](./methodology-generator-prompt.md).
 
+49. [Distributed Context Methodology (DCM)](./distributed-context-methodology.md) — partition large corpora into independent AI contexts and exchange evidence through questions.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -167,6 +169,8 @@ English and Russian versions are included.
 46. [Поиск научной новизны (IRDNS)](./scientific-novelty-methodology.md) — рекурсивно исследуй возможности ресурсов, применяй 30 операторов новизны и автоматизируй исследования Embedded AI и Efficient Vision.
 47. [Алгоритм новизны](./novelty-algorithm.md) — создавай новое из старого посредством преобразования, улучшения, соединения и синергии.
 48. [Генератор методологий](./methodology-generator.md) — рекурсивно создавай методологии из методологий; [готовый промпт](./methodology-generator-prompt.md).
+
+49. [Методология распределённого контекста (DCM)](./distributed-context-methodology.md) — разделяй документы между мини-ИИ и объединяй знания через обмен вопросами и свидетельствами.
 
 ### С чего начать
 
