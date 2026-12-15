@@ -46,6 +46,7 @@ A collection of practical research and engineering methodologies by Denis Konova
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — infer, generalize and automate a demonstrated human workflow.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward.
 39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — search for a complete equivalent architecture before implementation, then reuse modules and investigate remaining gaps.
+40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — choose the least effort that delivers an equivalent required outcome and stop when requirements are met.
 
 ### Where to start
 
@@ -104,6 +105,7 @@ English and Russian versions are included.
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — извлекай намерение и автоматизируй действия по зерну человеческого опыта.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении.
 39. [Architecture-First Reuse (AFR-A)](./architecture-first-reuse.md) — прежде чем писать большой проект, найди полный аналог архитектуры, затем готовые модули и исследуй оставшиеся пробелы.
+40. [Absolute Minimum Methodology (AMM)](./absolute-minimum-methodology.md) — делай абсолютный минимум: получай эквивалентный результат с минимальными усилиями и останавливайся при выполнении требований.
 
 ### С чего начать
 
