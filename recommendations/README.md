@@ -203,3 +203,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [research/assumption-testing](./research/assumption-testing.md)
 - [research/knowledge-gap-mapping](./research/knowledge-gap-mapping.md)
 - [research/independent-discovery](./research/independent-discovery.md)
+
+
+## SDMR 2.1 — batch 3 / Пачка 3
+8 research and architecture files provisionally refined; 24/78 total, 54 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов исследования и архитектуры; всего 24 из 78, осталось 54. Проверка специализированных источников и независимые тесты предстоят.
+- [research/research-compression](./research/research-compression.md)
+- [research/hypothesis-elimination](./research/hypothesis-elimination.md)
+- [research/discovery-probability](./research/discovery-probability.md)
+- [research/research-saturation](./research/research-saturation.md)
+- [architecture/architecture-evolution](./architecture/architecture-evolution.md)
+- [architecture/interface-first-design](./architecture/interface-first-design.md)
+- [architecture/architecture-substitution](./architecture/architecture-substitution.md)
+- [architecture/complexity-budget](./architecture/complexity-budget.md)
