@@ -175,3 +175,15 @@ Use [SDMR](../source-driven-methodology-refinement.md): primary sources → nuan
   - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
 - [Distributed Intelligence](./projects/distributed-intelligence.md) — Коллектив специализированных моделей.
   - **P2 — Доработка / Next:** Search existing implementations, define MVP, interfaces and acceptance tests / Найти готовые аналоги, определить MVP, интерфейсы и тесты.
+
+
+## SDMR iteration 1 checkpoint / Контрольная точка
+8 P1 files received preliminary procedures and illustrative examples. Source review limited to abstracts/excerpts; independent execution and specialized prior-art search pending. Remaining 70 files unchanged. / 8 файлов P1 предварительно дополнены алгоритмами и примерами. Источники просмотрены на уровне аннотаций/фрагментов; независимое исполнение и специализированный поиск предстоят. Остальные 70 файлов не изменены.
+- [methodologies/methodology-selection.md](./methodologies/methodology-selection.md) — preliminary / предварительно дополнен
+- [methodologies/methodology-composition.md](./methodologies/methodology-composition.md) — preliminary / предварительно дополнен
+- [methodologies/methodology-benchmarking.md](./methodologies/methodology-benchmarking.md) — preliminary / предварительно дополнен
+- [projects/methodology-router.md](./projects/methodology-router.md) — preliminary / предварительно дополнен
+- [projects/methodology-compiler.md](./projects/methodology-compiler.md) — preliminary / предварительно дополнен
+- [projects/experience-engine.md](./projects/experience-engine.md) — preliminary / предварительно дополнен
+- [projects/research-engine.md](./projects/research-engine.md) — preliminary / предварительно дополнен
+- [projects/experiment-engine.md](./projects/experiment-engine.md) — preliminary / предварительно дополнен
