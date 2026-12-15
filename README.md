@@ -277,6 +277,7 @@ flowchart TD
 71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — infer plausible design needs and discover new applications from technology announcements.
 
 72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — derive a minimal feasible execution plan from current state and desired outcome, select applicable methodologies and verify results.
+73. [Universal Architecture Explanation (UAE)](./universal-architecture-explanation.md) — explain blocks, causal relationships, data flows and terminology with diagrams.
 
 ### Where to start
 
@@ -383,6 +384,7 @@ English and Russian versions are included.
 71. [Reverse Technology Intelligence (RTI)](./reverse-technology-intelligence.md) — обратное прогнозирование целей разработки и поиск новых применений по технологическим новостям.
 
 72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — построй минимально достаточный путь от текущего состояния к цели, выбери применимые методологии и проверь результат.
+73. [Universal Architecture Explanation (UAE)](./universal-architecture-explanation.md) — объяснение архитектуры новичку: блоки, причинность, потоки данных, схемы и термины.
 
 ### С чего начать
 
@@ -521,3 +523,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 [SDMR 2.1](./source-driven-methodology-refinement.md) — human-first clarity, explicit execution contracts and low-compute rules / понятность человеку, формальные инструкции и экономия вычислений; аудит восьми рекомендаций, повторная доработка предстоит.
+
+
+| [universal-architecture-explanation.md](./universal-architecture-explanation.md) | Architecture explanation / Объяснение архитектуры | P1 — validate on a real CPU manual and AGI diagram / проверить на документации CPU и схеме AGI |
