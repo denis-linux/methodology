@@ -227,3 +227,15 @@ Eight P1 files revised with explicit inputs, outputs, rules and synthetic exampl
 - [architecture/architecture-benchmarking](./architecture/architecture-benchmarking.md)
 - [experience/experience-validation](./experience/experience-validation.md)
 - [experience/experience-expiration](./experience/experience-expiration.md)
+
+
+## SDMR 2.1 — batch 5 / Пачка 5
+8 experience files provisionally refined; 40/78 total, 38 unchanged. Specialized source review and independent tests pending. / Предварительно дополнены восемь файлов опыта; всего 40 из 78, осталось 38.
+- [experience-conflict-resolution](./experience/experience-conflict-resolution.md)
+- [experience-generalization](./experience/experience-generalization.md)
+- [experience-transfer](./experience/experience-transfer.md)
+- [selective-forgetting](./experience/selective-forgetting.md)
+- [experience-prioritization](./experience/experience-prioritization.md)
+- [knowledge-activation](./experience/knowledge-activation.md)
+- [intelligence-measurement](./experience/intelligence-measurement.md)
+- [uncertainty-awareness](./experience/uncertainty-awareness.md)
