@@ -98,6 +98,9 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 49. [Distributed Context Methodology (DCM)](./distributed-context-methodology.md) — partition large corpora into independent AI contexts and exchange evidence through questions.
 
+50. [Abstraction Removal Methodology (ARM)](./abstraction-removal-methodology.md) — study a working reference, reveal its architecture and mechanisms, reproduce and adapt.
+51. [Experience-First Intelligence (EFI)](./experience-first-intelligence.md) — turn verified experience into reusable intelligence.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -171,6 +174,9 @@ English and Russian versions are included.
 48. [Генератор методологий](./methodology-generator.md) — рекурсивно создавай методологии из методологий; [готовый промпт](./methodology-generator-prompt.md).
 
 49. [Методология распределённого контекста (DCM)](./distributed-context-methodology.md) — разделяй документы между мини-ИИ и объединяй знания через обмен вопросами и свидетельствами.
+
+50. [Методология снятия абстракций (ARM)](./abstraction-removal-methodology.md) — изучи готовый объект, раскрой архитектуру и механизмы, воспроизведи и адаптируй.
+51. [Интеллект через опыт (EFI)](./experience-first-intelligence.md) — преобразуй проверенный опыт в повторно используемые способности.
 
 ### С чего начать
 
