@@ -268,6 +268,7 @@ flowchart TD
 63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — philosophical thought experiment about experience, dreams and constructive activity; distinguish speculation from evidence.
 
 64. [Research Continuation Through Constraint Removal (RCCR)](./research-continuation-constraint-removal.md) — identify unresolved research blocked by documented constraints and resume it using available modern resources.
+65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — compose architectures from functional real-world analogies.
 
 ### Where to start
 
@@ -365,6 +366,7 @@ English and Russian versions are included.
 63. [Universe Deployment Methodology (UDM)](./universe-deployment-methodology.md) — философский мысленный эксперимент об опыте, сновидениях и созидании с разделением гипотез и научных данных.
 
 64. [Продолжение исследований через устранение ограничений (RCCR)](./research-continuation-constraint-removal.md) — находи незавершённые научные работы, выявляй причину остановки и проверяй возможность её устранения современными инструментами.
+65. [Reality-to-Architecture Methodology (RAM-A)](./reality-to-architecture-methodology.md) — проектирование архитектур через функциональные аналогии реального мира.
 
 ### С чего начать
 
