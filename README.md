@@ -27,6 +27,8 @@ A collection of practical research and engineering methodologies by Denis Konova
 
 21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — discover new applications and combinations of fundamental mechanisms.
 
+22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — recognize events using predefined observable criteria without prescribing the path.
+
 ### Where to start
 
 - Discovering new methodologies: MDM searches sources, extracts principles and proposes additions to the collection for review.
@@ -64,6 +66,8 @@ English and Russian versions are included.
 20. [Tool-First Methodology (TFM)](./tool-first-methodology.md) — сначала создай инструменты для масштабной задачи, затем выполняй её с минимумом лишних вычислений ИИ.
 
 21. [Fundamental Mechanism Discovery (FMD)](./fundamental-mechanism-discovery.md) — исследуй фундаментальные механизмы, их комбинации и новые практические применения.
+
+22. [Synchronization Methodology (SM)](./synchronization-methodology.md) — распознавай события по заранее определённым признакам, не задавая путь их наступления.
 
 ### С чего начать
 
