@@ -510,3 +510,8 @@ For new and revised methodologies include a step-by-step worked example: input �
 - [source-driven-methodology-refinement.md](./source-driven-methodology-refinement.md) — worked example / пошаговый пример
 - [capability-first-methodology.md](./capability-first-methodology.md) — worked example / пошаговый пример
 - [reverse-technology-intelligence.md](./reverse-technology-intelligence.md) — worked example / пошаговый пример
+
+
+## Teaching-example audit / Аудит учебных примеров
+
+36 core files received additional illustrative numbered examples in this pass. Existing examples were not removed. Recommendations require a separate source-driven refinement pass (SDMR); examples are not experimental evidence. / В этом проходе 36 основных файлов дополнены иллюстративными нумерованными примерами. Старые примеры сохранены. Рекомендации требуют отдельной доработки по SDMR; примеры не являются экспериментальными доказательствами.
