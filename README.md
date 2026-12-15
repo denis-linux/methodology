@@ -541,3 +541,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Infinite Iteration Design Methodology (IIDM)
 
 [IIDM — метаметодология проектирования бесконечных итераций](./infinite-iteration-design-methodology.md): design and compare alternative iteration architectures before execution; inner improvement, strategy switching and meta-improvement loops, independent tests and resumable controller. Proposed; implementation and validation pending.
+
+
+## Public Feedback Discovery (PFD-2)
+
+[Public Feedback Discovery — поиск пробелов через публичную обратную связь](./public-feedback-discovery.md): articulate a hypothesis, invite constructive criticism, verify claims and extract new research directions. Proposed methodology.
