@@ -16,3 +16,14 @@ Define a question, retrieve relevant experiences, express each as an analogy, ab
 Author's truck/pizza analogy: high capacity does not imply low latency for a small task. Match workload to resources; test throughput and latency separately. The idea that answers are already given is a metaphor for extracting knowledge from experience, not a verified external message. Hypothesis: systematic abstraction of prior experience yields useful testable principles.
 
 These are proposed practical adaptations, not claims of original discovery or independently validated protocols. / Это предлагаемые практические адаптации, а не утверждения о научном приоритете или независимо подтверждённые протоколы. Возникшие идеи проверяются экспериментально; субъективные ощущения не доказывают внешнего источника информации.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Аналогия КамАЗ и доставка пиццы.
+2. Выделить различие грузоподъёмности и задержки.
+3. Перенести на CPU и GPU.
+4. Предположить преимущество CPU на малых операциях.
+5. Измерить задержку и throughput отдельно.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

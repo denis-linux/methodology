@@ -16,3 +16,14 @@ Define a question, allow ordinary spontaneous associations during a break, ident
 Kekulé's retrospective benzene-ring account; Baird et al. (2012), https://doi.org/10.1177/0956797612446024. Historical anecdotes are not proof.
 
 These are proposed practical adaptations, not claims of original discovery or independently validated protocols. / Это предлагаемые практические адаптации, а не утверждения о научном приоритете или независимо подтверждённые протоколы. Возникшие идеи проверяются экспериментально; субъективные ощущения не доказывают внешнего источника информации.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Ускорить распределение задач.
+2. Записать ограничение.
+3. Во время обычного перерыва вспомнить аналогию диспетчера.
+4. Выделить принцип маршрутизации по навыкам.
+5. Проверить на синтетической очереди.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

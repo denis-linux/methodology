@@ -16,3 +16,14 @@ Represent the problem visually, simulate the path of a data item, identify trans
 Einstein's account of visual and muscular imagery in his letter to Jacques Hadamard; see Hadamard, The Psychology of Invention in the Mathematical Field (1945).
 
 These are proposed practical adaptations, not claims of original discovery or independently validated protocols. / Это предлагаемые практические адаптации, а не утверждения о научном приоритете или независимо подтверждённые протоколы. Возникшие идеи проверяются экспериментально; субъективные ощущения не доказывают внешнего источника информации.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Понять копирование тензора.
+2. Нарисовать буферы и стрелки.
+3. Проследить один элемент от входа к выходу.
+4. Отметить лишнее копирование.
+5. Записать алгоритм и проверить эквивалентность.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.

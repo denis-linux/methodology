@@ -16,3 +16,14 @@ Describe the same system as a graph, flow, physical mechanism or resource alloca
 Related to Faraday's field-based representations, RAM and CDO. Example: neural inference as information routing.
 
 These are proposed practical adaptations, not claims of original discovery or independently validated protocols. / Это предлагаемые практические адаптации, а не утверждения о научном приоритете или независимо подтверждённые протоколы. Возникшие идеи проверяются экспериментально; субъективные ощущения не доказывают внешнего источника информации.
+
+
+## Пошаговый учебный пример (иллюстративный)
+
+1. Ускорить нейросеть.
+2. Представить слои графом зависимостей.
+3. Отметить независимые ветви.
+4. Представить их очередью ресурсов.
+5. Проверить параллельное исполнение против последовательного.
+
+Это сценарий применения, а не отчёт о выполненном эксперименте.
