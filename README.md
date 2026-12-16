@@ -1066,3 +1066,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Deep experience refinement
 - [SBRA — conditional superiority and residual capacity](strength-based-role-allocation.md): task-dependent cost surfaces, switching boundaries and residual resource verification; candidate refinement.
 - [EPE — transition and abstraction analysis](experience-to-principle-extraction.md): extract mechanisms from state transitions, changing roles and constraints, and compose with independent tests; candidate refinement.
+
+
+- [EPE — анализ переходов между идеями](experience-to-principle-extraction.md#уточнение-операторы-переходов-между-идеями-2026-12-17) — извлечение операторов изменения уровня, объекта, цели и статуса знания; сравнение с анализом конечных состояний и контроль случайного порядка. [Исследование](https://github.com/denis-linux/research/blob/main/studies/methodology-composition-and-attention/README.md). Кандидат, независимые тесты ожидаются.
