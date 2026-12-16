@@ -771,3 +771,120 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Contradiction-Driven Learning and Optimization (CDLO)
 [Обучение и оптимизация через обнаружение противоречий](contradiction-driven-learning-and-optimization.md) — поиск конфликтов правил, зависимостей, прогнозов и опыта; проверка первопричин, минимальное исправление, регрессионные тесты и выбор необходимости дообучения. Примеры задач, приоритетных мест и ИИ; научные аналоги TRIZ и prediction error learning. Проект, экспериментальная проверка ожидается.
+
+
+## Дополнительный прямой индекс методов и материалов / Additional direct index
+
+Аудит 16.12.2026: индивидуальные ссылки и краткие назначения ранее не представленных в главном индексе документов. Рекомендации и проекты ниже сохраняют исходный статус черновиков/концепций; индексация не означает экспериментальной проверки.
+
+### human-workflow-learning-architecture
+- [Сбор демонстраций](human-workflow-learning-architecture/01-demonstration-capture.md) — Фиксировать разрешённые примеры работы человека и исходные данные для обучения.
+- [Анализ различий состояний](human-workflow-learning-architecture/02-state-difference.md) — Сопоставлять состояние до и после действия, выделять изменения и инварианты.
+- [Endpoint Reconstruction (EPR)](human-workflow-learning-architecture/03-endpoint-reconstruction.md) — Восстанавливать возможную последовательность операций по началу и концу, проверяя альтернативы.
+- [Trajectory Learning (TL)](human-workflow-learning-architecture/04-trajectory-learning.md) — Извлекать последовательность действий из наблюдаемого рабочего процесса.
+- [Skill Synthesis](human-workflow-learning-architecture/05-skill-synthesis.md) — Обобщать демонстрации в повторно применимый навык или инструмент.
+- [Validation and Registration](human-workflow-learning-architecture/06-validation-and-registration.md) — Проверять навык на независимых задачах и сохранять только подтверждённые способности.
+
+### strength-driven-work-automation
+- [SDWA: инструкция для ИИ](strength-driven-work-automation/AI-INSTRUCTIONS.md) — Управлять циклом автоматизации на основе сильных сторон, соблюдая ограничения и критерии проверки.
+- [SDWA: алгоритм и метрики](strength-driven-work-automation/algorithm.md) — Проводить цикл от цели и распределения ролей до измерения экономии человеческих усилий.
+- [SDWA: пример мобильной фермы](strength-driven-work-automation/mobile-device-farm-example.md) — Иллюстративно применить автоматизацию полного рабочего процесса к ферме мобильных устройств.
+
+### self-developing-intelligence-architecture
+- [SDIA Execution Protocol](self-developing-intelligence-architecture/execution-protocol.md) — Единый контракт состояния, переходов, управления и проверок для архитектуры саморазвития.
+- [SDIA Pilot v0.1](self-developing-intelligence-architecture/prototype/README.md) — Документация ограниченного детерминированного прототипа, запуска, тестов и оставшихся задач.
+
+### root
+- [Reverse Science Discovery (RSD)](reverse-science-discovery.md) — Искать научные механизмы от желаемой способности и выявлять новые практические применения известных законов.
+
+### recommendations/research
+- [Assumption Testing](recommendations/research/assumption-testing.md) — Проверять скрытые предположения.
+- [Contradiction Discovery](recommendations/research/contradiction-discovery.md) — Искать противоречия работ.
+- [Discovery Probability](recommendations/research/discovery-probability.md) — Оценивать перспективность направлений.
+- [Evidence Ranking](recommendations/research/evidence-ranking.md) — Ранжировать доказательства.
+- [Hypothesis Elimination](recommendations/research/hypothesis-elimination.md) — Исключать неверные гипотезы.
+- [Independent Discovery](recommendations/research/independent-discovery.md) — Искать независимые подтверждения.
+- [Knowledge Gap Mapping](recommendations/research/knowledge-gap-mapping.md) — Картировать пробелы знаний.
+- [Negative Experience Mining](recommendations/research/negative-experience-mining.md) — Изучать неудачные эксперименты.
+- [Question Engineering](recommendations/research/question-engineering.md) — Формулировать вопросы, ведущие к открытиям.
+- [Research Budget](recommendations/research/research-budget.md) — Ограничивать затраты на исследование.
+- [Research Compression](recommendations/research/research-compression.md) — Сжимать исследования до механизмов.
+- [Research Saturation](recommendations/research/research-saturation.md) — Определять насыщение поиска.
+
+### recommendations/architecture
+- [Architecture Benchmarking](recommendations/architecture/architecture-benchmarking.md) — Сравнивать целые архитектуры.
+- [Architecture Evolution](recommendations/architecture/architecture-evolution.md) — Восстанавливать эволюцию архитектур.
+- [Architecture Substitution](recommendations/architecture/architecture-substitution.md) — Заменять архитектурные блоки.
+- [Complexity Budget](recommendations/architecture/complexity-budget.md) — Ограничивать сложность.
+- [Component Independence](recommendations/architecture/component-independence.md) — Уменьшать связанность.
+- [Dynamic Architecture](recommendations/architecture/dynamic-architecture.md) — Перестраивать систему под задачу.
+- [Failure-First Architecture](recommendations/architecture/failure-first-architecture.md) — Проектировать с учётом отказов.
+- [Interface-First Design](recommendations/architecture/interface-first-design.md) — Сначала определять интерфейсы.
+- [Resource-First Design](recommendations/architecture/resource-first-design.md) — Проектировать под ресурсы.
+- [Self-Organizing Architecture](recommendations/architecture/self-organizing-architecture.md) — Распределять обязанности автоматически.
+
+### recommendations/experience
+- [Autonomous Questioning](recommendations/experience/autonomous-questioning.md) — Самостоятельно формулировать вопросы.
+- [Experience Conflict Resolution](recommendations/experience/experience-conflict-resolution.md) — Разрешать противоречия знаний.
+- [Experience Dependency Mapping](recommendations/experience/experience-dependency-mapping.md) — Картировать зависимости знаний.
+- [Experience Expiration](recommendations/experience/experience-expiration.md) — Определять устаревание опыта.
+- [Experience Generalization](recommendations/experience/experience-generalization.md) — Обобщать частный опыт.
+- [Experience Prioritization](recommendations/experience/experience-prioritization.md) — Ранжировать опыт под задачу.
+- [Experience Transfer](recommendations/experience/experience-transfer.md) — Передавать опыт между агентами.
+- [Experience Validation](recommendations/experience/experience-validation.md) — Проверять опыт перед сохранением.
+- [Intelligence Measurement](recommendations/experience/intelligence-measurement.md) — Измерять способность решать новые задачи.
+- [Knowledge Activation](recommendations/experience/knowledge-activation.md) — Активировать нужные знания.
+- [Selective Forgetting](recommendations/experience/selective-forgetting.md) — Убирать ошибочные и бесполезные знания.
+- [Uncertainty Awareness](recommendations/experience/uncertainty-awareness.md) — Определять границы знаний.
+
+### recommendations/development
+- [Automatic Recovery](recommendations/development/automatic-recovery.md) — Восстанавливаться после ошибок.
+- [Automatic Regression Prevention](recommendations/development/automatic-regression-prevention.md) — Предотвращать повторение ошибок.
+- [Dependency Minimization](recommendations/development/dependency-minimization.md) — Минимизировать зависимости.
+- [Development Cost Forecasting](recommendations/development/development-cost-forecasting.md) — Прогнозировать стоимость разработки.
+- [Failure Injection](recommendations/development/failure-injection.md) — Проверять надёжность контролируемыми сбоями.
+- [Reproducibility-First](recommendations/development/reproducibility-first.md) — Обеспечивать воспроизводимость.
+- [Reversible Development](recommendations/development/reversible-development.md) — Делать изменения обратимыми.
+- [Security-by-Design](recommendations/development/security-by-design.md) — Учитывать безопасность в архитектуре.
+- [Technical Debt Management](recommendations/development/technical-debt-management.md) — Управлять техническим долгом.
+- [Test-First Validation](recommendations/development/test-first-validation.md) — Определять проверки до реализации.
+
+### recommendations/decisions
+- [Adaptive Planning](recommendations/decisions/adaptive-planning.md) — Перестраивать план по данным.
+- [Confidence Calibration](recommendations/decisions/confidence-calibration.md) — Калибровать уверенность.
+- [Counterfactual Analysis](recommendations/decisions/counterfactual-analysis.md) — Исследовать альтернативные решения.
+- [Decision Automation](recommendations/decisions/decision-automation.md) — Автоматизировать повторяющиеся решения.
+- [Decision Memory](recommendations/decisions/decision-memory.md) — Сохранять причины решений.
+- [Decision Outcome Tracking](recommendations/decisions/decision-outcome-tracking.md) — Отслеживать последствия решений.
+- [Decision Reversibility](recommendations/decisions/decision-reversibility.md) — Предпочитать обратимые решения.
+- [Goal Conflict Resolution](recommendations/decisions/goal-conflict-resolution.md) — Разрешать конфликт целей.
+- [Information Value](recommendations/decisions/information-value.md) — Оценивать ценность следующей информации.
+- [Opportunity Cost](recommendations/decisions/opportunity-cost.md) — Оценивать упущенные возможности.
+
+### recommendations/methodologies
+- [Methodology Benchmarking](recommendations/methodologies/methodology-benchmarking.md) — Сравнивать эффективность методологий.
+- [Methodology Composition](recommendations/methodologies/methodology-composition.md) — Комбинировать методологии.
+- [Methodology Compression](recommendations/methodologies/methodology-compression.md) — Объединять похожие методы.
+- [Methodology Conflict Resolution](recommendations/methodologies/methodology-conflict-resolution.md) — Разрешать противоречия методов.
+- [Methodology Coverage](recommendations/methodologies/methodology-coverage.md) — Искать непокрытые задачи.
+- [Methodology Dependency Graph](recommendations/methodologies/methodology-dependency-graph.md) — Строить граф зависимостей методов.
+- [Methodology Evolution](recommendations/methodologies/methodology-evolution.md) — Развивать методологии по результатам.
+- [Methodology Retirement](recommendations/methodologies/methodology-retirement.md) — Выводить неэффективные методы.
+- [Methodology Selection](recommendations/methodologies/methodology-selection.md) — Выбирать методологию под задачу.
+
+### recommendations/projects
+- [Architecture Generator](recommendations/projects/architecture-generator.md) — Генерация архитектур.
+- [Decision Engine](recommendations/projects/decision-engine.md) — Автоматизация решений.
+- [Development Engine](recommendations/projects/development-engine.md) — Автономная разработка.
+- [Distributed Intelligence](recommendations/projects/distributed-intelligence.md) — Коллектив специализированных моделей.
+- [Experience Engine](recommendations/projects/experience-engine.md) — Управление опытом.
+- [Experiment Engine](recommendations/projects/experiment-engine.md) — Автоматизация экспериментов.
+- [Failure Analyzer](recommendations/projects/failure-analyzer.md) — Извлечение опыта из ошибок.
+- [Hypothesis Engine](recommendations/projects/hypothesis-engine.md) — Генерация и проверка гипотез.
+- [Intelligence Benchmark](recommendations/projects/intelligence-benchmark.md) — Измерение функционального интеллекта.
+- [Knowledge Graph Engine](recommendations/projects/knowledge-graph-engine.md) — Граф знаний.
+- [Methodology Compiler](recommendations/projects/methodology-compiler.md) — Преобразование методологий в алгоритмы.
+- [Methodology Router](recommendations/projects/methodology-router.md) — Выбор методологии.
+- [Research Engine](recommendations/projects/research-engine.md) — Автономное исследование.
+- [Scientific Novelty Finder](recommendations/projects/scientific-novelty-finder.md) — Поиск научной новизны.
+- [Universal Forecaster](recommendations/projects/universal-forecaster.md) — Прогнозирование событий.
