@@ -35,3 +35,7 @@
 
 ## AI instructions (English)
 Read EDD, LSI, ADD and BGP. Treat naturally occurring emotion as an optional internal attention cue, not evidence of external communication or a directive. Identify the observable event, alternative explanations, transferable mechanism, chosen goal and possible causal pathways. Compare alternatives including no action; verify facts and every causal link. Preserve independent choice, privacy and reversibility. Do not infer political preferences, recommend affiliation from emotional signals, or publish sensitive personal examples. Record evidence, counterexamples and outcomes. Never claim that an emotional response proves a decision is correct or that AI has established subjective feelings.
+
+
+## Life Experience Decoder (LED)
+[ИИ-декодировщик жизненного опыта](life-experience-decoder/README.md) — принимает свободный рассказ, подбирает методы из всей библиотеки, извлекает проверяемые механизмы, сопоставляет с целями и при необходимости создаёт или расширяет методологию. Проект; экспериментальная проверка ожидается.
