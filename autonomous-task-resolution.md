@@ -47,3 +47,7 @@ def resolve(request, history, registry, policy, budget):
 ## Связи
 [Maximum Automation](maximum-automation-methodology.md), [Recursive Algorithm Creation](recursive-algorithm-creation.md), [Recursive AI Self Improvement](recursive-ai-self-improvement.md), [Tool First](tool-first-methodology.md), [Multi-Criteria Improvement](multi-criteria-improvement-methodology.md), [Life Signal Interpretation](life-signal-interpretation-methodology.md).
 Спецификация и псевдокод, не проверенная программная реализация.
+
+
+## Дополнение: автоматизация будущих расширений (17.12.2026)
+Если каждое добавление компонента требует ручного изменения общего запуска, стабилизировать контракт модуля и механизм доверенной регистрации/обнаружения. Описать входы, зависимости, версию, права, постусловия и восстановление; исключить самозапуск, недоверенные источники и произвольные соседние файлы; проверить план до исполнения, разрешить DAG и конфликты, фиксировать результаты каждого шага. Сохранять возможность идемпотентного повторного запуска. Измерять цену подключения следующего компонента и полную стоимость сопровождения. Стабильный API отделяет функцию от сменяемой модели, но требует контрактных тестов и семантической совместимости. Не автоматизировать обязательные человеческие согласия. [Опыт](https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md), ALG-0068 и ALG-0077. Статус: проектное уточнение.
