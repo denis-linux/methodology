@@ -110,3 +110,16 @@ English: track source coverage and distinguish assertion, tool acknowledgement, 
 
 ## Candidate refinement — evidence coverage and negative feedback
 Build a chronological episode ledger before summarizing. Label raw evidence, reconstructed episode, reported artifact, confirmed write, readback, simulation and independent experiment separately. Record unavailable history and artifact bytes, rejected representations and repeated requests as negative workflow evidence, with causal confidence rather than invented causes. Compare semantic delta against existing records, preserve exact pending destinations and checkpoint bounded write batches. Verify both contents and index; report missing evidence without asking for redundant relay. Regression cases: synthetic trace must not become real benchmark; successful commit must not become tested runtime; interrupted batch resumes only missing entries. [Research audit](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md). Candidate, independent validation pending.
+
+## Дополнение: проверка первичных доказательств и перенос артефактов (2026-12-17)
+
+Статус: уточнение процедуры по [ретроспективе ASM](https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json); независимая проверка переноса ожидается.
+
+1. Перед извлечением составить матрицу «эпизод → источник → тип свидетельства → доступность → утверждение». Если первичный архив доступен, открыть его до заявления о проверке; хешировать исходник, сохранять координаты и точность чисел. Не считать старый ответ ИИ независимым свидетельством.
+2. Сравнить первичные измерения с предыдущим выводом, явно отделить повторный расчёт от повторного эксперимента. Для бенчмарка зафиксировать знаменатель, одинаковый ресурсный бюджет, отдельно оптимальные конфигурации, реальные единицы работы, seed/cache/batch, качество и ограничения. Отрицательный результат может подсказать другую роль технологии, но не доказывает её полезность.
+3. При переносе документа или схемы найти исходный артефакт и канонические инварианты назначения; перенести оформление, исправить только противоречия, проверить ссылки и семантику. Проверка записи Git не равна проверке рендеринга.
+4. Сохранять минимальный достаточный публичный набор первичных данных через allowlist; исключить приватные пути, сырые журналы и секреты. Сопоставить с существующими исследованиями, хранить ссылки вместо копирования выводов.
+5. Встроить экспорт одного очищенного пакета и машинную проверку полноты в экспериментальный runner; предпочитать уже авторизованный канал передачи. При его отсутствии записать ровно один необходимый шаг человека и точный блокер.
+6. Регрессии: архив с округлённым отчётом и исходными дробными измерениями; несовпадающие timed passes; сравнение слабой конфигурации вместо лучшей; устаревшая SVG; отсутствующий архив и приватный путь. Проверить на исходном и независимом примере; измерять ошибки, полноту и ручные действия при равной корректности.
+
+Пример: 44.98 против 43.5958 ток/с в лучших измеренных конфигурациях (+3.175%) нельзя заменять сравнением +44.84% на 18 потоках. Сохранить оба сравнения и отрицательный prefill; исследовать многопоточную конкуренцию, не предсказывать линейное ускорение.
