@@ -99,3 +99,10 @@ flowchart TD
 
 ## English summary
 Extract reusable experience rather than summarizing conversations. Preserve source IDs, split large files into overlapping shards, reconstruct task episodes, extract goals, criteria, actions, results, errors, causes and fixes. Distinguish evidence from hypotheses, formulate reusable principles, instructions, algorithms and automation specifications. Independently audit source coverage, deduplicate, index structured records and checkpoint. Evaluate completeness, factual precision, retrieval, reproducibility, automation savings and cost. Improve the extractor iteratively within authorized limits.
+
+
+## Дополнение: уровни доказательств и восстановимость / Evidence levels and recoverability
+
+Статус: проект. [Исследовательский опыт](https://github.com/denis-linux/research/blob/main/studies/instruction-first-neuroprocessors-and-recovery/record.json). Перед извлечением создать реестр покрытия доступных сообщений и артефактов, отдельно отметить недоступное. Для каждого результата различать утверждение в чате, наблюдаемый ответ инструмента, повторное чтение целевой версии, независимое исполнение и восстановление из сохранённого состояния. Не повышать статус автоматически при успешном коммите. Сохранять публично только обезличенные производные данные и разрешённые ссылки; оригинал и координаты приватного источника оставлять в разрешённой среде. Проверить перенос на восстановление Git-зеркала и процедурной памяти. Тест: успешный ответ записи с отсутствующим payload, недоступный источник, повторный аудит без смыслового изменения. Метрики: ложные завершения, покрытие доказательств, воспроизводимость, дубли.
+
+English: track source coverage and distinguish assertion, tool acknowledgement, readback, independent execution and restoration. Keep private originals in authorized storage; publish only sanitized evidence. Compare against an extractor that conflates publication with validation.
