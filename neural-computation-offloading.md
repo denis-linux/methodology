@@ -42,3 +42,7 @@ Offload validated recurring operations from neural inference to symbolic algorit
 
 ## Related
 [SDM](semantic-deabstraction-methodology.md), [TFM](tool-first-methodology.md), [RASI](recursive-ai-self-improvement.md), [REDI](recursive-experience-driven-intelligence.md), [RAC](recursive-algorithm-creation.md).
+
+
+## CPU-only execution refinement / Уточнение для CPU (2026-12-17)
+Кандидат: оптимизировать число корректно завершённых исходных задач на единицу ресурсов, а не только токены/с. Перед вызовом LLM проверить необходимость операции и применимость проверенного native fast path; распараллелить независимые поисковые, логические и проверочные операции лишь при измеримом выигрыше с учётом конкуренции за RAM. Для неоднозначности или отказа инструмента предусмотреть LLM fallback и независимую проверку. Сравнить с той же CPU LLM и теми же инструментами без адаптивного планировщика; отдельно провести абляцию fast path и параллелизма. Контрпример: дешёвая короткая генерация может быть быстрее маршрутизации, а ошибочный fast path ухудшит качество. English: compare task-level outcomes and isolate gains from skipping inference versus scheduling. [Research record](https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json); empirical validation pending.
