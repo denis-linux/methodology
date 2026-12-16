@@ -1040,3 +1040,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 [Universal Experience Evolution](universal-experience-evolution.md)
+
+
+- [RAO — Recursive Architecture Optimization / Рекурсивная оптимизация архитектуры](./bottleneck-driven-optimization.md#rao--recursive-architecture-optimization--рекурсивная-оптимизация-архитектуры) — расширение BDO: прогрессивная нагрузка, причинная диагностика, автоматический поиск альтернативных архитектур при равных ресурсах, проверка, откат и накопление опыта. Проект, экспериментальная проверка ожидается.
