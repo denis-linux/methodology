@@ -86,3 +86,13 @@ flowchart TD
 ### English summary — real dialogue example
 
 The Algorithmic AI project was at AIA v0.1. The user asked for three selectable alternatives with concise descriptions and a visual comparison of positive and negative effects. A: improve existing-algorithm retrieval; B: improve transformation generation; C: improve validation and selection. The table above preserves the actual illustrative ratings from the conversation, on a −5 to +5 scale. They are subjective estimates, not measured percentages. C was recommended because reliable evaluation supports future iterations. No option had been selected or implemented when this example was recorded. Repeat the workflow after the user selects A, B or C, implement and benchmark the selected change, retain verified versions, and present the next three options.
+
+## MCIM 1.2 — decision interface extension (proposed)
+Источник: [ретроспектива AGI](https://github.com/denis-linux/research/tree/main/studies/agi-engineering-progress-map).
+1. Отделяй стоимость освоения, первого выполнения, повторов и поддержки; показывай горизонт и порог окупаемости при известных затратах.
+2. Включай baseline/no-change, unknown и основания оценок. Не назначай веса за человека; не исключай варианты по недостоверному доминированию.
+3. Если неопределённость может изменить выбор, сравни цену минимального обратимого теста с ожидаемой ценностью информации. Не тестируй ради теста.
+4. Замораживай прогноз, версию и критерии до исполнения; сравнивай с измерением и калибруй прогноз на отдельной выборке.
+5. Для комбинаций A+D проверяй baseline/A/D/A+D, не суммируй баллы; на сопоставимой шкале оцени взаимодействие YAD-YA-YD+Y0.
+6. Сжимай интерфейс решения, но сохраняй доступ к основаниям, рискам и ограничениям. Измеряй время человека, качество выбора и regret, а не только число сообщений.
+Статус: расширение существующей методологии, независимый эксперимент не выполнен.
