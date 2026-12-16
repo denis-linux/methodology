@@ -37,3 +37,8 @@
 
 ## Родители
 [RUR](reuse-first-research.md), [RFR](result-first-research.md), [AMM](absolute-minimum-methodology.md), [BDO](bottleneck-driven-optimization.md), [EDC-D](error-diagnosis-and-correction.md), [RTDG](recursive-tool-discovery-and-generation.md), [TAP](tool-aware-planning.md), [ALE](autonomous-self-developing-intelligence/learning-and-execution.md), [CDL](contact-driven-learning.md). PAP объединяет техническое качество и доступность результата как два явных контура, не заявляя научной новизны.
+
+
+## Самостоятельные методологии двух контуров
+- [CBA — адаптация готового под ограничения](constraint-based-adaptation.md): технический контур.
+- [EBR — устранение порога входа](entry-barrier-removal.md): пользовательский контур.
