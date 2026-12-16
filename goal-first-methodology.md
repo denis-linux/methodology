@@ -65,3 +65,11 @@ Record dated descriptions before events occur, define exact and partial matches 
 Заранее фиксировать датированные описания, определять критерии точного и частичного совпадения, учитывать как совпадения, так и несовпадения, сравнивать с ожидаемой частотой случайных совпадений. Не менять критерии после события и уважать самостоятельность других людей.
 
 **Сначала опиши намерение и конечный результат. Путь может оставаться открытым.**
+
+
+## Adaptive opportunity gate / Адаптивный поиск возможностей (candidate refinement)
+Keep the acceptance criteria separate from the current route and executor readiness. When a resource or opportunity appears, check actual capability, authorization, relevance to the goal, demand and total cost before a reversible pilot. A salient coincidence is a lead, not evidence of causation or an obligation to act. If readiness is low, retain the goal and allow ordinary rest or a later checkpoint; do not force inspiration. Compare fixed-route and adaptive-route baselines at equal budget, include failed trials and independently verify outcomes. Reuse OFU, OD, GEM, IDR and SM; no new methodology ID or empirical efficacy claim.
+
+Сохраняй критерии цели отдельно от маршрута и текущей готовности исполнителя. При появлении ресурса проверь его реальные возможности, разрешения, соответствие цели, спрос и полные затраты; затем проведи обратимый пилот. Совпадение — повод проверить гипотезу, а не доказательство причинности или обязанность действовать. При низкой готовности сохраняй цель, допускай отдых и возвращение к ней позже. Сравни фиксированный и адаптивный маршруты при одинаковом бюджете, учитывай неудачи. Статус: непроверенное уточнение.
+
+[Sanitized research](https://github.com/denis-linux/research/blob/main/studies/declarative-goals-and-adaptive-opportunity/README.md).
