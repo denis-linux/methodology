@@ -1054,3 +1054,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 [EEA — извлечение и автоматизация опыта](experience-extraction-and-automation.md#дополнение-проверка-первичных-доказательств-и-перенос-артефактов-2026-12-17) — уточнение существующей методологии: первичные измерения, корректные сравнения, безопасная публикация и проверка канонических схем; независимая проверка переноса ожидается.
 
 - [Randomized Context Exploration (RCE)](randomized-context-exploration.md) — bounded diversified retrieval, independent evaluation and explicit novelty-proxy limitations; hypothesis.
+
+
+**EDM refinement — [Evidence-level separation and inverse ambiguity](experience-decoding-methodology.md):** distinguish persistence, execution and transfer; track missing source spans and test competing reconstructions. Candidate refinement from the AGI research audit; independent validation pending.
