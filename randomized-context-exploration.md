@@ -32,3 +32,6 @@ Python: фиксированный JSONL-каталог с URL, topic, summary, 
 [hypothesis discovery](hypothesis-discovery-and-application.md), [practical application](practical-application-discovery.md), [analogy](real-world-analogy-first.md), [goal attention](goal-directed-attention.md), [mechanism discovery](fundamental-mechanism-discovery.md).
 ## Статус
 Методология предложена; собственный эксперимент не проведён, научная новизна не установлена.
+
+## Evidence and metric gate (candidate refinement)
+When reusing SciMON or another published generator, separate installation, analysis of stored outputs and fresh generation. Lexical overlap with a reference and embedding distance are diagnostic proxies, not evidence of scientific novelty or correctness. Freeze corpus revision, question set, evaluator and total retrieval/generation budget; compare paired direct/random/mixed arms and retain misses. Revalidate bibliographic claims against primary sources before using them as evidence; unresolved citations remain candidates. [Research checkpoint](https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/record.json). No new experiment executed.
