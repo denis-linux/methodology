@@ -1060,3 +1060,5 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 [SDMR 2.2 — explicit drafting, source, execution and replication gates](./source-driven-methodology-refinement.md): 78/78 recommendation files were preliminary drafts, not 78 independent validations; [evidence and next tests](https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/README.md).
+
+- [Recursive Incremental Development](recursive-incremental-development.md) — наследование проверенных результатов и извлечение улучшений самого процесса.
