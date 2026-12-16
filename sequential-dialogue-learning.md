@@ -25,3 +25,9 @@
 [SDLF](self-directed-learning-format.md) выбирает формат опыта, [RII](recursive-instruction-improvement.md) улучшает инструкцию, SDL определяет порядок её обновления по событиям диалога.
 
 [Каноническая спецификация, промпт и формат состояния](https://github.com/denis-linux/ai-learning-from-feedback/tree/main/methodologies/sequential-dialogue-learning).
+
+
+## External Attention Engine — 16.12.2026
+[External Attention Learning](external-attention-learning.md) дополняет SDL автоматическим выбором накопленного опыта при фиксированном бюджете контекста; Git хранит проверенные правила, приватные диалоги остаются в защищённом архиве.
+
+Статус: проект, локальная проверка не проведена.
