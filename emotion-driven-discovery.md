@@ -71,3 +71,7 @@ Hypothesis: epistemic emotions may help prioritize potentially useful informatio
 
 ## Related methodologies
 [LSI](life-signal-interpretation-methodology.md) · [ADD](attention-driven-discovery.md) · [SM](synchronization-methodology.md) · [EFI](experience-first-intelligence.md) · [NFR](novelty-first-research.md).
+
+
+## Emotion-Driven Goal Discovery (EGD)
+[От эмоционального отклика к проверяемому пути достижения цели](emotion-driven-goal-discovery.md): EDD → LSI → Goal Matching → BGP. Эмоция помогает выбрать предмет исследования, а факты и независимая проверка определяют пригодность решения. Включает обезличенный пример, научные источники и английскую инструкцию. Проект, экспериментальная проверка ожидается.
