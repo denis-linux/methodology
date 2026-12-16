@@ -59,3 +59,7 @@ A: Linux, Python и локальная модель (предполагаютс�
 
 ## English
 Given observed initial state A and desired, testable goal B, construct the missing development path by forward planning from available resources and backward planning from goal prerequisites. Specify target architecture, search existing solutions, join compatible intermediate states, compare alternative dependency graphs, validate every transition and select a minimal feasible plan. Execute with checkpoints and replan after actual results. Distinct from historical reconstruction: B is a requirement rather than an observed fact. No path or global optimum is guaranteed. Status: proposed, independent evaluation pending.
+
+
+## Emotion-Driven Goal Discovery (EGD)
+[От эмоционального отклика к проверяемому пути достижения цели](emotion-driven-goal-discovery.md): EDD → LSI → Goal Matching → BGP. Эмоция помогает выбрать предмет исследования, а факты и независимая проверка определяют пригодность решения. Включает обезличенный пример, научные источники и английскую инструкцию. Проект, экспериментальная проверка ожидается.
