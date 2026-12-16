@@ -349,6 +349,7 @@ flowchart TD
 
 72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — derive a minimal feasible execution plan from current state and desired outcome, select applicable methodologies and verify results.
 73. [Universal Architecture Explanation (UAE)](./universal-architecture-explanation.md) — explain blocks, causal relationships, data flows and terminology with diagrams.
+74. [Constraint-Driven Experience Learning (CDEL)](./constraint-driven-experience-learning.md) — develop target skills through controlled restrictions and verified practice.
 
 ### Where to start
 
@@ -456,6 +457,7 @@ English and Russian versions are included.
 
 72. [Goal-to-Execution Methodology (GEM)](./goal-to-execution-methodology.md) — построй минимально достаточный путь от текущего состояния к цели, выбери применимые методологии и проверь результат.
 73. [Universal Architecture Explanation (UAE)](./universal-architecture-explanation.md) — объяснение архитектуры новичку: блоки, причинность, потоки данных, схемы и термины.
+74. [Constraint-Driven Experience Learning (CDEL)](./constraint-driven-experience-learning.md) — развитие целевых навыков через ограничения и проверяемый опыт.
 
 ### С чего начать
 
@@ -896,3 +898,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Goal-Directed Attention (GDA)
 [Управление вниманием на основе цели](goal-directed-attention.md) — сохранять выбранную цель, выявлять отвлекающие факторы, фильтровать лишние операции, возвращаться к ближайшему шагу после прерывания и менять маршрут по фактам. Примеры человека, ИИ и робота, метрики, архитектура и инструкция. Дополняет ADD, GFM, BGP, OVT и RTDG. Проект, экспериментальная проверка ожидается.
+
+
+[constraint-driven-experience-learning.md](./constraint-driven-experience-learning.md) — controlled skill practice / развитие навыков через ограничения; P1 — controlled experiment / контролируемый эксперимент.
