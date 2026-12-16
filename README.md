@@ -970,3 +970,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Reality Twin Novelty Discovery (RTND)
 [Поиск научной новизны через цифровой аналог реальности](reality-twin-novelty-discovery.md) — калибровка цифровой среды по реальным измерениям, ветвление экспериментов, проверка новизны и перенос результатов в реальность с рекурсивным улучшением среды. Проект, экспериментальная проверка ожидается.
+
+## Professional Skill Composition (PSC)
+
+[Профессиональная композиция навыков — расширение SBRA v1.2](strength-based-role-allocation.md#расширение-v12--professional-skill-composition-psc--профессиональная-композиция-навыков) — декомпозиция профессии на способности, проверяемые навыки и опыт, разделение LLM1 и доказательного оператора памяти, выбор моделей по тестам. [Архитектура PUA](https://github.com/denis-linux/AGI/blob/main/PROFESSIONAL-UNIT-ARCHITECTURE.md). Проект.
