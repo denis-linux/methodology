@@ -1001,3 +1001,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [Сценарная проверка](universal-architecture-design/08-scenario-validation.md) — Проверять архитектуру по требованиям и наблюдаемым результатам.
 - [Альтернативы и эволюция](universal-architecture-design/09-alternatives-and-evolution.md) — Сравнивать варианты и менять архитектуру по новым данным.
 - [Рекурсивное проектирование](universal-architecture-design/10-recursive-design.md) — Повторять алгоритм для подсистем до достаточной детализации.
+
+
+## Universal Algorithm Extraction (UAE-X)
+[Универсальное извлечение алгоритмов из окружающего мира](universal-algorithm-extraction.md) — произвольный источник → извлечение способа действия → абстрагирование → дедупликация → перенос → проверка → библиотека. Пример семинара МФТИ и UAD, контракт ИИ и план сравнения. Проект, экспериментальная проверка ожидается.
