@@ -295,7 +295,7 @@ flowchart TD
 33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — separate executor and critic and measure the useful iteration count.
 34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — match explicit improvement goals to existing research and implementations.
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — compare alternative improvements using a vector of benefits and trade-offs.
-36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — draft v0.1: assess cumulative incidental benefits and costs of activity.
+36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — draft v0.2: assess cumulative incidental benefits, costs and executor state transitions.
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — infer, generalize and automate a demonstrated human workflow.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward.
@@ -403,7 +403,7 @@ English and Russian versions are included.
 33. [Dual-Agent Iterative Refinement (DAIR)](./dual-agent-iterative-refinement.md) — разделяй исполнителя и критика, измеряй полезное число итераций.
 34. [Research-Driven Improvement (RDI)](./research-driven-improvement.md) — сопоставляй цели улучшения с готовыми исследованиями и реализациями.
 35. [Multi-Criteria Improvement Methodology (MCIM)](./multi-criteria-improvement-methodology.md) — сравнивай альтернативы по вектору улучшений и потерь.
-36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — черновик v0.1: оценивай накопительную пассивную пользу и потери деятельности.
+36. [Passive Outcome Methodology (POM)](./passive-outcome-methodology.md) — черновик v0.2: оценивай пассивную пользу, потери и изменение состояния исполнителя.
 
 37. [Seed-Driven Automation (SDA)](./seed-driven-automation.md) — извлекай намерение и автоматизируй действия по зерну человеческого опыта.
 38. [Reverse Causal Forecasting (RCF)](./reverse-causal-forecasting.md) — методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении.
@@ -528,7 +528,7 @@ All files are published and accessible. P1 = proposed first priority; P2 = targe
 | [dual-agent-iterative-refinement.md](./dual-agent-iterative-refinement.md) | separate executor and critic and measure the useful iteration count. / разделяй исполнителя и критика, измеряй полезное число итераций. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
 | [research-driven-improvement.md](./research-driven-improvement.md) | match explicit improvement goals to existing research and implementations. / сопоставляй цели улучшения с готовыми исследованиями и реализациями. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
 | [multi-criteria-improvement-methodology.md](./multi-criteria-improvement-methodology.md) | compare alternative improvements using a vector of benefits and trade-offs. / сравнивай альтернативы по вектору улучшений и потерь. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
-| [passive-outcome-methodology.md](./passive-outcome-methodology.md) | draft v0.1: assess cumulative incidental benefits and costs of activity. / черновик v0.1: оценивай накопительную пассивную пользу и потери деятельности. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
+| [passive-outcome-methodology.md](./passive-outcome-methodology.md) | draft v0.2: assess cumulative incidental benefits, costs and executor state transitions. / черновик v0.2: оценивай пассивную пользу, потери и изменение состояния исполнителя. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
 | [seed-driven-automation.md](./seed-driven-automation.md) | infer, generalize and automate a demonstrated human workflow. / извлекай намерение и автоматизируй действия по зерну человеческого опыта. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
 | [reverse-causal-forecasting.md](./reverse-causal-forecasting.md) | core invention and systems architecture methodology: unravel outcomes into consumers, decisions and original needs; explore next applications and validate forward. / методология архитектора-изобретателя: распутывай результат до потребителя, решения и исходной потребности; ищи новые применения и проверяй в прямом направлении. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
 | [architecture-first-reuse.md](./architecture-first-reuse.md) | search for a complete equivalent architecture before implementation, then reuse modules and investigate remaining gaps. / прежде чем писать большой проект, найди полный аналог архитектуры, затем готовые модули и исследуй оставшиеся пробелы. | P3 — verify applicability, example and metrics / проверить применимость, пример и метрики |
