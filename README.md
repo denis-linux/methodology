@@ -694,6 +694,18 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 [Оптимизация постановщика целей и управляющего](goal-owner-controller-optimization/README.md) — восемь модулей: обнаружение и оптимизация целей, оптимизация управляющего, рекурсивное делегирование, управление по исключениям, минимизация участия человека, поиск возможностей и автономная эволюция. GCES → GOCO → GEM/SBRA → SDIA. Проект; реализация и экспериментальная проверка ожидаются.
 
 
+### GOCO — отдельные методологии / Individual modules
+
+- [Goal Discovery (GD)](goal-owner-controller-optimization/01-goal-discovery.md) — Обнаружить цели, которые человек или робот ещё не сформулировал, не подменяя предпочтения владельца.
+- [Goal Optimization (GO)](goal-owner-controller-optimization/02-goal-optimization.md) — Выбирать не больше задач, а более ценные цели при ограниченных ресурсах.
+- [Controller Optimization (CO)](goal-owner-controller-optimization/03-controller-optimization.md) — Устранить узкие места в работе управляющего и автоматизировать повторяющиеся решения.
+- [Recursive Delegation (RD)](goal-owner-controller-optimization/04-recursive-delegation.md) — Делегировать не только операции, но и локальное управление с наследованием ограничений.
+- [Exception-Driven Management (EDM-GOCO)](goal-owner-controller-optimization/05-exception-driven-management.md) — Управлять по исключениям, а не наблюдать за каждой операцией.
+- [Minimum Human Involvement (MHI)](goal-owner-controller-optimization/06-minimum-human-involvement.md) — Минимизировать обязательные действия владельца без потери контроля, качества и согласия.
+- [Opportunity Discovery (OD)](goal-owner-controller-optimization/07-opportunity-discovery.md) — Искать новые возможности на пересечении целей, ресурсов и наблюдаемых потребностей.
+- [Autonomous System Evolution (ASE)](goal-owner-controller-optimization/08-autonomous-system-evolution.md) — Улучшать управляемую систему без постоянного ручного вмешательства, сохраняя исходные цели и ограничения.
+
+
 ## Hierarchical Experience and Methodology Prediction (HEMP)
 [Иерархическое прогнозирование опыта, методологий и способностей](hierarchical-experience-methodology-prediction.md) — выбор крупного проверенного блока, прогноз эффектов, адаптивная гранулярность, опыт и CPU-first эксперимент; связывает EDC, REDI, RMAE, SDIA и GOCO. Гипотеза, реализация и проверка ожидаются.
 
