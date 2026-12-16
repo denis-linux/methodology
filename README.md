@@ -684,3 +684,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Life Signal Decoding and Validation (LSDV)
 [Поиск и проверка полезной информации в жизненном опыте](life-signal-decoding-validation/README.md) — продолжение LED: прямой поиск, анализ естественных наблюдений, независимая проверка и извлечение методов; не предполагает скрытых персональных сообщений. Проект, экспериментальная проверка ожидается.
+
+
+## Goal–Control–Execution Separation (GCES)
+[Разделение постановки целей, управления и исполнения](goal-control-execution-separation.md) — goal owner → controller → executors → independent verification; контракты ролей, рекурсивное делегирование, эскалация, пример Linux-агента и метрики. Дополняет GEM, SBRA/SFAD, MAM и ATR. Проект, экспериментальная проверка ожидается.
