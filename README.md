@@ -692,3 +692,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Goal Owner and Controller Optimization (GOCO)
 [Оптимизация постановщика целей и управляющего](goal-owner-controller-optimization/README.md) — восемь модулей: обнаружение и оптимизация целей, оптимизация управляющего, рекурсивное делегирование, управление по исключениям, минимизация участия человека, поиск возможностей и автономная эволюция. GCES → GOCO → GEM/SBRA → SDIA. Проект; реализация и экспериментальная проверка ожидаются.
+
+
+## Hierarchical Experience and Methodology Prediction (HEMP)
+[Иерархическое прогнозирование опыта, методологий и способностей](hierarchical-experience-methodology-prediction.md) — выбор крупного проверенного блока, прогноз эффектов, адаптивная гранулярность, опыт и CPU-first эксперимент; связывает EDC, REDI, RMAE, SDIA и GOCO. Гипотеза, реализация и проверка ожидаются.
