@@ -735,3 +735,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [Каталог для человека](fundamental-mechanism-library/catalog.md) — краткие описания всех операторов по семействам.
 - [Mechanism Library Application Protocol (MLAP)](fundamental-mechanism-library/application-protocol.md) — пошаговая проверка совместимости, генерация гипотез, поиск аналогов и экспериментальная проверка.
 - [Учебная матрица](fundamental-mechanism-library/example-matrix.md) — применение операторов к слову, алгоритму и опыту. Проектная библиотека; движок и экспериментальная проверка ожидаются.
+
+
+## Fundamental Mechanism Extraction (FME)
+[Поиск и извлечение фундаментальных механизмов](fundamental-mechanism-extraction.md) — анализ существующих систем, выделение преобразований и причинных предпосылок, поиск аналогов, дедупликация и проверка кандидатов для пополнения FML. Дополняет ARM, FMD, FMS и MPU. Проект, экспериментальная проверка ожидается.
