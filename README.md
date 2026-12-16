@@ -1049,3 +1049,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [DCM](distributed-context-methodology.md): protected function-preserving context swap.
 - [EEA](experience-extraction-and-automation.md): evidence coverage, negative feedback and resumable publication.
 [Research audit](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md). Candidate refinements, not independently validated.
+
+### Evidence integrity refinement
+[EEA — извлечение и автоматизация опыта](experience-extraction-and-automation.md#дополнение-проверка-первичных-доказательств-и-перенос-артефактов-2026-12-17) — уточнение существующей методологии: первичные измерения, корректные сравнения, безопасная публикация и проверка канонических схем; независимая проверка переноса ожидается.
