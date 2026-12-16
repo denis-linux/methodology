@@ -186,3 +186,7 @@ flowchart TD
 
 ### Готовые источники и ограничения
 [Agent Skills](https://agentskills.io/specification), [OpenViking retrieval](https://docs.openviking.ai/en/api/06-retrieval), [BFCL](https://proceedings.mlr.press/v267/patil25a.html), [xLAM-2-1b-fc-r](https://huggingface.co/Salesforce/xLAM-2-1b-fc-r), [CoALA](https://arxiv.org/abs/2309.02427). BFCL оценивает вызов инструментов, не гарантирует качество поиска и истинность. Профили профессий — пилотные. Практическая спецификация [PUA](https://github.com/denis-linux/AGI/blob/main/PROFESSIONAL-UNIT-ARCHITECTURE.md). Реализация и эксперименты не выполнены.
+
+
+## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
+[Каноническая спецификация FNA/1](https://github.com/denis-linux/AGI/blob/main/FUNCTIONAL-NEUROPROCESSOR-ARCHITECTURE.md). Нейропроцессор сохраняет функцию и базовые навыки; изменяется доступный опыт, не веса. LLM2 управляет памятью: KEEP/EVICT/LOAD, выбор источников, детализация, поиск пробелов. Контроллер проверяет права, оригиналы, закреплённые факты и бюджет. EVICT исключает из prompt, не удаляет архив. Недостаток знаний — запрос памяти; недостаток способности — другой специалист в пределах разрешений. Простой поиск и проверенный скрипт сохраняют программный fast path. Проект, не реализованный runtime.
