@@ -986,3 +986,18 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Experience Trace Analysis (ETA)
 [Анализ следов накопленного опыта](experience-trace-analysis.md) — измерение изменений состояния системы, построение альтернативных причинных гипотез, различающие тесты и проверка в прямом направлении; примеры Linux, ИИ и биологических изменений. Не предназначен для определения биографии по внешности. Проект, экспериментальная проверка ожидается.
+
+
+## Universal Architecture Design (UAD)
+[Универсальное проектирование архитектур](universal-architecture-design/README.md) — метаалгоритм формализации требований, проектирования, сценарной проверки и рекурсивного уточнения. Проект, экспериментальная проверка ожидается.
+
+- [Формализация реальности](universal-architecture-design/01-formal-model.md) — Извлечь объекты, атрибуты, события, связи и правила из требований.
+- [Компоненты и идентичность](universal-architecture-design/02-entity-and-identity.md) — Различать самостоятельные сущности, свойства и вычисляемые значения.
+- [Связи и промежуточные сущности](universal-architecture-design/03-relationships.md) — Определять кратность, обязательность и свойства отношений.
+- [Логическая и физическая архитектура](universal-architecture-design/04-logical-physical.md) — Отделять функции от технологий.
+- [Поведение и потоки](universal-architecture-design/05-behavior-and-flow.md) — Моделировать динамику, отсутствующую в одной структурной схеме.
+- [Ограничения и ресурсы](universal-architecture-design/06-constraints-and-resources.md) — Проверять допустимость архитектуры и ресурсные бюджеты.
+- [История и опыт](universal-architecture-design/07-history.md) — Разделять текущее состояние, события и исторические снимки.
+- [Сценарная проверка](universal-architecture-design/08-scenario-validation.md) — Проверять архитектуру по требованиям и наблюдаемым результатам.
+- [Альтернативы и эволюция](universal-architecture-design/09-alternatives-and-evolution.md) — Сравнивать варианты и менять архитектуру по новым данным.
+- [Рекурсивное проектирование](universal-architecture-design/10-recursive-design.md) — Повторять алгоритм для подсистем до достаточной детализации.
