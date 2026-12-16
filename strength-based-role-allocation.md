@@ -80,3 +80,7 @@ flowchart TD
 
 ## English
 Strength-Based Role Allocation maps system functions to humans, models, programs and hardware by measured comparative capability, constraints and lifecycle cost. Define role contracts and fallbacks, improve each role through bounded SDIA cycles and periodically reallocate. The M5 vision node is a pilot hypothesis, not a proven hardware advantage. Human roles remain voluntary. Independent validation pending.
+
+
+## Режим без заранее заданной задачи
+[OFU](object-first-utilization-methodology.md) предшествует SBRA, если имеется участник, но его полезная роль ещё неизвестна. Сначала исследовать потенциал и реальные потребности, сравнить применения и вариант отсутствия назначения; затем оформить роль по SBRA.

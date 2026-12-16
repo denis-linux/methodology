@@ -655,3 +655,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Strength-Based Role Allocation (SBRA)
 [Распределение ролей по сильным сторонам](strength-based-role-allocation.md) — граф функций, матрица способностей, сравнительная эффективность, контракты ролей, отдельные циклы SDIA. Пример: Денис как системный архитектор, MacBook M5 как пилотный Vision Agent, Xeon как координатор. Назначения требуют бенчмарков; не реализовано.
+
+
+## Object-First Utilization (OFU)
+[Максимально полезное применение имеющихся возможностей](object-first-utilization-methodology.md) — потенциал, усиление, синергия, поиск потребностей, оптимальное использование и развитие роли. Объединяет CAP/TRM/FMD/SBRA/MCIM/SDIA, примеры человека и MacBook M5. Проектная методология.

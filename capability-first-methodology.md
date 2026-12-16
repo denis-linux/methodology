@@ -47,3 +47,7 @@ Use what is already available. Read the architecture and examples, identify the 
 8. Measure human effort and success before claiming benefit. / Измеряем труд человека и успешность до заявления об улучшении.
 
 Teaching rule / Правило обучения: preserve the question, evidence, decision and reason for each transition; distinguish actual observations from hypothetical steps. / Сохраняй вопрос, доказательство, решение и причину каждого перехода; отличай фактические наблюдения от гипотетических шагов.
+
+
+## Расширение: обнаружение потенциала без заданной цели
+[OFU](object-first-utilization-methodology.md) дополняет CAP картой неиспользуемых возможностей, поиском готовых усилителей, альтернативными применениями и сравнением полной полезности. Не считать наличие функции доказательством эффекта.
