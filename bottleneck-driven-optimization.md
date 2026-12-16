@@ -192,3 +192,7 @@ Related: [RSE](recursive-system-engineering.md), [MDM](methodology-discovery-met
 
 ## Functional placement and pipeline extension (candidate)
 Separate function, implementation and host. Measure stage service times and critical path; compare serial, replicated monolithic, and pipelined execution under matched resource and quality budgets. Use bounded queues and backpressure; measure throughput, p95 latency, energy and coordination overhead. If local optimization plateaus, test adjacent levels (operation, algorithm, role, host, flow, learning). Example: two 5 s stages, 100 independent requests, ideal pipeline 505 s versus serial 1000 s, not a benchmark. Counterexample: dependent requests or network overhead can eliminate gains. See https://github.com/denis-linux/research/blob/main/studies/agi-distributed-pipeline-plasticity/README.md. Independent evaluation pending.
+
+## Фундаментальное правило RFO/1 — 17.12.2026
+**НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.**
+Применяй [CBA v0.2 / RFO](constraint-based-adaptation.md): сначала поиск готового решения и готовой оптимизации, затем настройка, замена или композиция, проверка причинного эффекта на целевом железе. Новая реализация — только для обоснованного пробела после ограниченного поиска. Сохраняй качество, права, лицензии и откат. Гипотеза эффективности требует измерений.
