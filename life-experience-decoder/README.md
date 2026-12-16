@@ -86,3 +86,7 @@ Generator: если алгоритм уже описан EGD, не создав�
 Accept free-form human narratives. Load and index the current methodology repository; disclose incomplete coverage. Parse reported events, attention triggers, emotions, goals, actions and outcomes. Select and compose applicable methods by function, not keyword alone. Extract transferable mechanisms, compare alternative explanations, connect them to explicitly chosen goals, validate causal links, and return a bounded actionable hypothesis or no useful finding. Treat life signals as a metaphor for opportunities in experience, not external instructions. Do not invent emotions, hidden messages, destiny or certainty; preserve autonomy and privacy. Use the Methodology Generator and RMAE only when a genuine methodological gap exists; deduplicate, create or extend the canonical method, label evidence status, update the index and verify authorized publication. Keep the answer concise. No background work or fabricated evidence.
 
 Resume point: documentation v0.1. Next: test LED on a small set of anonymized independent stories and compare with ordinary analysis.
+
+
+## Life Signal Decoding and Validation (LSDV)
+[Поиск и проверка полезной информации в жизненном опыте](../life-signal-decoding-validation/README.md) — продолжение LED: прямой поиск, анализ естественных наблюдений, независимая проверка и извлечение методов; не предполагает скрытых персональных сообщений. Проект, экспериментальная проверка ожидается.
