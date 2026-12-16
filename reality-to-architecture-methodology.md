@@ -19,3 +19,7 @@ Search real-world systems for functional solutions before inventing architecture
 6. Собрать прототип с двумя исполнителями и сравнить.
 
 Это сценарий применения, а не отчёт о выполненном эксперименте.
+
+
+## v1.1 — Feedback-driven representation ladder (candidate)
+If a technically correct diagram is not understood, do not merely add graphics or animation. Identify the operation the reader must predict; map actors, objects and actions to a familiar physical system; simulate one item; map back to exact contracts and identify where the analogy breaks. Example: fixed-function specialist, librarian, desk and archive → LLM1, context manager, bounded working memory and external storage. The librarian changes the desk, not the specialist's weights or identity. Compare component diagram, trace and analogy on unseen scenarios using next actor/action/source prediction, time and correction count. Preserve correctness, permissions and uncertainty. Evidence: [qualitative dialogue audit](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md); no independent comprehension test yet.
