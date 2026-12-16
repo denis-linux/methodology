@@ -165,3 +165,7 @@ flowchart TD
 
 ### English — V3
 Describe the target system, search for complete existing implementations before coding, verify source and license, pin and reproduce the strongest suitable baseline. Measure its actual bottleneck, trace subsequent research and ready-made fixes, reuse them first, and implement only justified remaining gaps. Compare under equal resource and quality constraints, retain evidence, roll back regressions and repeat. Distinguish published experimental scale, measured technical limits and the research frontier. No claim of novelty follows from an unsuccessful search. Proposed extension; empirical validation pending.
+
+
+## Дополнение: проверка границы применимости (17.12.2026)
+После нахождения готового решения сформулировать, какое решение должен изменить следующий эксперимент. Различать опубликованную демонстрацию механизма, локальную совместимость и собственную научную гипотезу. Если нет необходимости воспроизводить весь эксперимент, проверить первичный источник, лицензии, фиксированную версию, контракт, ограничения, безопасность и минимальный локальный сценарий приёмки. Не заменять тест пригодности ссылкой на чужой benchmark. При слабых доказательствах, отличии условий или высоком риске расширить проверку. [Опыт](https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md), ALG-0077. Статус: проектное уточнение, не измеренный выигрыш.
