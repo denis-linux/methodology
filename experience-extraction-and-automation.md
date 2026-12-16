@@ -123,3 +123,6 @@ Build a chronological episode ledger before summarizing. Label raw evidence, rec
 6. Регрессии: архив с округлённым отчётом и исходными дробными измерениями; несовпадающие timed passes; сравнение слабой конфигурации вместо лучшей; устаревшая SVG; отсутствующий архив и приватный путь. Проверить на исходном и независимом примере; измерять ошибки, полноту и ручные действия при равной корректности.
 
 Пример: 44.98 против 43.5958 ток/с в лучших измеренных конфигурациях (+3.175%) нельзя заменять сравнением +44.84% на 18 потоках. Сохранить оба сравнения и отрицательный prefill; исследовать многопоточную конкуренцию, не предсказывать линейное ускорение.
+
+## Candidate refinement — concurrent accumulation
+Reconcile physical study inventory against the index before claiming coverage. Preserve unrelated study checkpoints; use a study-local continuation when shared state has another owner. On stale revision or occupied ID, refresh and merge rather than overwrite. Test orphan records, collision and unchanged replay; efficacy unmeasured. [Evidence](https://github.com/denis-linux/research/blob/main/studies/algorithm-library-evolution/README.md).
