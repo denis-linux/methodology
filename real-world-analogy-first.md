@@ -61,3 +61,7 @@ flowchart TD
 
 ## Известные направления для дальнейшей сверки
 Structure-mapping theory (Dedre Gentner, 1983), analogical problem solving (Gick & Holyoak, 1980), case-based reasoning, diagrammatic reasoning, role prompting, multi-agent orchestration, RAG, shared-weight serving. Это известные направления для проверки литературы, не результаты нового внешнего поиска.
+
+
+## Продолжение: исследовательские игровые миры (GBR)
+Вместо пассивной визуализации создавай управляемую 2D/3D игру, где можно изменять правила, параметры и архитектуру, наблюдать последствия, запускать автоматические эксперименты и проверять выводы на реальной системе. Полный алгоритм, инструменты, примеры CPU/AGI и критерии проверки: [Game-Based Research](game-based-research-methodology.md).
