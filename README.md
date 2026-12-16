@@ -696,3 +696,8 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Hierarchical Experience and Methodology Prediction (HEMP)
 [Иерархическое прогнозирование опыта, методологий и способностей](hierarchical-experience-methodology-prediction.md) — выбор крупного проверенного блока, прогноз эффектов, адаптивная гранулярность, опыт и CPU-first эксперимент; связывает EDC, REDI, RMAE, SDIA и GOCO. Гипотеза, реализация и проверка ожидаются.
+
+
+## Mechanism exploration: MPU + MFE
+- [Mechanism Potential Unfolding (MPU)](mechanism-potential-unfolding.md) — универсальная карта уровней и осей применения механизма.
+- [Mechanism Frontier Extension (MFE)](mechanism-frontier-extension.md) — продолжение графа через операторы расширения, проверка границ и кандидатов. Пример HEMP: от токена до метапрогнозирования. Обе методологии проектные, экспериментальная проверка ожидается.
