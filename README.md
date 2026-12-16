@@ -974,3 +974,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Professional Skill Composition (PSC)
 
 [Профессиональная композиция навыков — расширение SBRA v1.2](strength-based-role-allocation.md#расширение-v12--professional-skill-composition-psc--профессиональная-композиция-навыков) — декомпозиция профессии на способности, проверяемые навыки и опыт, разделение LLM1 и доказательного оператора памяти, выбор моделей по тестам. [Архитектура PUA](https://github.com/denis-linux/AGI/blob/main/PROFESSIONAL-UNIT-ARCHITECTURE.md). Проект.
+
+
+## Continuous Algorithm Evolution (CAE)
+[Непрерывная эволюция алгоритмов](continuous-algorithm-evolution.md) — сбор готовых алгоритмов, граф ограничений, прогнозирование недостающих способностей, генерация, изолированная проверка и рекурсивное улучшение механизма поиска. Проект, экспериментальная проверка ожидается.
