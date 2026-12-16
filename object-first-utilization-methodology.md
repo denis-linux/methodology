@@ -51,3 +51,6 @@ flowchart TD
 
 ## English
 Object-First Utilization starts with an existing resource or a person's voluntarily chosen capabilities rather than a predetermined task. Discover potential, expand capabilities, test combinations, match actual needs, compare total costs and alternative roles, then improve validated specializations. Maximum utilization is not maximum usefulness; doing nothing or retaining spare capacity may be optimal. Proposed, not independently validated.
+
+## Продолжение после обнаружения сильных сторон
+Передать карту способностей в [SBRA](strength-based-role-allocation.md) для назначения проверяемой роли, затем в [EPD](environment-driven-purpose-discovery.md) для поиска конкретных возможностей улучшения текущей среды с помощью этой роли. Проверка и развитие замыкают цикл; не назначать роль лишь ради загрузки объекта.
