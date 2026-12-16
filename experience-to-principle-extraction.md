@@ -56,3 +56,8 @@ episode_id, source_span, reported_facts, goals, constraints, existing_resources,
 
 ## Связи
 [EDM](experience-decoding-methodology.md), [LEPD](life-experience-pattern-discovery.md), [LED](life-experience-decoder/README.md), [EEA](experience-extraction-and-automation.md), [CBA](constraint-based-adaptation.md), [EBR](entry-barrier-removal.md), [PAP](prototype-to-accessible-product.md), [REDI](recursive-experience-driven-intelligence.md).
+
+## Уточнение — извлечение из переходов и смены уровня
+Статус: проект улучшения. [12 кандидатов и 3 композиции](https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json).
+
+Добавь к линзам матрицу state_before/action/state_after с изменением цели, доступных ресурсов, требований и статуса доказательства. Для каждого перехода выясни: что перестало быть необходимым; какие новые действия стали допустимы; изменилась ли роль объекта вместо его свойств; не возникла ли полезная возможность из отрицательного результата. Проходи уровни операция → компонент → система → полный процесс → способ исследования. Разделяй наблюдаемое изменение и причинную гипотезу, известное до действия и ретроспективное объяснение. Комбинируй только совместимые самостоятельные механизмы; проверяй композицию против каждого родителя и простого baseline. Пример: слабое ускорение одного движка породило гипотезу многомодельного исполнения; её нельзя считать результатом без concurrency теста. Проверка: независимые размеченные истории, сравнение анализа финала и полного trace по точности, полезности, дубликатам, стоимости и ручным действиям.
