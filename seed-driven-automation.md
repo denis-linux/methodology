@@ -22,3 +22,6 @@ Examples: expand a rough message while preserving intent; record observations, a
 6. Сохранить навык.
 
 Это сценарий применения, а не отчёт о выполненном эксперименте.
+
+## Discriminating demonstrations / Различающие демонстрации (candidate)
+When multiple policies fit a demonstration, select a safe input on which they disagree and request the smallest additional example that resolves material ambiguity. Compare with random example selection at equal human effort on unseen tasks. Preserve uncertainty when no safe test exists. / Если примеру соответствуют разные правила, запроси минимальный безопасный пример, различающий их. Проверяй перенос на новых задачах. Experimental validation pending. See https://github.com/denis-linux/research/blob/main/studies/agi-second-pass-mechanism-audit/README.md
