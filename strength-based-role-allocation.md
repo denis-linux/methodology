@@ -206,3 +206,6 @@ flowchart TD
 ## Responsibility conservation during simplification (candidate)
 Before eliminating or merging a role or implementation, inventory its required outputs, invariants and independence guarantees. Assign each surviving obligation an authorized owner; reject unowned obligations, but allow evidenced elimination of unnecessary functions. Separate role, physical executor and scheduler. Test with counterfactual removal and independent acceptance checks; compare total cost, not model count.
 [Qualitative evidence and tests](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md). Independent efficacy validation pending.
+
+## Уточнение: обратный поиск роли после отрицательного результата
+Сохранять исходный отрицательный вердикт с контрактом теста. Проверить, был ли активирован заявленный механизм; затем в пределах бюджета искать другие функции по уникальной способности, не по названию объекта. Для каждой роли фиксировать простейший baseline, обязательное качество и полную стоимость, включая эскалацию и ошибки. Если преимущество отсутствует, остановить поиск. Проверить на независимых объектах против обычной отбраковки; статус — кандидат, не измеренное улучшение. [Исследование](https://github.com/denis-linux/research/blob/main/studies/adaptive-model-role-discovery/README.md).
