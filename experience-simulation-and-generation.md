@@ -91,3 +91,7 @@ Mental simulation / episodic future thinking; model-based reinforcement learning
 
 ## English summary
 Generate hypothetical new experience trajectories from existing evidence-linked experience by varying conditions, composing skills and simulating state-action transitions. Extract candidate knowledge and test it independently. Keep imagined rollouts, simulator evidence and real observations separate. Retain verified transferable skills, update the world model on discrepancies and repeat within a budget.
+
+
+## Уточнение: симуляция вместо повторного чтения (гипотеза)
+Сравнивать повторение исходного корпуса, обычную аугментацию и генерацию траекторий при равном полном бюджете, включая извлечение модели. Раздельно измерять уникальные данные, обработанные токены, время до замороженного порога навыка и перенос на независимые реальные задачи. При обратном прогнозе сохранять множество допустимых предшественников, если переход необратим. Использовать независимый эталон меток, не считать симуляции новыми наблюдениями мира. [Ретроспектива и тесты](https://github.com/denis-linux/research/blob/main/studies/research-tool-trajectory-learning/README.md). Эксперимент не выполнен.
