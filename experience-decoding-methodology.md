@@ -27,3 +27,14 @@ These are proposed practical adaptations, not claims of original discovery or in
 5. Измерить задержку и throughput отдельно.
 
 Это сценарий применения, а не отчёт о выполненном эксперименте.
+
+
+## Evidence-level separation and inverse ambiguity / Разделение доказательств и неоднозначность реконструкции
+
+Refinement candidate, 2026-12-17. [Research audit](https://github.com/denis-linux/research/blob/main/studies/agi-methodology-evolution-2026-12-17/README.md).
+1. Record each episode's source type: original, summary, tool receipt, runtime log, reconstructed fixture, or inference. Explicitly mark inaccessible spans.
+2. Separate artifact persistence, executable behavior and transfer to independent tasks. A Git readback does not validate scientific claims; a reconstructed example does not prove a historical run.
+3. For before/after or narrative evidence retain multiple possible mechanisms. Select a minimal discriminating observation; replay candidates and test transfer. Do not equate plausibility with historical fact.
+4. Convert corrective feedback into a narrow acceptance test and run it against the affected deliverable and a different case. Record the negative result and avoid duplicating unchanged experience.
+5. Publish only authorized sanitized data, verify destination and index, preserve checkpoint and evidence gaps.
+Example: the reported 2/4→4/4 routing result was recomputed on the fixed synthetic fixture using equivalent JS; hardcoded negation fails on “not memory”. The original Python execution and generalization are not established. Independent validation of this methodology refinement pending. Compare against previous EDM on held-out audits for false claims, transfer, omissions and human effort.
