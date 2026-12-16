@@ -1062,3 +1062,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 [SDMR 2.2 — explicit drafting, source, execution and replication gates](./source-driven-methodology-refinement.md): 78/78 recommendation files were preliminary drafts, not 78 independent validations; [evidence and next tests](https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/README.md).
 
 - [Recursive Incremental Development](recursive-incremental-development.md) — наследование проверенных результатов и извлечение улучшений самого процесса.
+
+## Deep experience refinement
+- [SBRA — conditional superiority and residual capacity](strength-based-role-allocation.md): task-dependent cost surfaces, switching boundaries and residual resource verification; candidate refinement.
+- [EPE — transition and abstraction analysis](experience-to-principle-extraction.md): extract mechanisms from state transitions, changing roles and constraints, and compose with independent tests; candidate refinement.
