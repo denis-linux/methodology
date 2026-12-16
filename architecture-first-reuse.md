@@ -1,7 +1,7 @@
 # Architecture-First Reuse (AFR-A)
 
 **Author:** Denis Konovalov  
-**Version:** 2.0 — proposed, 16.12.2026
+**Version:** 3.0 — proposed, 16.12.2026
 
 ## English
 
@@ -117,3 +117,51 @@ NASA Systems Engineering Handbook, §4.0 [System Design Processes](https://www.n
 ## English — V2 execution contract
 
 Architecture first, research second, implementation last. Before writing production code for any product, specify the intended outcome, draft a functional architecture V0, describe blocks, inputs, outputs, interfaces, control/data flows and a complete execution trace. Treat this as a provisional hypothesis, not a frozen design. Give V0 to an AI research agent: search for complete functional equivalents first, then primary research and reusable components for uncovered functions. Record queries, source links, evidence, limitations and licenses; compare alternatives, revise to V1, reuse complete products where appropriate, integrate available parts and implement only justified gaps. Test against acceptance criteria; revise the architecture when evidence contradicts it. Time-box search and report unknowns; permit small validation prototypes. No claimed novelty or performance without evidence. The attention-only tool agent example above illustrates the workflow, not an experiment. Compare with direct implementation and V1 on equal tasks and budgets. Status: proposed, independent validation pending. Deriving architecture from characteristics is a separate future method.
+
+
+## V3 — развитие готовой системы до научной границы / Frontier-first reuse
+
+Статус: проект, 16.12.2026. Родители: AFR-A V2, [RUR](reuse-first-research.md), [RDI](research-driven-improvement.md), [BDO/RAO](bottleneck-driven-optimization.md), [NFR](scientific-novelty-methodology.md), [генератор методологий](methodology-generator.md). Оператор: углубление и соединение существующих методов, не отдельный смысловой дубликат.
+
+**Принцип: опиши, найди полностью готовое, воспроизведи, найди предел, найди готовое решение этого предела, улучши и повтори. Не создавай с нуля то, что уже реализовано.**
+
+Вход: цель, функциональная схема, критерии качества, ограничения оборудования, бюджет поиска и экспериментов. Выход: выбранная исходная реализация с версией, воспроизводимый baseline, карта подтверждённых ограничений, минимальный проверенный патч и следующий исследовательский вопрос.
+
+1. Опиши необходимое поведение всей системы и каждого блока, не проектируя преждевременно внутреннюю реализацию.
+2. Найди целые готовые системы по функциональным признакам, альтернативным названиям, научным статьям, диссертациям, репозиториям и последующим работам. Ищи не только самый свежий текст, но наиболее развитую воспроизводимую реализацию.
+3. Проверь первоисточники, код, лицензии, зависимости, тесты, инструкции запуска, аппаратные требования. Различай заявленное, реализованное и независимо воспроизведённое. Составь матрицу покрытия требований и ранжируй кандидатов по пригодности, а не только дате или популярности.
+4. Возьми наиболее подходящую целую систему, зафиксируй upstream URL, commit/tag и окружение. Запусти оригинальные тесты и воспроизведи опубликованный эксперимент. Не переписывай её для удобства до baseline. Если запуск заблокирован, зафиксируй причину и попробуй следующий кандидат.
+5. Постепенно увеличивай нагрузку, измеряй полезный throughput, задержки, качество, ресурсы и ошибки. Найди причинное ограничение по BDO/RAO. Максимум опубликованного эксперимента не равен техническому пределу; технический предел конкретной конфигурации не равен научной границе.
+6. Для конкретного ограничения снова ищи готовое: последующие статьи, цитирующие работы, новые версии, патчи, альтернативные алгоритмы и решения из смежных областей. Проследи цепочку «ограничение → последующая работа → новое ограничение». Запиши дату поиска, запросы, ссылки, условия и неизвестное.
+7. Сначала примени готовый патч, алгоритм или модуль; проверь совместимость и лицензии. Только если в пределах бюджета поиска не найдено подходящего решения, предложи минимальное собственное изменение. Не объявляй отсутствие найденного решения доказательством новизны.
+8. Сравни исходную и изменённую версии при одинаковом workload, ресурсах и качестве, с повторениями и оценкой разброса. При регрессии откати. Сохрани код, конфигурации, логи, отрицательные результаты и ограничения. Отдельно проверяй научную новизну относительно сильнейших аналогов.
+9. Возьми лучшую проверенную версию как новый baseline, повторяй шаги 5–8 до цели, исчерпания бюджета или отсутствия значимого прогресса. При появлении более подходящей готовой системы пересмотри выбор baseline.
+
+```mermaid
+flowchart TD
+ A[Описание цели и архитектуры] --> B[Поиск целой готовой системы]
+ B --> C[Проверка кода и воспроизведение]
+ C --> D[Измерение предела]
+ D --> E[Поиск готового решения ограничения]
+ E --> F{Подходящее решение найдено?}
+ F -->|Да| G[Адаптация готового]
+ F -->|Нет| H[Минимальное собственное изменение]
+ G --> I[Сравнительный эксперимент]
+ H --> I
+ I --> J{Улучшение подтверждено?}
+ J -->|Нет| E
+ J -->|Да| K[Сохранение новой версии]
+ K --> D
+```
+
+### Пример AGI (иллюстративный, не выполненный эксперимент)
+Цель — горизонтальное масштабирование автономных LLM-юнитов с личной памятью и ограниченными расходами координации. Кандидаты для проверки: [Symphony](https://github.com/GradientHQ/Symphony), [AgentNet](https://github.com/zoe-yyx/AgentNet), [Proxifield](https://arxiv.org/abs/2609.20889). Не считать их полными эквивалентами без проверки исходников и запуска. Выбрать готовый baseline, измерить предел маршрутизации и выполнения задач; искать готовые способы распределённого поиска, балансировки и локализации трафика только для подтверждённого ограничения. Метрики: максимальное устойчивое число узлов при фиксированном SLA, завершённые исходные задачи/с, качество, сообщения/задачу, токены/задачу, энергия. Миллион узлов — цель, не доказанный результат.
+
+### Проверка и контрпример
+Сравнить V3 с разработкой с нуля и AFR-A V2 по времени до воспроизводимого baseline, объёму нового кода, качеству, стоимости поиска, числу подтверждённых улучшений. Если готовый проект несовместим с требованиями безопасности, лицензией или аппаратурой, не использовать его принудительно; выбрать другой baseline либо реализовать обоснованный пробел. Научная новизна требует отдельного обзора и доказательств. Эффективность V3 пока не измерена.
+
+### Инструкция ИИ
+> Сначала опиши систему. Найди полностью готовую реализацию, проверь код и запусти её без переписывания. Найди измеримый предел и его причину. Для этого предела снова найди готовое решение и более поздние исследования. Адаптируй готовое; создавай только подтверждённо недостающее. Сравни с исходной версией, сохрани доказательства и повтори. Не останавливайся на списке ссылок, если доступно воспроизведение; не выдумывай запуск, результаты или новизну. При блокере дай точную причину и воспроизводимый следующий шаг.
+
+### English — V3
+Describe the target system, search for complete existing implementations before coding, verify source and license, pin and reproduce the strongest suitable baseline. Measure its actual bottleneck, trace subsequent research and ready-made fixes, reuse them first, and implement only justified remaining gaps. Compare under equal resource and quality constraints, retain evidence, roll back regressions and repeat. Distinguish published experimental scale, measured technical limits and the research frontier. No claim of novelty follows from an unsuccessful search. Proposed extension; empirical validation pending.
