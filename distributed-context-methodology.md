@@ -54,3 +54,7 @@ Logical context capacity grows with shard count, but a single model's active con
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
 [Каноническая спецификация FNA/1](https://github.com/denis-linux/AGI/blob/main/FUNCTIONAL-NEUROPROCESSOR-ARCHITECTURE.md). Нейропроцессор сохраняет функцию и базовые навыки; изменяется доступный опыт, не веса. LLM2 управляет памятью: KEEP/EVICT/LOAD, выбор источников, детализация, поиск пробелов. Контроллер проверяет права, оригиналы, закреплённые факты и бюджет. EVICT исключает из prompt, не удаляет архив. Недостаток знаний — запрос памяти; недостаток способности — другой специалист в пределах разрешений. Простой поиск и проверенный скрипт сохраняют программный fast path. Проект, не реализованный runtime.
+
+
+## Fixed function and replacement safety — candidate refinement
+Separate the permanent function contract, task goal and pinned evidence from replaceable experience. The context manager proposes KEEP/EVICT/LOAD, the controller validates source IDs, ACL, versions, pins and actual formatted token count before reconstructing the prompt. Eviction does not delete the archive. Classify missing knowledge versus missing capability before dispatch; use deterministic fast path when sufficient. Compare append-only, direct retrieval and managed swapping at equal budgets; test loss of pins, overflow, conflicts and unauthorized references. [Research evidence](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md). Unvalidated.
