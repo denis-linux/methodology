@@ -1,5 +1,5 @@
 # Passive Outcome Methodology (POM)
-Author: Denis Konovalov | Version 0.1 | Draft hypothesis
+Author: Denis Konovalov | Version 0.2 | Draft hypothesis
 
 Every activity produces an intended (active) outcome and incidental (passive) outcomes. The latter may accumulate and eventually outweigh the intended outcome.
 
@@ -31,7 +31,7 @@ Choose activities not only by what they produce, but also by how they change the
 ---
 
 # Методология пассивного результата (POM)
-Автор: Денис Коновалов | Версия 0.1 | Черновик гипотезы
+Автор: Денис Коновалов | Версия 0.2 | Черновик гипотезы
 
 Любая деятельность может иметь целевой (активный) результат и сопутствующие (пассивные) последствия. Последние могут накапливаться и со временем оказаться значимее основной цели.
 
@@ -62,3 +62,13 @@ flowchart TD
 Выбирай деятельность не только по тому, что она производит, но и по тому, кем она делает тебя в процессе производства.
 
 Развитие себя не гарантирует роста дохода. Методология пока не проверена экспериментально; критерии оценки и способы измерения будут уточняться в следующих версиях.
+
+## v0.2 — State-transition extension / Расширение: переход состояния
+Treat each action as both a deliverable and a transition of the executor's state. Record direct output separately from changes in capabilities, health, time, assets, liabilities and external effects. Compare feasible trajectories over a fixed horizon, not just immediate output. Preserve hard safety, quality and consent constraints; use Pareto comparison rather than invented weights. Avoid double-counting future savings and asset value. Include rest and maintenance as legitimate alternatives. Use ALG-0046 and MCIM rather than a duplicate algorithm.
+
+Алгоритм: (1) зафиксировать обязательный результат и ограничения; (2) описать исходное состояние исполнителя; (3) найти альтернативы, включая совмещение совместимых целей и готовые функциональные аналоги; (4) оценить прямой результат и переход состояния, включая скрытый износ и восстановление; (5) сравнить траектории на одинаковом горизонте, не суммируя несопоставимые единицы; (6) провести ограниченный эксперимент и измерить перенос навыка на новые задачи; (7) сохранить проверенный механизм или отрицательный результат. При неизвестных последствиях указать диапазон или UNKNOWN. Не считать саморазвитие гарантией дохода и не требовать продуктивности от отдыха.
+
+Пример: сравнить решение задач ИИ с вариантом, где проверенные алгоритмы дополнительно сохраняются и используются на новых задачах. Учитывать стоимость извлечения, проверки, хранения и поиска. Контрпример: дорогая библиотека неиспользуемых навыков или ухудшение качества ради обучения. Проверка: равные бюджеты, одинаковый обязательный результат, независимые новые задачи, накопленная стоимость, регрессии, контроль без сохранения. Эффективность не измерена.
+
+Research: https://github.com/denis-linux/research/blob/main/studies/activity-state-transition/README.md
+Canonical algorithm: https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0046.json
