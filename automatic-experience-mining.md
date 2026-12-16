@@ -41,3 +41,6 @@ Import authorized ChatGPT exports, process each conversation, reconstruct task e
 
 ## Related
 [EDM-2](experience-definition-methodology.md), [EEA](experience-extraction-and-automation.md), [REDI](recursive-experience-driven-intelligence.md), [SEE](scientific-experience-extractor.md).
+
+## Контроль накладных расходов самоанализа
+Различать исходные задачи, аудит и восстановление после ошибок самого аудита; сохранять связь с родительским эпизодом. Сравнивать политики извлечения опыта на фиксированном внешнем наборе задач, включая затраты на повторный анализ, конфликты и проверку. Не считать число новых правил метрикой интеллекта. При отсутствии нового полезного изменения возвращать no-change; обязательный контроль сохранять. Каноническое правило: [ALG-0077](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0077.json). [Наблюдения и план проверки](https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/automation-control-boundary.md). Эффективность не измерена.
