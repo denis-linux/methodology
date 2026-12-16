@@ -888,3 +888,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [Research Engine](recommendations/projects/research-engine.md) — Автономное исследование.
 - [Scientific Novelty Finder](recommendations/projects/scientific-novelty-finder.md) — Поиск научной новизны.
 - [Universal Forecaster](recommendations/projects/universal-forecaster.md) — Прогнозирование событий.
+
+
+## Experience Simulation and Generation (ESG)
+[Проживание и генерация опыта](experience-simulation-and-generation.md) — преобразует накопленный опыт в новые гипотетические сценарии через вариацию, композицию, перенос и пошаговую симуляцию; извлекает кандидаты навыков, проверяет их и разделяет смоделированный и подтверждённый опыт. Примеры человека, Linux-агента и исследователя. Дополняет EFI, HEMP, LSM, EDR и SDIA. Проект, экспериментальная проверка ожидается.
