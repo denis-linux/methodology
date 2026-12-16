@@ -1009,3 +1009,5 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [Извлечение алгоритмов через изменения (DAE)](differential-algorithm-extraction.md)
 
 - [Междисциплинарная добыча алгоритмов (CAME)](cross-disciplinary-algorithm-mining.md)
+
+- [Превращение невозможного в возможное (I2P)](impossibility-to-possibility.md)
