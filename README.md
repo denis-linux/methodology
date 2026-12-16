@@ -662,3 +662,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 - [Strength-First Adaptive Delegation (SFAD)](./strength-based-role-allocation.md) — расширение SBRA v1.1: когда делегировать, как развивать объект и делегатор, как рекурсивно устранять лишние операции у всех исполнителей.
+
+
+- [Environment-Driven Purpose Discovery (EPD)](./environment-driven-purpose-discovery.md) — поиск полезной задачи на пересечении текущих условий, сильных сторон и реальных потребностей системы.
