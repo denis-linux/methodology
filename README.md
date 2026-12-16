@@ -1037,3 +1037,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [Универсальное обнаружение закономерностей (UPD)](universal-pattern-discovery.md)
 
 - [Масштабируемое усвоение опыта (OEL)](out-of-core-experience-learning.md)
+
+
+[Universal Experience Evolution](universal-experience-evolution.md)
