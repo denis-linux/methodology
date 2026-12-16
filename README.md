@@ -659,3 +659,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Object-First Utilization (OFU)
 [Максимально полезное применение имеющихся возможностей](object-first-utilization-methodology.md) — потенциал, усиление, синергия, поиск потребностей, оптимальное использование и развитие роли. Объединяет CAP/TRM/FMD/SBRA/MCIM/SDIA, примеры человека и MacBook M5. Проектная методология.
+
+
+- [Strength-First Adaptive Delegation (SFAD)](./strength-based-role-allocation.md) — расширение SBRA v1.1: когда делегировать, как развивать объект и делегатор, как рекурсивно устранять лишние операции у всех исполнителей.
