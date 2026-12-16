@@ -688,3 +688,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Goal–Control–Execution Separation (GCES)
 [Разделение постановки целей, управления и исполнения](goal-control-execution-separation.md) — goal owner → controller → executors → independent verification; контракты ролей, рекурсивное делегирование, эскалация, пример Linux-агента и метрики. Дополняет GEM, SBRA/SFAD, MAM и ATR. Проект, экспериментальная проверка ожидается.
+
+
+## Goal Owner and Controller Optimization (GOCO)
+[Оптимизация постановщика целей и управляющего](goal-owner-controller-optimization/README.md) — восемь модулей: обнаружение и оптимизация целей, оптимизация управляющего, рекурсивное делегирование, управление по исключениям, минимизация участия человека, поиск возможностей и автономная эволюция. GCES → GOCO → GEM/SBRA → SDIA. Проект; реализация и экспериментальная проверка ожидаются.
