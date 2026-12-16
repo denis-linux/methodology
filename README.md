@@ -1057,3 +1057,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 **EDM refinement — [Evidence-level separation and inverse ambiguity](experience-decoding-methodology.md):** distinguish persistence, execution and transfer; track missing source spans and test competing reconstructions. Candidate refinement from the AGI research audit; independent validation pending.
+
+
+[SDMR 2.2 — explicit drafting, source, execution and replication gates](./source-driven-methodology-refinement.md): 78/78 recommendation files were preliminary drafts, not 78 independent validations; [evidence and next tests](https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/README.md).

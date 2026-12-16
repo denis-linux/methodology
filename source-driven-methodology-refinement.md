@@ -1,6 +1,6 @@
 # Source-Driven Methodology Refinement (SDMR) / Доработка методологий на основе первоисточников
 Author / Автор: Denis Konovalov
-Version: 2.1
+Version: 2.2 (candidate; independent validation pending)
 
 ## Purpose / Цель
 Turn each short recommendation into a concise, actionable, evidence-grounded methodology. Preserve the original purpose and file path. / Превратить каждую короткую рекомендацию в тезисную, применимую методологию с опорой на первоисточники. Сохранить исходную цель и путь файла.
@@ -145,3 +145,21 @@ This example is illustrative, not an actual OCR benchmark. / Пример усл
 ### Acceptance gates / Приёмка
 Human test: a reader unfamiliar with the library can identify purpose, next action and result without decoding acronyms or metaphors. AI test: independent executor receives only method, declared tools and unseen task; count ambiguous steps, clarification requests, tool errors, success, tokens, latency and peak memory where measurable. Compare v2.0 and v2.1 on identical tasks/model/tools and budget; retain quality as a hard constraint. No numerical improvement claimed before measurement. / Проверить понимание человеком и независимое исполнение ИИ; сравнить версии по корректности, вопросам, токенам, задержке и памяти при одинаковых условиях. Экономия не измерена.
 Scope: update SDMR and README only; eight audited files unchanged until next iteration. / В этой итерации изменяются только SDMR и README; восемь файлов пока не переписываются.
+
+
+## SDMR 2.2 — quality-stage gate after mass refinement / Контроль стадий качества после массовой доработки
+
+Status: protocol candidate prompted by a 78-file preliminary drafting retrospective; no independent quality benchmark yet. / Статус: кандидат улучшения; сравнительное экспериментальное подтверждение отсутствует.
+
+1. **Freeze the authoritative file manifest and revision** before starting batches. Reconcile all expected paths against the target-branch tree; do not infer corpus coverage from a partial index. Record inspected file/source ranges and inaccessible sections. / Зафиксировать полный список файлов, коммит и фактическое покрытие.
+2. **Track separate gates per file:** D=draft saved with original purpose, S=subject-specific primary sources actually inspected with source-to-claim locators, X=independent instruction execution on unseen task, R=replicated transferable result. For proposed software projects track I=actual runnable implementation separately. A published generic procedure is **D only**, even with references or worked examples. / Публикация текста не равна проверке первоисточников, выполнению или внедрению.
+3. **Maintain a revision-scoped evidence ledger** with path, commit/blob, source IDs/sections, actual inspected range, claim status, synthetic versus measured examples, unanswered questions, changed steps and pending gate. Link existing canonical work; never paste unrelated citations as a substitute for review. / Реестр доказательств со статусами и версиями, без фиктивной научной проверки.
+4. **Gate promotion:** D→S only after direct subject-specific source check; S→X only after independently runnable held-out tests; X→R only after reproducible independent replication. Failed and partial tests stay in the ledger. / Продвижение статуса только после соответствующего доказательства.
+5. **Treat human-first quality as an experiment:** compare basic rewrite, SDMR 2.1 and new candidate on frozen novel tasks, equal model/tools/budget, novice comprehension and correct machine execution; measure actual human interventions, quality, tokens, latency, failures, not document count. / Проверять качество для человека и ИИ сравнением, а не длиной документа.
+6. **Minimize repeated human coordination:** use ALG-0077 and ALG-0070 for authorized retrieval, incremental writes, checkpoint and exact readback; return verified-no-change when no semantic delta exists. On a shared index update, reconcile the entire directory set and preserve other workstreams. / Избегать повторных запросов и потери чужих задач.
+7. **Stop honestly:** mark unfinished S/X/R/I gates, prioritize a single ready experiment, and save a resumable state. Never equate 78/78 drafted with 78 scientifically validated, nor a project README with working software. / Явно отмечать незавершённые проверки.
+
+### Observed case / Наблюдавшийся случай
+A recommendation catalog of 63 methodologies and 15 projects was processed through ten bounded batches. The trace includes successful GitHub writes and readbacks for late batches, while earlier ones are partly known through compressed context. The new sections give human explanations, steps, synthetic examples, AI contracts and acceptance tests. No 78-item primary-source audit or independent executor benchmark was reported. Therefore the only safe aggregate label is **78/78 preliminarily drafted, S/X/R/I not established**. The hypothesis that separate prose and executable contracts save inference work is untested.
+
+[Sanitized research record](https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/README.md) · [Verification algorithm ALG-0070](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0070.json). Previous SDMR history remains preserved above.
