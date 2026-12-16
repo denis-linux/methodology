@@ -929,3 +929,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Самостоятельный выбор формата обучения
 
 - [Self-Directed Learning Format (SDLF) — самостоятельный выбор формата обучения](self-directed-learning-format.md)
+
+
+## Tool-Aware Planning (TAP)
+[Планирование на основе реестра инструментов](tool-aware-planning.md) — описание доступных данных и точных операций, карта поиска, граф исполнимых шагов, проверка схем и прав, отдельный исполнитель, резервные маршруты. Включает пример MCP Confluence/Jira/GitHub/Zabbix/SSH, YAML-карточку, JSON-план и промпт. Проект, реализация и экспериментальная проверка ожидаются.
