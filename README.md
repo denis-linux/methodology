@@ -727,3 +727,11 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Fundamental Mechanism Substitution (FMS)
 [Поиск научной новизны подстановкой фундаментальных механизмов](fundamental-mechanism-substitution.md) — фиксируем объект, заменяем механизм, строим матрицу механизм × объект, проверяем совместимость и известные аналоги, затем экспериментально исследуем кандидатов. Дополняет FMD, MPU, MFE и HEMP. Проект, проверка ожидается.
+
+
+## Fundamental Mechanism Library (FML)
+- [FML — библиотека фундаментальных механизмов](fundamental-mechanism-library/README.md) — 66 типизированных исследовательских операторов для систематической подстановки, переноса и композиции.
+- [Машиночитаемый каталог](fundamental-mechanism-library/catalog.json) — идентификаторы, типы, эффекты, предусловия и метрики.
+- [Каталог для человека](fundamental-mechanism-library/catalog.md) — краткие описания всех операторов по семействам.
+- [Mechanism Library Application Protocol (MLAP)](fundamental-mechanism-library/application-protocol.md) — пошаговая проверка совместимости, генерация гипотез, поиск аналогов и экспериментальная проверка.
+- [Учебная матрица](fundamental-mechanism-library/example-matrix.md) — применение операторов к слову, алгоритму и опыту. Проектная библиотека; движок и экспериментальная проверка ожидаются.
