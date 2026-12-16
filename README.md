@@ -1043,3 +1043,9 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 
 - [RAO — Recursive Architecture Optimization / Рекурсивная оптимизация архитектуры](./bottleneck-driven-optimization.md#rao--recursive-architecture-optimization--рекурсивная-оптимизация-архитектуры) — расширение BDO: прогрессивная нагрузка, причинная диагностика, автоматический поиск альтернативных архитектур при равных ресурсах, проверка, откат и накопление опыта. Проект, экспериментальная проверка ожидается.
+
+## FNA research feedback — 2026-12-17
+- [RAM-A](reality-to-architecture-methodology.md): feedback-driven representation ladder.
+- [DCM](distributed-context-methodology.md): protected function-preserving context swap.
+- [EEA](experience-extraction-and-automation.md): evidence coverage, negative feedback and resumable publication.
+[Research audit](https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md). Candidate refinements, not independently validated.
