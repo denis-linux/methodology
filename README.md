@@ -668,3 +668,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## Единый цикл: способности → роль → улучшение среды
 [OFU](object-first-utilization-methodology.md) → [SBRA](strength-based-role-allocation.md) → [EPD v0.2](environment-driven-purpose-discovery.md) → [GEM](goal-to-execution-methodology.md) → [SFAD](strength-based-role-allocation.md) → [SDIA](self-developing-intelligence-architecture/README.md) / [LDL](life-driven-learning-methodology.md). Сначала раскрыть сильные стороны объекта, назначить роль, найти реальные задачи улучшения текущей среды, реализовать проверяемый пилот, оптимизировать и делегировать, сохранить опыт и повторно оценить способности. Пример: системный архитектор на ферме мобильных устройств. Проектная методология, эксперименты не проведены.
+
+
+## Strength-Driven Work Automation (SDWA)
+[Единая директория методологий: автоматизация работы на основе сильных сторон](strength-driven-work-automation/README.md) — цель: меньше обязательного труда при сохранении согласованного результата. OFU → SBRA → EPD → GEM → SFAD/MAM → SDIA/LDL. Полный алгоритм, пример мобильной фермы и инструкции для ИИ. Проект, практическая проверка ожидается.
