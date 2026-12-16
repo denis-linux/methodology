@@ -24,6 +24,16 @@
 When Denis requests a new methodology, or a methodology is produced within an authorized methodology-creation workflow, immediately save it as a Markdown file in this repository, update the README index, publish to GitHub and verify the actual contents on the target branch (main by default). No repeated confirmation is needed for routine publication. A chat-only draft does not complete the task. Preserve useful unvalidated ideas with an explicit draft/hypothesis status; do not claim empirical validation. For revisions or semantic duplicates, update the existing file and preserve Git history. Return a verified direct link. If publication fails, preserve the complete text through an available fallback and report the failure truthfully. Explicit no-publication instructions, access restrictions, confidentiality and safety take precedence. Do not modify unrelated repositories or delete existing material.
 
 
+### Обязательные правила индексации и проверки полноты / Mandatory indexing and completeness rules
+
+- Каждая новая методология и каждый самостоятельный модуль составной архитектуры должны иметь отдельную запись в **главном README.md репозитория**, даже если они уже перечислены во вложенном README.
+- Формат записи: понятное название (русское и/или английское, сокращение при наличии), прямая относительная ссылка на файл и краткое понятное описание в 1–2 предложениях: что делает методология, какую задачу решает и какой результат даёт. Одного названия, аббревиатуры или общей ссылки на директорию недостаточно.
+- При согласованном развитии идеи сразу разрабатывай и сохраняй все сформулированные самостоятельные методологии, обновляй главный индекс в рамках текущей задачи, не ожидая повторной просьбы. Не выдавай ещё не разработанные предложения за готовые методологии.
+- Перед завершением составь перечень всех созданных и обновлённых методологий текущей задачи, повторно прочитай их и главный README из целевой ветки, проверь существование каждого файла, соответствие ссылок, понятность описаний и отсутствие пропущенных модулей. При обнаружении пропуска исправь его и повтори проверку.
+- В итоговом ответе сообщи число проверенных файлов, дай прямые ссылки и явно укажи любые неподтверждённые операции. Не утверждай, что проверен весь исторический архив, если проверялись только текущие изменения.
+
+Every new methodology and standalone module must have its own entry in the **root README.md**, even if indexed in a nested README. Include a clear title, direct relative file link, and a concise plain-language description of purpose and outcome. A directory link alone is insufficient. Develop and publish agreed methods in the current task; do not wait for repeated reminders. Before completion, re-read each affected file and the root README from the target branch, verify all individual entries and links, repair omissions, and report verified scope and direct links. Distinguish proposals from implemented or validated work.
+
 A collection of practical research and engineering methodologies by Denis Konovalov. These principles reflect lessons learned through a year of hands-on engineering and research.
 
 ## Self-Developing Intelligence Architecture (SDIA) — Архитектура саморазвивающегося интеллекта
