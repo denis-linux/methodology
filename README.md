@@ -723,3 +723,7 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 ## Mechanism exploration: MPU + MFE
 - [Mechanism Potential Unfolding (MPU)](mechanism-potential-unfolding.md) — универсальная карта уровней и осей применения механизма.
 - [Mechanism Frontier Extension (MFE)](mechanism-frontier-extension.md) — продолжение графа через операторы расширения, проверка границ и кандидатов. Пример HEMP: от токена до метапрогнозирования. Обе методологии проектные, экспериментальная проверка ожидается.
+
+
+## Fundamental Mechanism Substitution (FMS)
+[Поиск научной новизны подстановкой фундаментальных механизмов](fundamental-mechanism-substitution.md) — фиксируем объект, заменяем механизм, строим матрицу механизм × объект, проверяем совместимость и известные аналоги, затем экспериментально исследуем кандидатов. Дополняет FMD, MPU, MFE и HEMP. Проект, проверка ожидается.
