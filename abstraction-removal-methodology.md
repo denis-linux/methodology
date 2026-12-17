@@ -48,3 +48,7 @@ ARM converts external documented experience into verified procedural experience;
 
 ## Evaluation
 Compare direct implementation, reading-only, and ARM on matched unfamiliar tasks. Measure time to correct result, transfer to a changed requirement, defects, documentation accuracy and cost of exploration. No novelty or universal performance advantage established.
+
+
+## Bidirectional abstraction ladder / Лестница абстракций и эффекта (17.12.2026)
+Вход: объект, контекст, пользовательская цель. Исследуй три оси: декомпозиция реализации (фильм → изображение/звук → сигналы и операции), процесс получения (сценарий → производство → проверка), функциональный эффект (восприятие → эмоции/понимание/эстетика/информация → ценность для конкретной аудитории). Для каждого уровня фиксируй инварианты, альтернативные реализации, причинные гипотезы и измерения. Поднимись от технического средства к эффекту, затем вернись вниз к минимальному способу его получить. Не утверждай, что фильм сводится к одной эмоции или что все люди предпочитают одно и то же; эффект зависит от контекста и аудитории. Контрпример: документальный фильм может быть ценен точностью информации без сильного эмоционального отклика. Проверка: сравнить альтернативы по целевому эффекту, стоимости и сохранению требований. EN: Traverse implementation, production and effect axes; re-implement the desired function at the cheapest sufficient level. Hypothesis.
