@@ -1,5 +1,8 @@
 # Methodology
 
+## AFOS / RCO / TTA — 17.12.2026
+**ДЕЛЕГИРУЙ САМ ПОИСК ОПТИМИЗАЦИЙ. НАЧИНАЙ С КОНЕЧНОЙ ФУНКЦИИ И КАРТЫ АРХИТЕКТУРЫ.** [Architecture-First Optimization Search / Result-first Cross-layer Optimization](bottleneck-driven-optimization.md): исследуй независимые узлы и соседние уровни, ищи готовые алгоритмы, сравнивай сквозные результаты, проверяй и повторяй. [Thesis Trajectory Automation](scientific-novelty-methodology.md): извлекай документированные переходы между исследованиями и автоматизируй повторяемые действия. [Maximum Automation](maximum-automation-methodology.md). Гипотезы; эффективность не измерена.
+
 ## Minimal Scientific Contribution (MSC) — 17.12.2026
 [От синтеза исследований к минимальному научному вкладу](scientific-novelty-methodology.md): атрибутированный корпус, готовый baseline, открытый вопрос, минимальное изменение, независимая проверка и собственное знание. [Композиция механизмов](novelty-algorithm.md), [вкус как селектор](emotion-driven-discovery.md). Не считать косметическое изменение или плагиат научным вкладом. Гипотеза, не измерено.
 
