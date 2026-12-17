@@ -1,6 +1,10 @@
 # Methodology
 
 
+## ICF-C/1 — прогнозирование через цепочку намерений (17.12.2026)
+[Полная методология](reverse-causal-forecasting.md): потребность/желание/намерение/цель/идея ↔ методология/архитектура/алгоритм/инструменты/действия/результат. Обратное распознавание целей, прямое прогнозирование альтернативных планов, проверка новыми наблюдениями. [RTI](reverse-technology-intelligence.md), [RID](fundamental-goal-selection.md), [BER](bidirectional-evolution-reconstruction.md). Научные аналоги: inverse planning, goal recognition, means-end chains. Не обещать точное будущее; гипотеза, не измерено.
+
+
 ## READ FIRST — ICF/1 и PCG/1 (17.12.2026)
 **СНАЧАЛА ЗАФИКСИРУЙ СУТЬ ИДЕИ. НЕ ЗАКАНЧИВАЙ НА ОБСУЖДЕНИИ, ЕСЛИ НУЖНО СОХРАНИТЬ ОПЫТ.** [Idea Capture First](seed-driven-automation.md), [Persistence Completion Gate](methodology-generator.md), [база ошибок](mistakes/2026-12-17-rnd.md). Сохранять согласованные изменения в канонических местах, проверять повторным чтением, сообщать ограничения.
 
