@@ -230,3 +230,7 @@ while not stop_requested() and budget_remaining(state):
 5. Проверить запись повторным чтением, не выдавать гипотезу за результат. Если доступ отсутствует — прямо указать ограничение.
 6. Метрика: доля релевантных задач с извлечением прежнего опыта до генерации, избегнутая повторная работа, качество результата и стоимость поиска. Не применять поиск к простым нерелевантным вопросам без пользы.
 EN: Retrieve and apply the existing knowledge before relevant new tasks, cite the matching method, extend canonical records without duplication and verify saved changes. This is a workflow policy, not an already deployed autonomous controller.
+
+
+## MPG/1 — обязательный предварительный поиск собственных ошибок
+Перед релевантным проектированием, исследованием, генерацией или выбором методологии открыть [mistakes/README.md](mistakes/README.md), извлечь применимые ошибки и превратить их исправления в предупредительные проверки. Выполнять до выбора и реализации маршрута, совместно с Experience retrieval gate. При новом опыте записывать тематические датированные карточки по установленному шаблону и проверять запись. Не заявлять, что прошлое исправление эффективно без теста. EN: retrieve relevant prior mistakes before generating plans; apply the prevention checks and record new evidence-backed mistakes.
