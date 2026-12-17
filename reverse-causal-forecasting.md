@@ -176,3 +176,7 @@ flowchart TD
  N --> H
 ```
 EN: Infer competing needs, intentions and goals from observed actions and artifact functions; simulate feasible plans, predict conditional next actions, freeze forecasts, update from independent observations and evaluate calibration. More informative evidence can help, but no guarantee of monotonic accuracy or mind reading.
+
+
+## TOF/1 — прогноз от инструмента как известной промежуточной точки
+Если известен инструмент, а цель ещё не задана, использовать [Tool-to-Outcome Forecasting](object-first-utilization-methodology.md). Прямой проход строит достижимые эффекты и технологии, обратный — кандидаты потребностей и намерений, встречный — проверяет достаточность и альтернативы. Граф предпосылок и доказательства обязательны. Не путать прогноз возможностей с гарантированным будущим.
