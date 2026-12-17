@@ -1,5 +1,8 @@
 # Methodology
 
+## IFMS — кратчайший поиск исследовательской идеи (17.12.2026)
+**СНАЧАЛА НАЙДИ ОТКРЫТЫЙ ВОПРОС, А НЕ ПРОЕКТИРУЙ ТЕХНОЛОГИЮ.** [IFMS / Research Frontier Discovery](research-frontier-discovery.md): намерение → готовые исследования → ограничения → проверка продолжений → минимальный вклад → один приоритетный кандидат с источниками, baseline и тестом. [NFR](novelty-first-research.md), [GEM](goal-to-execution-methodology.md). Гипотеза, не гарантия новизны или степени.
+
 
 ## Межуровневый перенос и обратный поиск методов — 17.12.2026
 **ЕСЛИ НЕ НАХОДИШЬ РЕШЕНИЕ НА ТЕКУЩЕМ УРОВНЕ — СМЕНИ УРОВЕНЬ ИЛИ ОБЛАСТЬ. ЕСЛИ НАШЁЛ МЕХАНИЗМ — НАЙДИ ЕГО ИЗВЕСТНОЕ НАЗВАНИЕ И СЕМЕЙСТВО МЕТОДОВ.** [CDO](cross-domain-optimization.md), [MPU](mechanism-potential-unfolding.md), [RAF](real-world-analogy-first.md), [RCO/AFOS](bottleneck-driven-optimization.md). Ближайшие аналоги: TRIZ Nine Windows, Structure-Mapping, Design-by-Analogy, functional decomposition/task parallelism. Перенос проверяется экспериментом; существование любого решения не гарантируется.
