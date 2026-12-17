@@ -1,5 +1,9 @@
 # Methodology
 
+
+## Final Intention First — Сразу объясни конечное намерение (17.12.2026)
+**СРАЗУ ГОВОРИ, ЧТО ХОЧЕШЬ ПОЛУЧИТЬ В КОНЕЧНОМ ИТОГЕ, А НЕ РАСПИСЫВАЙ ВСЕ ШАГИ.** ИИ извлекает опыт, ищет готовое, выбирает инструменты, восстанавливает путь и проверяет результат в пределах полномочий. Каноническая инструкция: [GEM / Final Intention First](goal-to-execution-methodology.md), [GFM](goal-first-methodology.md). Гипотеза эффективности, не измерено.
+
 ## Cinematic Research Previsualization — 17.12.2026
 - [CRP — научное исследование как кинопроизводство](scientific-novelty-methodology.md): сценарий, альтернативные исходы, раскадровка, дешёвые симуляции, пилот, заморозка протокола и независимая проверка.
 - [PS — перенос производственной логики](perspective-shift.md), [ARM — лестница абстракций и эффекта](abstraction-removal-methodology.md), [BGP — адаптивная раскадровка](bidirectional-goal-planning.md). Алгоритмы: [ALG-0036](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0036.json), [ALG-0043](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0043.json), [ALG-0005](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0005.json), [ALG-0018](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотезы, не проверены экспериментально. EN: cinematic preproduction transfer, adaptive storyboard granularity and implementation-to-effect abstraction; never predetermine findings.
