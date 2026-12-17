@@ -165,3 +165,9 @@ flowchart LR
 
 ### English summary
 Experience Replay Learning extends PRL: retrieve real engineering histories, reconstruct evidence-tagged transitions, compile reproducible labs, predict parameter interventions before revealing solutions, measure outcomes, revise causal models, fade scaffolding, and independently test transfer. Parameter cards must expose mechanism, controls, trade-offs, uncertainty, boundary conditions and counterexamples. The specification is unvalidated.
+
+
+## v2.1 — Demonstration-first learning / Сначала покажи путь
+17.12.2026. Личное наблюдение автора, эффективность ещё не измерена. Автору легче понять систему через наблюдение за последовательностью реальных действий специалиста, чем через предварительное абстрактное объяснение. Сначала покажи исходное состояние, действие, результат и причину выбора следующего действия. Затем предложи повторение, изменение одного параметра и самостоятельный перенос. Теорию давай локально, когда она объясняет наблюдаемое изменение. Используй записи экрана, историю Git, терминальные трассы, реальные разборы; явно отличай документированную историю от учебной реконструкции. Не заставляй воспроизводить весь путь, если цель — получить продукт, а не навык. Сравни демонстрацию и объяснение при одинаковом времени по точности воспроизведения, переносу, времени и субъективной нагрузке. Не обобщай личное предпочтение на всех людей с аутизмом.
+
+EN: Show the practitioner's actual sequence of states, actions, outcomes and decisions before abstract explanation. Replay, vary one factor and test independent transfer. Theory is supplied just in time. Distinguish learning goals from delivery goals; validate the personal preference experimentally.
