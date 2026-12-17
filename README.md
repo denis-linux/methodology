@@ -1,5 +1,17 @@
 # Methodology
 
+## Обязательное применение накопленного опыта / Experience-first entrypoint (17.12.2026)
+
+**ПЕРЕД НОВОЙ ИНЖЕНЕРНОЙ, ИССЛЕДОВАТЕЛЬСКОЙ ИЛИ УЧЕБНОЙ ЗАДАЧЕЙ — ПРОВЕРЬ, НЕ РЕШАЛИ ЛИ МЫ ЕЁ РАНЬШЕ.** Найди подходящую методологию, прочитай её, укажи ссылку и примени опыт до проектирования. Если доступ отсутствует, сообщи об этом. Канонический процесс: [Methodology Generator](methodology-generator.md), [Reuse-First Research](reuse-first-research.md).
+
+- [OFU — Opportunity Intelligence](object-first-utilization-methodology.md): доступ к функции вместо владения, обнаружение возможностей, взаимная выгода, CPU/SIMD, композиция ресурсов.
+- [MPU — предел развития возможностей](mechanism-potential-unfolding.md): предельная отдача и метаулучшение поиска.
+- [PRF — интерактивная лаборатория](physical-representation-first.md) + [PRL](path-reconstruction-learning.md): наблюдение действий, изменение параметров, причинность и перенос навыка.
+- [SDA — минимальное зерно и прогноз](seed-driven-automation.md): минимизация человеческого участия, прогнозирование и поиск готового результата.
+- [RUR — поиск готового и оптимизация](reuse-first-research.md): внутренний опыт, внешние реализации, speculative decoding/T9 как проверяемая гипотеза.
+
+EN: For relevant tasks, retrieve and cite existing experience first; use these canonical entries rather than creating duplicate methods. All refinements are hypotheses until tested.
+
 
 ## Обязательное применение накопленного опыта / Experience-first entrypoint (17.12.2026)
 **ПЕРЕД НОВОЙ ИНЖЕНЕРНОЙ, ИССЛЕДОВАТЕЛЬСКОЙ ИЛИ УЧЕБНОЙ ЗАДАЧЕЙ — ПРОВЕРЬ, НЕ РЕШАЛИ ЛИ МЫ ЕЁ РАНЬШЕ.** ИИ должен найти подходящую методологию, прочитать её, указать ссылку и применить опыт до проектирования. Если доступ отсутствует, сообщить об этом. Канонический процесс: [Methodology Generator](methodology-generator.md), [Reuse-First Research](reuse-first-research.md).
