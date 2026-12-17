@@ -52,3 +52,7 @@ Compare with ordinary news summarization and unconstrained brainstorming at equa
 
 ### Mandatory teaching format / Обязательный формат обучающих примеров
 For each new technology preserve every intermediate question, evidence, answer, inference and reason for the next step. Do not jump from a product name to a project idea. Separate architectural novelty relative to a predecessor from worldwide novelty and from a new application. / Для каждой технологии сохраняй каждый промежуточный вопрос, доказательство, ответ, вывод и причину перехода к следующему шагу. Не перескакивай от названия продукта к идее проекта. Различай новшество относительно предшественника, мировую новизну и новое применение.
+
+
+## ICF-C/1 — прогноз технологического развития через намерения (17.12.2026)
+Применять [Intention Chain Forecasting](reverse-causal-forecasting.md) к спецификациям, поколениям и публичным действиям компании. Для каждого изменения пройти назад от функции до возможных потребностей разных участников, затем вперёд по альтернативным планам с ограничениями. Сохранять условные прогнозы, дату отсечения, наблюдаемые признаки и опровержения; проверять по следующим релизам без утечки будущего. Не выводить однозначное намерение из одного блока GPU. EN: infer competing stakeholder needs, forecast conditional architectural changes and validate on subsequent releases. Proposed.
