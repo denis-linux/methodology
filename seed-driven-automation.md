@@ -25,3 +25,7 @@ Examples: expand a rough message while preserving intent; record observations, a
 
 ## Discriminating demonstrations / Различающие демонстрации (candidate)
 When multiple policies fit a demonstration, select a safe input on which they disagree and request the smallest additional example that resolves material ambiguity. Compare with random example selection at equal human effort on unseen tasks. Preserve uncertainty when no safe test exists. / Если примеру соответствуют разные правила, запроси минимальный безопасный пример, различающий их. Проверяй перенос на новых задачах. Experimental validation pending. See https://github.com/denis-linux/research/blob/main/studies/agi-second-pass-mechanism-audit/README.md
+
+
+## Minimum viable seed and predictive completion — 17.12.2026
+Дополнение SDA: передавать цель, исходное состояние, ограничения и критерий успеха; ИИ реконструирует варианты конечного результата, прогнозирует вперёд, назад и из промежуточного состояния, ищет готовые конечные решения и делегирует только недостающее. Запрашивать у человека минимальный различающий факт. Доли 3–5% участия человека и 95–97% делегирования — целевая гипотеза, не измеренный факт и не гарантия. Сравнить полное описание, частичную архитектуру, цель+ограничения и короткое зерно по человеческому времени, качеству, уточнениям, повторной работе и стоимости. EN: Infer candidate endpoints and search existing outcomes before developing the seed. Compare seed sizes at matched quality; preserve human approval and uncertainty.
