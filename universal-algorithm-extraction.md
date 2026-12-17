@@ -61,3 +61,6 @@ flowchart TD
 
 ## English summary
 Treat any authorized information source as a potential, not guaranteed, source of reusable procedures. Extract the method behind the content, abstract its mechanism, deduplicate, map it to a target task, test transfer and preserve evidence. Allow empty results and bounded attention. The MIPT database seminar led to UAD documentation; effectiveness remains unvalidated.
+
+## GAM/1 — извлечение алгоритмов из игр
+[Каноническая инструкция](game-algorithm-transfer.md): правила, партии, победы и поражения, проверка контрфактических ходов, реконструкция условной стратегии, поиск известного алгоритма и проверяемый перенос. Игры — ограниченные лаборатории принятия решений. Гипотеза.
