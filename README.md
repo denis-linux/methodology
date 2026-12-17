@@ -1229,3 +1229,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## CPS/1 — адаптивный коллектив прогнозистов
 [Методология](https://github.com/denis-linux/methodology/blob/main/collective-predictor-selection.md), [ALG-0084](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0084.json), [архитектура и применение](https://github.com/denis-linux/binary-predictor/blob/main/adaptive-predictor-architecture.md). Прогнозисты → координатор → проверка → память → оптимизатор. DESlib, River и Optuna — кандидаты для повторного использования. Статус: проект, не измеренное улучшение; реализация и независимый тест ожидаются.
+
+## RAE/1 — рекурсивная эволюция алгоритмов
+[Методология](recursive-algorithm-evolution.md) — генерация, независимая оценка, отбор, мутация и метаэволюция генератора. Проект, не измеренное улучшение.
