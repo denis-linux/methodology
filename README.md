@@ -1,5 +1,8 @@
 # Methodology
 
+## Start here — choose a method
+This library describes ways to solve problems, not a set of proven scientific laws. New reader: [research map](https://github.com/denis-linux/denis-linux/blob/main/RESEARCH-MAP.md). Start with [goal-to-execution](goal-to-execution-methodology.md), [reuse and constraints](constraint-based-adaptation.md), [algorithm extraction](universal-algorithm-extraction.md), or [real-life application](life-application-methodology.md). Each method must distinguish hypothesis, test and observed result.
+
 ## SIS/1 — моделируй положение участника
 [Расширение ESG](experience-simulation-and-generation.md): роль, цель, ограничения, пошаговый прогноз, альтернативы, проверка, саморефлексия. Гипотеза.
 
