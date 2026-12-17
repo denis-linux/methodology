@@ -1,5 +1,8 @@
 # Methodology
 
+## Экстрасенс — отдельный исследовательский раздел
+[Extrasens Methodologies](extrasens-methodologies/README.md) — намерение ↔ реализация, практическое применение, проверяемое прогнозирование. [BIM/1](extrasens-methodologies/bidirectional-intention-matching.md). Проектная концепция, не доказательство сверхъестественных возможностей.
+
 
 ## TOF/1 — от инструмента к потенциальным технологиям (17.12.2026)
 **НЕ ОБЯЗАТЕЛЬНО ПРИДУМЫВАТЬ ПРИМЕНЕНИЕ ИНСТРУМЕНТА ВРУЧНУЮ.** [Tool-to-Outcome Forecasting](object-first-utilization-methodology.md): инструмент → функции → эффекты → технологии → задачи → потребности; встречная проверка от потребности, поиск готовых альтернатив и минимальный эксперимент. [ICF-C/1](reverse-causal-forecasting.md), [MPU](mechanism-potential-unfolding.md). Спецификация, не реализовано и не измерено.
