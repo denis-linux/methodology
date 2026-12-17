@@ -1226,3 +1226,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 - [EEM/1 — извлечение чужого опыта](experience-first-intelligence.md) и [PTF/1 — назначение готовых технологий](constraint-based-adaptation.md): извлекай проверяемые траектории и применяй готовые функции в своих ограничениях. Гипотезы.
 
 - [GPS/1 — цель, общий план и проверяемые указатели](goal-to-execution-methodology.md): карта от А до Б, контроль продвижения и пересчёт маршрута при отклонении. Гипотеза.
+
+## CPS/1 — адаптивный коллектив прогнозистов
+[Методология](https://github.com/denis-linux/methodology/blob/main/collective-predictor-selection.md), [ALG-0084](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0084.json), [архитектура и применение](https://github.com/denis-linux/binary-predictor/blob/main/adaptive-predictor-architecture.md). Прогнозисты → координатор → проверка → память → оптимизатор. DESlib, River и Optuna — кандидаты для повторного использования. Статус: проект, не измеренное улучшение; реализация и независимый тест ожидаются.
