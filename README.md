@@ -1,5 +1,9 @@
 # Methodology
 
+## Cinematic Research Previsualization — 17.12.2026
+- [CRP — научное исследование как кинопроизводство](scientific-novelty-methodology.md): сценарий, альтернативные исходы, раскадровка, дешёвые симуляции, пилот, заморозка протокола и независимая проверка.
+- [PS — перенос производственной логики](perspective-shift.md), [ARM — лестница абстракций и эффекта](abstraction-removal-methodology.md), [BGP — адаптивная раскадровка](bidirectional-goal-planning.md). Алгоритмы: [ALG-0036](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0036.json), [ALG-0043](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0043.json), [ALG-0005](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0005.json), [ALG-0018](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотезы, не проверены экспериментально. EN: cinematic preproduction transfer, adaptive storyboard granularity and implementation-to-effect abstraction; never predetermine findings.
+
 ## Обязательное применение накопленного опыта / Experience-first entrypoint (17.12.2026)
 
 **ПЕРЕД НОВОЙ ИНЖЕНЕРНОЙ, ИССЛЕДОВАТЕЛЬСКОЙ ИЛИ УЧЕБНОЙ ЗАДАЧЕЙ — ПРОВЕРЬ, НЕ РЕШАЛИ ЛИ МЫ ЕЁ РАНЬШЕ.** Найди подходящую методологию, прочитай её, укажи ссылку и примени опыт до проектирования. Если доступ отсутствует, сообщи об этом. Канонический процесс: [Methodology Generator](methodology-generator.md), [Reuse-First Research](reuse-first-research.md).
