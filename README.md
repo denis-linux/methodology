@@ -1218,3 +1218,5 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## LAH/1 — применение алгоритмов в жизни
 [Методология](life-application-methodology.md): механизм → реальные ограничения → конкретные действия → тест → проверяемая обучающая задача. [Хаб](https://github.com/denis-linux/algorithm-factory/blob/main/life-application-hub/README.md). Гипотеза.
+
+- [EEM/1 — извлечение чужого опыта](experience-first-intelligence.md) и [PTF/1 — назначение готовых технологий](constraint-based-adaptation.md): извлекай проверяемые траектории и применяй готовые функции в своих ограничениях. Гипотезы.
