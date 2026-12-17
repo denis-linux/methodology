@@ -1,5 +1,9 @@
 # Methodology
 
+
+## Межуровневый перенос и обратный поиск методов — 17.12.2026
+**ЕСЛИ НЕ НАХОДИШЬ РЕШЕНИЕ НА ТЕКУЩЕМ УРОВНЕ — СМЕНИ УРОВЕНЬ ИЛИ ОБЛАСТЬ. ЕСЛИ НАШЁЛ МЕХАНИЗМ — НАЙДИ ЕГО ИЗВЕСТНОЕ НАЗВАНИЕ И СЕМЕЙСТВО МЕТОДОВ.** [CDO](cross-domain-optimization.md), [MPU](mechanism-potential-unfolding.md), [RAF](real-world-analogy-first.md), [RCO/AFOS](bottleneck-driven-optimization.md). Ближайшие аналоги: TRIZ Nine Windows, Structure-Mapping, Design-by-Analogy, functional decomposition/task parallelism. Перенос проверяется экспериментом; существование любого решения не гарантируется.
+
 ## AFOS / RCO / TTA — 17.12.2026
 **ДЕЛЕГИРУЙ САМ ПОИСК ОПТИМИЗАЦИЙ. НАЧИНАЙ С КОНЕЧНОЙ ФУНКЦИИ И КАРТЫ АРХИТЕКТУРЫ.** [Architecture-First Optimization Search / Result-first Cross-layer Optimization](bottleneck-driven-optimization.md): исследуй независимые узлы и соседние уровни, ищи готовые алгоритмы, сравнивай сквозные результаты, проверяй и повторяй. [Thesis Trajectory Automation](scientific-novelty-methodology.md): извлекай документированные переходы между исследованиями и автоматизируй повторяемые действия. [Maximum Automation](maximum-automation-methodology.md). Гипотезы; эффективность не измерена.
 
