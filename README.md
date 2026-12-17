@@ -1,5 +1,7 @@
 # Methodology
 
+**PMBI/1 — [Научная новизна: найди готовую архитектуру по параметрам и улучшай](scientific-novelty-methodology.md).** Сначала воспроизводимый baseline, затем измеренный недостаток, минимальное исправление и проверка нового эффекта. Гипотеза.
+
 ## Start here — choose a method
 This library describes ways to solve problems, not a set of proven scientific laws. New reader: [research map](https://github.com/denis-linux/denis-linux/blob/main/RESEARCH-MAP.md). Start with [goal-to-execution](goal-to-execution-methodology.md), [reuse and constraints](constraint-based-adaptation.md), [algorithm extraction](universal-algorithm-extraction.md), or [real-life application](life-application-methodology.md). Each method must distinguish hypothesis, test and observed result.
 
