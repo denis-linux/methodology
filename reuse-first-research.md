@@ -1,7 +1,7 @@
 # Reuse-First Research (RUR)
 
 **Author:** Denis Konovalov  
-**Version:** 1.0
+**Version:** 1.1
 
 A practical lesson distilled from a year of engineering and research experience.
 
@@ -41,3 +41,27 @@ For research, an existing implementation can serve as a baseline rather than a r
 ## Фундаментальное правило RFO/1 — 17.12.2026
 **НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.**
 Применяй [CBA v0.2 / RFO](constraint-based-adaptation.md): сначала поиск готового решения и готовой оптимизации, затем настройка, замена или композиция, проверка причинного эффекта на целевом железе. Новая реализация — только для обоснованного пробела после ограниченного поиска. Сохраняй качество, права, лицензии и откат. Гипотеза эффективности требует измерений.
+
+## v1.1 — Independent rediscovery mechanism / Механика повторного изобретения (2026-12-17)
+
+**DO NOT START FROM SCRATCH. SEARCH FOR THE COMPLETED OUTCOME BEFORE RECONSTRUCTING THE PATH.**
+
+The author's reported experience: after independently designing approximately 80% of a technology's architecture, an AI-assisted search revealed an already completed solution. This is a personal observation, not an independently verified equivalence or a universal law. Similar constraints and goals can lead independent researchers toward similar solutions; a technically correct development path may still be redundant.
+
+Before implementation or experiments, ask AI to search for the final outcome, functional equivalents, implementations, papers, dissertations, patents and negative results across countries, languages and disciplines. Trace backward to foundational work and forward through citations, follow-up studies and repositories to the current frontier. Verify primary sources, functional fit, evidence, reproducibility, licensing and attribution. Reuse complete results where appropriate; adapt partial results; investigate only the verified remaining gap. Apply recursively to each subproblem. Bound search by expected value and repeat when new ideas emerge. Replication, learning and independent validation may justify repeating existing work. No search result alone establishes novelty.
+
+**НЕ ДЕЛАЙ ГЛУПОСТИ. НЕ НАЧИНАЙ С НУЛЯ. СНАЧАЛА НАЙДИ ГОТОВЫЙ КОНЕЧНЫЙ РЕЗУЛЬТАТ.**
+
+Механика: одинаковые цели и ограничения могут приводить независимых исследователей к сходным решениям. Даже правильный путь может оказаться лишним, если его уже прошли другие. Автор описал личный эпизод: самостоятельно разработал архитектуру примерно на 80%, а затем ИИ нашёл готовое завершённое решение. Это наблюдение, не доказанный универсальный закон.
+
+Алгоритм:
+1. Определи конечный результат и критерии соответствия, а не план разработки с нуля.
+2. Попроси ИИ найти готовый результат и функциональные аналоги, включая другие термины и языки. Ищи по всем доступным странам и дисциплинам: статьи, диссертации, патенты, репозитории, обзоры, отрицательные результаты.
+3. Восстанови историю идеи: ранние работы → развитие → последующие исследования и цитирования → современный рубеж. Проверь первоисточники, качество доказательств, код и воспроизводимость.
+4. Если готовый результат подходит, используй его с соблюдением лицензий и авторства. Если подходит частично — адаптируй. Если нет — сформулируй конкретный оставшийся пробел.
+5. Повтори этот алгоритм для каждой подзадачи и каждой новой идеи. Ограничивай поиск по затратам и ожидаемой пользе.
+6. Самостоятельно исследуй только обоснованный пробел; проверяй результат экспериментально. Повторение оправдано для обучения, репликации и независимой проверки.
+
+Метрики: время поиска, часы избегнутой разработки (оценка относительно заранее заданного базового плана), соответствие готового решения требованиям, доля переиспользованных компонентов, остаточный пробел. Отсутствие найденных аналогов не доказывает научную новизну.
+
+Связанные подходы: [Result-First Research](result-first-research.md), [Existing Answer Methodology](existing-answer-methodology.md).
