@@ -37,6 +37,7 @@
 ## Индекс
 | Дата | Тема | Теги | Запись |
 |---|---|---|---|
+| 2026-12-17 | Игнорирование имеющихся ресурсов | inventory, resource-first, optimization | [RES-20261217-01](2026-12-17-resource-blindness.md) |
 | 2026-12-17 | R&D: исследование, проектирование, оптимизация | goal-first, reuse-first, abstraction, delegation, novelty, evidence | [Первичный разбор](2026-12-17-rnd.md) |
 
 ## Команда для ИИ
