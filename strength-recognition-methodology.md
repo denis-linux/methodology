@@ -28,4 +28,4 @@
 Recognize real strengths that people may take for granted. Offer sincere, specific appreciation grounded in observed contributions. Explain their value, respect autonomy, and explore collaboration only by mutual agreement. Avoid flattery, pressure and instrumentalizing people.
 
 ## Незавершённая мысль
-Автор упомянул второй принцип, но пока не вспомнил его. Не реконструировать без подтверждения.
+Автор вспомнил второй принцип 18.12.2026: извлекать советы из речи, проверять их и воспроизводить компетенции через опыт. См. [SVE/1](speech-to-verified-experience.md).

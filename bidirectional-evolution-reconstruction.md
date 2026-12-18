@@ -105,3 +105,6 @@ Reconstruct technological evolution from any known point: forward forecasting, b
 Read BER and current GEM/RSD. Define the observed anchors, time scale, missing intervals, measurement noise and transition model. Search established methods before implementing. Select a simple baseline, reconstruct multiple admissible trajectories using all available anchors, and validate on independent hidden observations. Separate documented facts, inferred states, speculative scenarios and unknowns. Never infer a unique past, an external simulator, or intentional historical goals from endpoint agreement alone. Report model dependence and uncertainty. Provide exact novice-ready commands and expected outputs, record actual tests and preserve a resume point. Do not claim experiments were run without evidence.
 
 Статус: обзор научных аналогов и рабочая методология. Собственные эксперименты не выполнены; научная новизна комбинации не установлена.
+
+## Уточнение 18.12.2026 — реконструкция компетенции
+Используй документированные достижения человека как конечные состояния, его высказывания и биографические свидетельства как ограничения обратного поиска. Соединяй с прямыми документированными траекториями. Отделяй воспроизводимый альтернативный путь от реальной истории. См. [SVE/1](speech-to-verified-experience.md).
