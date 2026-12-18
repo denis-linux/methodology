@@ -1247,3 +1247,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## DRP/1 — обратное прогнозирование при тупике
 [Методология](deadlock-triggered-reverse-planning.md): прямой путь → тупик → обратный поиск от цели → соединение → проверка → продолжение. [ALG-0088](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0088.json). Гипотеза.
+
+## RCG/1 — главный метод генератора диссертаций (18.12.2026)
+[Каноническая спецификация](https://github.com/denis-linux/ai-scientific-novelty-search/blob/main/PRIMARY-THESIS-GENERATOR.md) · [ALG-0089](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0089.json). Композиция 200+ исследований, случайный и направленный поиск, перенос между несовместимыми областями, проверка собственного вклада и требований степени. Не дублировать спецификацию. Гипотеза, не измерено.
