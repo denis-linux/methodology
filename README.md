@@ -1244,3 +1244,6 @@ SDMR v2: [Evidence-based refinement protocol / Доказательная дор
 
 ## SVE/1 — извлечение проверенного опыта из речи
 [Методология](speech-to-verified-experience.md): речь → советы → независимая проверка → реконструкция компетенции → инструменты → постоянное пополнение опыта. Двунаправленный поиск уточнён в BGP/BER. Гипотеза.
+
+## DRP/1 — обратное прогнозирование при тупике
+[Методология](deadlock-triggered-reverse-planning.md): прямой путь → тупик → обратный поиск от цели → соединение → проверка → продолжение. [ALG-0088](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0088.json). Гипотеза.
