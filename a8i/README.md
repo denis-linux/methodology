@@ -1,0 +1,12 @@
+# A8I/1
+Проектная спецификация. Начать с исходного намерения.
+- [00-ORIGIN.md](00-ORIGIN.md)
+- [01-PURPOSE.md](01-PURPOSE.md)
+- [02-GENERATOR.md](02-GENERATOR.md)
+- [03-TWO-WORLDS.md](03-TWO-WORLDS.md)
+- [04-FORECAST.md](04-FORECAST.md)
+- [05-SAFETY.md](05-SAFETY.md)
+- [06-ALGORITHM.md](06-ALGORITHM.md)
+- [07-EXISTING-RESEARCH.md](07-EXISTING-RESEARCH.md)
+- [08-VALIDATION.md](08-VALIDATION.md)
+- [09-ROADMAP.md](09-ROADMAP.md)
